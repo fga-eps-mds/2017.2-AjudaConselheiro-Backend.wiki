@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
-17/08/2017|1.0|Preenchimento parcial do documento|Stefania Bezerra|
+20/08/2017|1.0|Preenchimento parcial do documento|Stefania Bezerra|
 
 
 ## Sumário
@@ -30,45 +30,83 @@ O Plano de Gerenciamento de tempo tem como objetivo estabelecer políticas, proc
 
 <a name="Processo de Gerenciamento de Tempo"></a>
 # 2. Processo de Gerenciamento de Tempo
+O gerenciamento do tempo foi baseado no PMBOK, isso inclui processos que servem para coordenar o término adequado do projeto. As atividades estarão descritas logo abaixo:
 
 <a name="Planejar o Gerenciamento do Cronograma"></a>
 ## 2.1. Planejar o Gerenciamento do Cronograma
+Processo responsável para estabelecer os procedimentos que virão a ser utilizados no planejamento, execução das atividades e controle do cronograma do projeto.
+- Entrada
+    - Termo de abertura do projeto: formaliza o inicio do projeto
+    - Fatores ambientais da empresa: referem-se as condições fora do controle da equipe do projeto que influenciam, restringem ou direcionam o projeto.
+- Saída
+    - Plano de gerenciamento do cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto.
 
 <a name="Definição das Atividades"></a>
 ## 2.2. Definição das Atividades
+Definições de atividades é o processo de identificação e documentação de atividades específicas, que serão desenvolvidas no decorrer do projeto.
+- Entrada
+    - Plano de gerenciamento do cronograma
+    - Linha de base do escopo: é composta pelos artefatos que servem para orientar a equipe do projeto em relação as entregas e o resultado esperado do projeto
+    - Fatores ambientais da empresa
+- Saída
+    - Lista das atividades: contém todas as atividades do projeto
+    - Atributos das atividades: descrevem as particularidades de cada atividade
+    - Lista dos marcos:quando se concluí uma entrega ou fase do seu projeto. Ele não possui uma duração
 
 <a name="Sequenciamento das Atividades"></a>
 ## 2.3 Sequenciamento das Atividades
 
+- Entrada
+    - 
+    - 
+    - 
+- Saída
+    - 
+    - 
+    - 
+
 <a name="Estimativa de Recursos das Atividades"></a>
 ## 2.4 Estimativa de recursos das Atividades
+
 
 <a name="Estimativa de Duração da Atividade"></a>
 ## 2.5 Estimativa de Duração da Atividade
 
+
 <a name="Desenvolvimento do Cronograma"></a>
 ## 2.6 Desenvolvimento do Cronograma
+
 
 <a name="Principais Marcos"></a>
 ### 2.6.1. Principais Marcos
 
+
 <a name="Linhas de base"></a>
 ### 2.6.2. Linha de base
+
 
 <a name="Controlar o Cronograma"></a>
 ## 2.7 Controlar o Cronograma
 
+
 <a name="Avanço Físico"></a>
 ### 2.7.1 Avanço Físico
+
 
 <a name="Tarefas Atrasadas"></a>
 ### 2.7.2 Tarefas Atrasadas
 
+
 <a name="Cronograma"></a>
 ## 3. Cronograma
+
 
 <a name="Gráfico de Gantter"></a>
 ## 4. Gráfico do Gantter
 
+
 <a name="Referências"></a>
 Referências
+- https://escritoriodeprojetos.com.br/gerenciamento-do-tempo-do-projeto
+- https://www.tiespecialistas.com.br/2015/03/tudo-no-seu-tempo-determinado-gerenciamento-tempo-projeto-segundo-o-pmbok/
+- http://www.diegomacedo.com.br/gerenciamento-do-tempo-do-projeto-pmbok-5a-ed/
