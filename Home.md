@@ -21,6 +21,6 @@ Grupo 1
 |Filipe Dias Soares Lima|MDS|lipao.dias@hotmail.com|[@filypsdias](https://github.com/filypsdias)|
 |Gabriel Gomes Ziegler|MDS|gabrielziegler3@gmail.com|[@gabrielziegler3](https://github.com/gabrielziegler3)|
 |Gustavo Barbosa Carvalho|MDS|gustavocarvalho1002@gmail.com|[@gustavocarvalho1002](https://github.com/gustavocarvalho1002)|
-|João Carlos Porto dos Reis|MDS||[@joao4018](https://github.com/joao4018)|
+|João Carlos Porto dos Reis|MDS|joao4018@gmail.com|[@joao4018](https://github.com/joao4018)|
 |Thiago Ferreira|MDS|thiagoiferreira@outlook.com[@TPFChaos](https://github.com/TPFChaos)|
 
