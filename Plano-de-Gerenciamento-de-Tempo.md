@@ -13,11 +13,11 @@ Data|Versão|Descrição|Autor
     * 2.4 <a href="##Estimativa de recursos das atividades">Estimativa de recursos das atividades</a>
     * 2.5 <a href="##Estimativa de Duração da Atividade">Estimativa de Duração da Atividade</a>
     * 2.6 <a href="##Desenvolvimento do Cronograma">Desenvolvimento do Cronograma</a>
-        * 2.6.1. <a href="#Principais Marcos">Principais Marcos</a>
-        * 2.6.2. <a href="#Linha de base">Linha de base</a>
+        * 2.6.1. <a href="###Principais Marcos">Principais Marcos</a>
+        * 2.6.2. <a href="###Linha de base">Linha de base</a>
     * 2.7 <a href="#Controlar o Cronograma">Controlar o Cronograma</a>
-        * 2.7.1 <a href="#Avanço Físico">Avanço Físico</a>
-        * 2.7.2 <a href="#Tarefas Atrasadas">Tarefas Atrasadas</a>
+        * 2.7.1 <a href="###Avanço Físico">Avanço Físico</a>
+        * 2.7.2 <a href="###Tarefas Atrasadas">Tarefas Atrasadas</a>
 3. <a href="#Cronograma">Cronograma</a>
 4. <a href="#Gráfico do Gantter">Gráfico do Gantter</a>
 
