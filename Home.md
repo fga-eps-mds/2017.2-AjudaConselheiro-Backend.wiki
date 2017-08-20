@@ -1,5 +1,5 @@
 ## Projeto para Conselheiros da Merenda Escolar - TCU
-grupo 1
+Grupo 1
 
 ## Equipe de Gerência
 
