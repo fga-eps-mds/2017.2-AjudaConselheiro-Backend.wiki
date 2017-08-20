@@ -7,10 +7,10 @@ Data|Versão|Descrição|Autor
 ## Sumário
 1. <a href="#Objetivo">Objetivo</a>
 2. <a href="#Processo de Gerenciamento de Tempo">Processo de Gerenciamento de Tempo</a>
-    * 2.1. <a href="##Planejar o gerenciamento do cronograma">Planejar o gerenciamento do cronograma</a>
-    * 2.2. <a href="##Definição das atividades">Definição das atividades</a>
-    * 2.3 <a href="##Sequenciamento das atividades">Sequenciamento das atividades</a>
-    * 2.4 <a href="##Estimativa de recursos das atividades">Estimativa de recursos das atividades</a>
+    * 2.1. <a href="##Planejar o gerenciamento do Cronograma">Planejar o gerenciamento do cronograma</a>
+    * 2.2. <a href="##Definição das Atividades">Definição das atividades</a>
+    * 2.3 <a href="##Sequenciamento das Atividades">Sequenciamento das atividades</a>
+    * 2.4 <a href="##Estimativa de Recursos das Atividades">Estimativa de recursos das atividades</a>
     * 2.5 <a href="##Estimativa de Duração da Atividade">Estimativa de Duração da Atividade</a>
     * 2.6 <a href="##Desenvolvimento do Cronograma">Desenvolvimento do Cronograma</a>
         * 2.6.1. <a href="###Principais Marcos">Principais Marcos</a>
