@@ -5,8 +5,6 @@ Data|Versão|Descrição|Autor(es)
 
 # 1. Introdução	
 
-    Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.
-
 ## 1.1	Propósito
 ## 1.2	Escopo
 ## 1.3	Definições, acrônimos e abreviações: 
