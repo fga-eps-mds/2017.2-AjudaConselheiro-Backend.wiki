@@ -2,12 +2,12 @@ Data|Versão|Descrição|Autor(es)
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 20/08/2017|0.2|Estruturação do documento|Filipe Dias
-
+21/08/2017|0.3|Introdução e Propósito|João Carlos Porto|
 ## 1. Introdução	
 Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.
-
 ## 1.1	Propósito
 ## 1.2	Escopo
+Desenvolver uma aplicação web para auxiliar os conselheiros do CAE.
 ## 1.3	Definições, acrônimos e abreviações: 
 Alguns dos acrônimos, definições e abreviações usados ao longo deste documento são:
 * TCU: Tribunal de Contas da União
