@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor
 
 ## Sumário
 1. <a href="#Objetivo">Objetivo</a>
+
 2. <a href="#Processo de Gerenciamento de Tempo">Processo de Gerenciamento de Tempo</a>
     * 2.1. <a href="##Planejar o gerenciamento do Cronograma">Planejar o gerenciamento do cronograma</a>
     * 2.2. <a href="##Definição das Atividades">Definição das atividades</a>
@@ -18,7 +19,9 @@ Data|Versão|Descrição|Autor
     * 2.7 <a href="#Controlar o Cronograma">Controlar o Cronograma</a>
         * 2.7.1 <a href="###Avanço Físico">Avanço Físico</a>
         * 2.7.2 <a href="###Tarefas Atrasadas">Tarefas Atrasadas</a>
+
 3. <a href="#Cronograma">Cronograma</a>
+
 4. <a href="#Gráfico do Gantter">Gráfico do Gantter</a>
 
 <a href="#Referências">Referências</a>
@@ -37,9 +40,9 @@ O gerenciamento do tempo foi baseado no PMBOK, isso inclui processos que servem 
 Processo responsável para estabelecer os procedimentos que virão a ser utilizados no planejamento, execução das atividades e controle do cronograma do projeto.
 - Entrada
     - Termo de abertura do projeto: formaliza o inicio do projeto
-    - Fatores ambientais da empresa: referem-se as condições fora do controle da equipe do projeto que influenciam, restringem ou direcionam o projeto.
+    - Fatores ambientais da empresa: referem-se as condições fora do controle da equipe do projeto que influenciam, restringem ou direcionam o projeto
 - Saída
-    - Plano de gerenciamento do cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto.
+    - Plano de gerenciamento do cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto
 
 <a name="Definição das Atividades"></a>
 ## 2.2. Definição das Atividades
@@ -47,7 +50,7 @@ Definições de atividades é o processo de identificação e documentação de 
 - Entrada
     - Plano de gerenciamento do cronograma
     - Linha de base do escopo: é composta pelos artefatos que servem para orientar a equipe do projeto em relação as entregas e o resultado esperado do projeto
-    - Fatores ambientais da empresa
+    - Fatores ambientais da empresa: referem-se as condições fora do controle da equipe do projeto que influenciam, restringem ou direcionam o projeto
 - Saída
     - Lista das atividades: contém todas as atividades do projeto
     - Atributos das atividades: descrevem as particularidades de cada atividade
@@ -55,15 +58,35 @@ Definições de atividades é o processo de identificação e documentação de 
 
 <a name="Sequenciamento das Atividades"></a>
 ## 2.3 Sequenciamento das Atividades
+É o processo responsável por definir uma sequencia lógica para a realização do projeto. As tarefas são organizadas de acordo com a prioridade, sendo possível identificar e documentar as relações de dependência entre as atividades. Existem quatro etapas que mostrar essas dependências, que serão descritas logo abaixo;  
+
+> - Término para início (TI)
+> Um relacionamento lógico em que uma atividade sucessora não pode começar até que uma atividade predecessora tenha terminado.
+
+> - Término para término (TT)
+> Um relacionamento lógico em que uma atividade sucessora não pode terminar até que a  atividade predecessoratenha terminado.
+
+> - Início para início (II)
+> Um relacionamento lógico em que uma atividade sucessora não pode ser iniciada até que uma atividade predecessora tenha sido iniciada.
+
+> - Início para término (IT)
+> Um relacionamento lógico em que uma atividade sucessora não pode ser terminada até queuma atividade predecessora tenha sido iniciada.
+
+>   (Diego Macêdo)
+
+![](https://i2.wp.com/www.diegomacedo.com.br/wp-content/uploads/2014/06/M%C3%A9todo-das-Preced%C3%AAncias.jpg)
 
 - Entrada
-    - 
-    - 
-    - 
+    - Plano de gerenciamento do cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto
+    - Lista das atividades: contém todas as atividades do projeto
+    - Atributos das atividades: descrevem as particularidades de cada atividade
+    - Lista dos marcos: um momento muito importante no projeto
+    - Especificação do escopo do projeto: descreve as entregas do projeto e o trabalho necessário para criá-las
+    - Fatores ambientais da empresa: condições fora do controle da equipe do projeto
+    - Ativos de processos organizacionais: são relacionados aos processos da empresa que contribuem para o sucesso do projeto
 - Saída
-    - 
-    - 
-    - 
+    - Os diagramas de rede do cronograma do projeto: apresentam graficamente as dependências/relações entre as atividades
+    - Atualizações dos documentos do projeto
 
 <a name="Estimativa de Recursos das Atividades"></a>
 ## 2.4 Estimativa de recursos das Atividades
