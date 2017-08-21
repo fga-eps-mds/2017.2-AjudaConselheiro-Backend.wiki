@@ -3,7 +3,8 @@ Data|Versão|Descrição|Autor(es)
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 20/08/2017|0.2|Estruturação do documento|Filipe Dias
 
-# 1. Introdução	
+## 1. Introdução	
+Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.
 
 ## 1.1	Propósito
 ## 1.2	Escopo
