@@ -60,7 +60,7 @@ Existem no mínimo cerca de 7 conselheiros por município, totalizando aproximad
 <p>À todas essas partes, cabe a função de fiscalizar o recurso passado do FNDE ao PNAE. No entanto, são os conselheiros que participam ativamente do acompanhamento da distribuição desse recurso.</p>
 <p>Em relação ao sistema a ser desenvolvidos, todas as partes interessadas se caracterizam     como um usuário informal, já que não possuem domínio do conhecimento técnico, e todas terão como recompensa um processo de fiscalização mais transparente, dinâmico e rápido.</p>
 <p>As auditorias nas escolas públicas serão feitas pelo CAE junto a um agente sanitário e os relatórios referentes a essas auditorias serão passados aos órgão públicos citados anteriormente.</p>
-
+<p>As equipes de MDS e GPP são formadas por alunos desenvolvedores e gestores e possuem perfis de usuários avançados, já que possuem experiência técnica com o projeto. A organização e o bom desempenho dessas equipes são fundamentais no sucessos dos órgãos interessados.</p>
 
 ## 3.6	Perfis do Usuário
 ## 3.7	Principais Necessidades da Parte Interessada ou do Usuário
