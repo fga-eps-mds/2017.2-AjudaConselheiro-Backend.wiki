@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor(es)
 20/08/2017|0.2|Estruturação do documento|Filipe Dias|
 21/08/2017|0.3|Introdução e Propósito|João Carlos Porto|
 21/08/2017|0.4|Feitas seções 1.5, 3.1, 3.2 e Estruturação da seção 2.2|Caio Azevedo, Filipe Dias|
+21/08/2017|0.5|Elaboração da seção 3.5 e Edições|Amanda Pires|
 
 ## 1. Introdução	
 Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.
@@ -53,7 +54,14 @@ Existem no mínimo cerca de 7 conselheiros por município, totalizando aproximad
 |----|---------|
 |A definir |A definir|
 ## 3.4	Ambiente do Usuário
-## 3.5	Perfis das Partes Interessadas problemas que interferem com o sucesso e quaisquer outras informações relevantes.
+## 3.5	Perfis das Partes Interessadas:
+<p>Com o objetivo de otimizar o processo de fiscalização e acompanhamento do PNAE, serão desenvolvidos recursos tecnológicos capazes de atender a demanda da CGU, Ministério Público, TCU e do CAE.</p>
+<p>A CGU é um órgão do Governo Federal responsável por realizar atividades relacionadas ao patrimônio público e a transparência da gestão. O Ministério Público é um órgão autônomo que defende a ordem jurídica, o regime democrático e os interesses da sociedade brasileira. O TCU é o órgão que administra os bens e valores públicos federais. Já O CAE é um conselho. Já o CAE é um conselho formado por setores da sociedade.  São 7 conselheiros: 1 representante do poder executivo, 2 representantes de entidades docentes discentes e trabalhadores na área da educação, 2 representantes de pais de alunos e 2 representantes indicados por entidades civis organizadas. </p>
+<p>À todas essas partes, cabe a função de fiscalizar o recurso passado do FNDE ao PNAE. No entanto, são os conselheiros que participam ativamente do acompanhamento da distribuição desse recurso.</p>
+<p>Em relação ao sistema a ser desenvolvidos, todas as partes interessadas se caracterizam     como um usuário informal, já que não possuem domínio do conhecimento técnico, e todas terão como recompensa um processo de fiscalização mais transparente, dinâmico e rápido.</p>
+<p>As auditorias nas escolas públicas serão feitas pelo CAE junto a um agente sanitário e os relatórios referentes a essas auditorias serão passados aos órgão públicos citados anteriormente.</p>
+
+
 ## 3.6	Perfis do Usuário
 ## 3.7	Principais Necessidades da Parte Interessada ou do Usuário
 ## 3.8	Alternativas e Concorrência
