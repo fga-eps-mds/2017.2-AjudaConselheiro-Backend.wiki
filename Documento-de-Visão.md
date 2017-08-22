@@ -14,11 +14,13 @@ Desenvolver uma aplicação web para auxiliar os conselheiros do CAE.
 ## 1.3	Definições, acrônimos e abreviações: 
 Alguns dos acrônimos, definições e abreviações usados ao longo deste documento são:
 * TCU: Tribunal de Contas da União
+* CGU: Controladoria Geral da União
 * CAE: Conselho de Alimentação Escolar
 * DF: Distrito Federal
 * MDS: Disciplina Métodos de Desenvolvimento de Software.
 * GPP: Disciplina Gestão de Portfólios e Projetos de Software.
 * UnB: Universidade de Brasília
+* PNAE: Programa Nacional de Alimentação Escolar
 ## 1.4	Referências 
 ## 1.5	Visão geral
 Este documento detalha as características do software, classificando problemas que influenciaram na criação dessa solução em um software. O documento se divide na problemática que levou à criação do software, nas partes interessadas em tal criação, e por fim, nos recursos, restrições e requisitos do produto.
