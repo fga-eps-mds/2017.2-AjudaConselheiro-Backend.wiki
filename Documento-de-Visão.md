@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor(es)
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 20/08/2017|0.2|Estruturação do documento|Filipe Dias
 21/08/2017|0.3|Introdução e Propósito|João Carlos Porto|
+21/08/2017|0.4|Demográficos de Mercado|Caio Azevedo de Almeida|
 ## 1. Introdução	
 Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.
 ## 1.1	Propósito
@@ -27,6 +28,7 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 
 # 3: Descrições da Parte Interessada e do Usuário
 ## 3.1	Demográficos de Mercado
+Atualmente os CAE desempenham papéis de monitoramento e fiscalização da aplicação dos recursos, analisam relatórios de acompanhamento do PNAE e  prestações de contas, além de  comunicar possíveis irregularidades observadas. Tudo isso sem auxílio de tecnologias para desempenhar tais ações ou tirar quaisquer dúvidas durante suas atividades. Existem no mínimo cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil em todo o Brasil, que poderão usar nosso produto e por meio deste conseguir uma maior agilidade, suporte e organização no desempenho de suas atividades, tendo em vista que atualmente são utilizados de checklists em papel e muitas vezes não tem à mão toda a legislação e roteiros necessários para a executar seus trabalhos.
 ## 3.2	Resumo da Parte Interessada: Lista todas as partes interessadas identificadas. Para cada tipo de parte interessada, forneça estas informações:
 Nome: Nome do tipo da parte interessada.
 Representa: Descreve brevemente quais pessoas, equipes ou organizações esse tipo de parte interessada representa.
