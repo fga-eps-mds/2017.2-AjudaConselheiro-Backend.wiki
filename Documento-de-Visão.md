@@ -100,8 +100,8 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 |Equipe de Gestão|Alunos da Disciplina GPP|Positivo|Gerenciamento da equipe de Desenvolvimento, auxiliando na identificação e solução dos problemas impostos|
 |Auditores do Tribunal de Contas da União|<div align="center">---</div>|Positivo|Auditor|
 |Secretaria de Controle Externo da Educação|<div align="center">---</div>|Positivo|Fiscalizam|
-|Escolas públicas estaduais e municipais|<div align="center">---</div>|Positivo|Distribuição da Merenda|
-|Conselheiros do Programa Nacional de Alimentação Escolar|<div align="center">---</div>|Positivo|<div align="center">---</div>|
+|Escolas públicas estaduais e municipais|<div align="center">Escolas de Ensino Médio e Fundamental</div>|Positivo|Distribuição da Merenda|
+|Conselheiros do Programa Nacional de Alimentação Escolar<div align="center">|Utilizarão o Aplicativo para gerenciamento de visitas</div>|Positivo|<div align="center">Fiscalização da Merenda Escolas </div>|
 
 <h2> 3.3 Resumo do Usuário </h2>
 
