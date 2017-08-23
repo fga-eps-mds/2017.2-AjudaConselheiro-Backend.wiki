@@ -6,14 +6,51 @@ Data|Versão|Descrição|Autor(es)
 21/08/2017|0.4|Feitas seções 1.5, 3.1, 3.2 e Estruturação da seção 2.2|Caio Azevedo, Filipe Dias|
 21/08/2017|0.5|Elaboração da seção 3.5 e Edições|Amanda Pires|
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
+23/08/2017|0.7|Elaboração do sumário e da seção 1.4|Filipe Dias|
+
+## Sumário
+1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
+* 1.1 [Propósito](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-11-prop%C3%B3sito-)
+* 1.2 [Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-12-escopo-)
+* 1.3 [Definições, acrônimos e abreviações](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es-)
+* 1.4 [Referências](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-14-refer%C3%AAncias-)
+* 1.5 [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-15-vis%C3%A3o-geral-)
+
+2. [Posição](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-2-posi%C3%A7%C3%A3o-)
+* 2.1 [Oportunidade De Negócios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-21-oportunidade-de-neg%C3%B3cios-)
+* 2.2 [Instrução do Problema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-22-instru%C3%A7%C3%A3o-do-problema-)
+
+3. [Descrições da Parte Interessada e do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-3-descri%C3%A7%C3%B5es-da-parte-interessada-e-do-usu%C3%A1rio-)
+* 3.1 [Demográficos de Mercado](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-31-demogr%C3%A1ficos-de-mercado-)
+* 3.2 [Resumo da Parte Interessada](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-32-resumo-da-parte-interessada-)
+* 3.3 [Resumo do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-33-resumo-do-usu%C3%A1rio-)
+* 3.4 [Ambiente do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-34-ambiente-do-usu%C3%A1rio-)
+* 3.5 [Perfis das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-35-perfis-das-partes-interessadas-)
+* 3.6 [Perfis do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-36-perfis-do-usu%C3%A1rio-)
+* 3.7 [Principais Necessidades da Parte Interessada ou do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-37-principais-necessidades-da-parte-interessada-ou-do-usu%C3%A1rio-)
+* 3.8 [Alternativas e Concorrência](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-38-alternativas-e-concorr%C3%AAncia-)
+
+4. [Visão Geral do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-4-vis%C3%A3o-geral-do-produto-)
+* 4.1 [Perspectiva do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-41-perspectiva-do-produto-)
+* 4.2 [Resumo das Capacidades](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-42-resumo-das-capacidades-)
+* 4.3 [Suposições e Dependências](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-43-suposi%C3%A7%C3%B5es-e-depend%C3%AAncias-)
+
+5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-5-recursos-do-produto-)
+* 5.1 [Recurso 1](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-51-recurso-1-)
+* 5.2 [Recurso 2](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-52-recurso-2-)
+
+6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-6-restri%C3%A7%C3%B5es-)
+7. [Faixas de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-7-faixas-de-qualidade-)
+8. [Precedência e Prioridade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-8-preced%C3%AAncia-e-prioridade-)
 
 <h1> 1. Introdução </h1>	
+<p align="justify">Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.</p>
 <h2> 1.1 Propósito </h2>
 <p align="justify">Desenvolver uma aplicação web para auxiliar os conselheiros do CAE.</p>
 
 <h2> 1.2 Escopo </h2>
 <p align="justify">Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento e melhor compreensão de dados gerados pelo PNAE, além de sanar dúvidas originadas em atividades de acompanhamento e fiscalização conduzida por conselheiros.</p>
-<h2> 1.3 Definições, acrônimos e abreviações: </h2>
+<h2> 1.3 Definições, acrônimos e abreviações </h2>
 
 Alguns dos acrônimos, definições e abreviações usados ao longo deste documento são:
 
@@ -27,6 +64,10 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 * PNAE: Programa Nacional de Alimentação Escolar
 
 <h2> 1.4 Referências </h2>
+* [Template do documento](https://www.ibm.com/support/knowledgecenter/en/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm
+)
+* Material Previamente disponibilizado pelo TCU
+
 <h2> 1.5 Visão geral </h2>
 
 <p align="justify">Este documento detalha as características do software, classificando problemas que influenciaram na criação dessa solução em um software. O documento se divide na problemática que levou à criação do software, nas partes interessadas em tal criação, e por fim, nos recursos, restrições e requisitos do produto. </p>
