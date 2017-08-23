@@ -129,6 +129,18 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 
 <h1> 6. Restrições </h1>
 
-<h1> 7. Faixas de Qualidade </h1>
+<h1>7:    Faixas de Qualidade</h1>
+<p align="justify">O sistema deve ser utilizado em qualquer dispositivo que suporte o navegador Google Chrome com acesso a internet, de forma estável e com eficiência. Visando atender as necessidades do cliente e conseguir uma maior agilidade, suporte e organização no desempenho de suas atividades.</p>
 
-<h1> 8. Precedência e Prioridade </h1>
+<h1>8:    Outros Requisitos do Produto</h1>
+
+<h2>8.1    Requisitos de Usabilidade</h2>
+<p align="justify">A interface do sistema deve ser organizada de forma que qualquer usuário, que tenha acesso a ele, possa usufruir facilmente de todas as suas funcionalidades, levando em consideração que esse contato com o sistema se dê de forma intuitiva, agradável e funcional.</p>
+ 
+<h2>8.2    Requisitos do Sistema</h2>
+<p align="justify">O usuário deverá, em seu ambiente de trabalho, ter um sistema operacional que possua suporte a um navegador. Para que dessa forma, juntamente com uma conexão à internet, o mesmo possa acessar o navegador e utilizar o software de forma rápida e segura.</p>
+ 
+<h2>8.3    Requisitos de Desempenho</h2> 
+<p align="justify">O servidor deve ser capaz de operar mesmo com um volume de dados intenso, tendo em vista que a quantidade contabilizada de possíveis usuários é cerca de 80 mil em todo o Brasil a utilizar o sistema.</p>
+ 
+<h2>8.4    Requisitos Ambientais</h2>
