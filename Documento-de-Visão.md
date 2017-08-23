@@ -88,7 +88,7 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 
 <h1> 3: Descrições da Parte Interessada e do Usuário </h1>
 <h2> 3.1 Demográficos de Mercado </h2>
-
+<p align="justify">Segundo a Resolução/CD/FNDE no 38, de 16 de julho de 2009, a alimentação escolar é direito de todos os alunos da educação básica de escolas públicas brasileiras. Essa resolução está de acordo com a Constituição Federal, em seu art. 208, incisos IV e VII, que determina que ser dever do Estado promover recursos para também cumprir com esta finalidade e  atualmente os conselheiros não tem um método sofisticado para a correta realização desta resolução. </p>
 <p align="justify">Atualmente os CAE desempenham papéis de monitoramento e fiscalização da aplicação dos recursos, analisam relatórios de acompanhamento do PNAE e  prestações de contas, além de  comunicar possíveis irregularidades observadas. Tudo isso sem auxílio de tecnologias para desempenhar tais ações ou tirar quaisquer dúvidas durante suas atividades. </p>
 <p align="justify">Existem no mínimo cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil em todo o Brasil, que poderão usar nosso produto e por meio deste conseguir uma maior agilidade, suporte e organização no desempenho de suas atividades, tendo em vista que atualmente são utilizados de checklists em papel e muitas vezes não tem à mão toda a legislação e roteiros necessários para a executar seus trabalhos.</p>
 
