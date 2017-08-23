@@ -64,9 +64,8 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 * PNAE: Programa Nacional de Alimentação Escolar
 
 <h2> 1.4 Referências </h2>
-* [Template do documento](https://www.ibm.com/support/knowledgecenter/en/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm
-)
-* Material Previamente disponibilizado pelo TCU
+1. Template do Documento: https://www.ibm.com/support/knowledgecenter/en/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm
+ 
 
 <h2> 1.5 Visão geral </h2>
 
