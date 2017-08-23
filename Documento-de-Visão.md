@@ -8,7 +8,6 @@ Data|Versão|Descrição|Autor(es)
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 
 <h1> 1. Introdução </h1>	
-<p align="justify">Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.</p>
 <h2> 1.1 Propósito </h2>
 <p align="justify">Desenvolver uma aplicação web para auxiliar os conselheiros do CAE.</p>
 
