@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor(es)
 23/08/2017|0.7|Elaboração do sumário e da seção 1.4|Filipe Dias|
 23/08/2017|0.8|Elaboração das seções 7, 8.1, 8.2, 8.3|Caio Azevedo|
 23/08/2017|0.9|Especificação de Recursos Opcionais (5.2) e Obrigatórios (5.1)|Thiago Ferreira, João Carlos Porto e Gustavo Carvalho|
+23/08/2017|1.0|Ambiente do Usuário e Perspectiva do Produto|Gabriel Ziegler|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
@@ -112,6 +113,7 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 |A definir |A definir|
 
 <h2> 3.4 Ambiente do Usuário </h2>
+<p align="justify">A aplicação web estará disponível para acesso dos usuários em todos os navegadores e em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. É sugerido o uso da aplicação na versão mais atualizada do navegador Google Chrome para melhor experiência.</p>
 <h2> 3.5 Perfis das Partes Interessadas: </h2>
 <p align="justify">Com o objetivo de otimizar o processo de fiscalização e acompanhamento do PNAE, serão desenvolvidos recursos tecnológicos capazes de atender a demanda da CGU, Ministério Público, TCU e do CAE.</p>
 <p align="justify">A CGU é um órgão do Governo Federal responsável por realizar atividades relacionadas ao patrimônio público e a transparência da gestão. O Ministério Público é um órgão autônomo que defende a ordem jurídica, o regime democrático e os interesses da sociedade brasileira. O TCU é o órgão que administra os bens e valores públicos federais. Já o CAE é um conselho formado por setores da sociedade.  São 7 conselheiros: 1 representante do poder executivo, 2 representantes de entidades docentes discentes e trabalhadores na área da educação, 2 representantes de pais de alunos e 2 representantes indicados por entidades civis organizadas. </p>
@@ -126,6 +128,7 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 
 <h1> 4. Visão Geral do Produto </h1>
 <h2> 4.1 Perspectiva do Produto </h2>
+<p align="justify">O sistema irá oferecer uma maneira sistematizada, eficiente e ágil de controlar os dados gerados pelos conselheiros, alem de verificar como as verbas disponibilizadas para os programas do CAE estão sendo gastas. A organização desses dados de forma sistemática e segura promoverá a possibilidade de análise de dados que poderá dizer valores de verbas e pagamentos que se caracterizam anormais, ou seja dará uma maior transparência aos dados disponibilizados. Assim a tarefa do presidente de validar os dados dos conselheiros será facilitada e mais confiável.</p>
 <h2> 4.2 Resumo das Capacidades </h2>
 <h2> 4.3 Suposições e Dependências </h2>
 
