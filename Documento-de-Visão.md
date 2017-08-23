@@ -5,6 +5,7 @@ Data|Versão|Descrição|Autor(es)
 21/08/2017|0.3|Introdução e Propósito|João Carlos Porto|
 21/08/2017|0.4|Feitas seções 1.5, 3.1, 3.2 e Estruturação da seção 2.2|Caio Azevedo, Filipe Dias|
 21/08/2017|0.5|Elaboração da seção 3.5 e Edições|Amanda Pires|
+22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 
 <h1> 1. Introdução </h1>	
 <p align="justify">Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.</p>
@@ -12,7 +13,7 @@ Data|Versão|Descrição|Autor(es)
 <p align="justify">Desenvolver uma aplicação web para auxiliar os conselheiros do CAE.</p>
 
 <h2> 1.2 Escopo </h2>
-
+<p align="justify">Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento e melhor compreensão de dados gerados pelo PNAE, além de sanar dúvidas originadas em atividades de acompanhamento e fiscalização conduzida por conselheiros.</p>
 <h2> 1.3 Definições, acrônimos e abreviações: </h2>
 
 Alguns dos acrônimos, definições e abreviações usados ao longo deste documento são:
@@ -33,6 +34,7 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 
 <h1> 2. Posição </h1>
 <h2> 2.1 Oportunidade de Negócios </h2>
+<p align="justify">A maneira como se dá o controle e gestão das atividades dos conselheiros atualmente não se adequa às necessidades dos conselheiros do PNAE. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis sobre possíveis discrepâncias nas faturas.</p>
 <h2> 2.2 Instrução do Problema </h2>
 
 |O Problema||
