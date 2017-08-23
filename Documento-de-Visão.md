@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor(es)
 21/08/2017|0.4|Feitas seções 1.5, 3.1, 3.2 e Estruturação da seção 2.2|Caio Azevedo, Filipe Dias|
 21/08/2017|0.5|Elaboração da seção 3.5 e Edições|Amanda Pires|
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
-23/08/2017|0.7|Elaboração do sumário e das seções 1.4, 3.4, 4.1, 5.1 e 5.2, 7, 8.1, 8.2 e 8.3|Filipe Dias, Caio Azevedo, Gabriel Ziegler, Gustavo Carvalho, João Carlos, Thiago Ferreira|
+23/08/2017|0.7|Elaboração do sumário e das seções 1.4, 3.3, 3.4, 4.1, 5.1 e 5.2, 7, 8.1, 8.2 e 8.3|Filipe Dias, Caio Azevedo, Gabriel Ziegler, Gustavo Carvalho, João Carlos, Thiago Ferreira|
 
 
 ## Sumário
@@ -107,7 +107,8 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 
 |Nome|Descrição|
 |----|---------|
-|A definir |A definir|
+|Conselheiros|Usarão a aplicação para marcar consultas, checklist de informações, submeter relatorios de visitas |
+|Presidente|Receberão informações adicionadas pelos conselheiros e confirmarão os dados|
 
 <h2> 3.4 Ambiente do Usuário </h2>
 <p align="justify">A aplicação web estará disponível para acesso dos usuários em todos os navegadores e em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. É sugerido o uso da aplicação na versão mais atualizada do navegador Google Chrome para melhor experiência.</p>
