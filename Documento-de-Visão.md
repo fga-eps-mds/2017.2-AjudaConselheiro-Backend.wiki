@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor(es)
 21/08/2017|0.5|Elaboração da seção 3.5 e Edições|Amanda Pires|
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 23/08/2017|0.7|Elaboração do sumário e da seção 1.4|Filipe Dias|
+23/08/2017|0.8|Elaboração das seções 7, 8.1, 8.2, 8.3|Caio Azevedo|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
@@ -41,7 +42,11 @@ Data|Versão|Descrição|Autor(es)
 
 6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-6-restri%C3%A7%C3%B5es-)
 7. [Faixas de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-7-faixas-de-qualidade-)
-8. [Precedência e Prioridade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-8-preced%C3%AAncia-e-prioridade-)
+8. [Outros Requisitos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-8-outros-requisitos-do-produto-)
+* 8.1 [Requisitos de Usabilidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-81-requisitos-de-usabilidade-)
+* 8.1 [Requisitos do Sistema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-81-requisitos-do-sistema-)
+* 8.1 [Requisitos de Desempenho](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-81-requisitos-de-desempenho-)
+* 8.1 [Requisitos Ambientais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-81-requisitos-ambientais-)
 
 <h1> 1. Introdução </h1>	
 <p align="justify">Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.</p>
