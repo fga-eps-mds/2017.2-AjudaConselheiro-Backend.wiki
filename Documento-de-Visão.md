@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor(es)
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 23/08/2017|0.7|Elaboração do sumário e da seção 1.4|Filipe Dias|
 23/08/2017|0.8|Elaboração das seções 7, 8.1, 8.2, 8.3|Caio Azevedo|
+23/08/2017|0.9|Especificação de Recursos Opcionais (5.2) e Obrigatórios (5.1)|Thiago Ferreira, João Carlos Porto e Gustavo Carvalho|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
@@ -37,8 +38,8 @@ Data|Versão|Descrição|Autor(es)
 * 4.3 [Suposições e Dependências](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-43-suposi%C3%A7%C3%B5es-e-depend%C3%AAncias-)
 
 5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-5-recursos-do-produto-)
-* 5.1 [Recurso 1](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-51-recurso-1-)
-* 5.2 [Recurso 2](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-52-recurso-2-)
+* 5.1 [Recursos Obrigatórios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-51-recurso-1-)
+* 5.2 [Recursos Opcionais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-52-recurso-2-)
 
 6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-6-restri%C3%A7%C3%B5es-)
 7. [Faixas de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-7-faixas-de-qualidade-)
@@ -129,9 +130,29 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 <h2> 4.3 Suposições e Dependências </h2>
 
 <h1> 5. Recursos do Produto </h1>
-<h2> 5.1 Recurso 1. </h2>
-<h2> 5.2 Recurso 2. </h2>
-
+<p align="justify"> O Produto contará com os recursos listados abaixo,sendo os obrigatórios, tidos como prioridade em relação aos opcionais/desejáveis.</p>
+<h2> 5.1 <b>Recursos Obrigatórios</b> </h2>
+<h3>5.1.1 <b>Cadastramento de usuários</b></h3>
+<p align="justify">A aplicação contará com registros de usuários os quais serão restritos aos conselheiros e ao presidente. A aplicação proverá ao presidente poder de aprovação de cadastros de forma que, todo novo cadastro de conselheiro deverá ser aprovado pelo presidente.</p>
+<h3>5.1.2 <b>Agendamento de Visitas</b></h3>
+<p align="justify">Permitirá ao seu usuário criar uma lista de agendamento de visitas às escolas com o fim de acompanhar e fiscalizar o PNAE.</p>
+<h3>5.1.3 <b>Histórico de Visitas</b></h3>
+<p align="justify">Fornece um histórico de visitas, de forma a auxiliar no monitoramento de frequência das mesmas e otimizar a alocação destas para as escolas que precisam.</p>
+<h3>5.1.4 <b>Dados Escolares e dados pessoais dos Conselheiros/Presidentes</b></h3>
+<p align="justify">O sistema contará com dados das escolas como endereço, telefone, e também dados dos usuários como e-mail e telefone, por exemplo.</p>
+<h3>5.1.5 <b>Espaço para Denúncias</b></h3>
+<p align="justify">Área no ambiente digital para que os conselheiros possa fazer denúncias de possíveis irregularidades tanto em relação às escolas quanto o pessoal envolvido nas tarefas.</p>
+<h3>5.1.6 <b>Sincronização de Banco de dados para API</b></h3>
+<p align="justify">A API do Web App desenvolvido deverá se comunicar diretamente com o banco de dados, atuando em sincronia com este.</p>
+<h3>5.1.7 <b>Comunicação Indireta com o Aplicativo</b></h3>
+<p align="justify">O sistema deverá ter comunicação entre este (o WebApp) e o Aplicativo móvel.</p>
+<h3>5.1.8 <b><i>Checklist<i> das Informações</b></h3>
+<p align="justify">A aplicação web deverá ter disponível uma lista de checagem ou passos a serem seguidos para facilitar e agilizar o trabalho dos conselheiros.</p>
+<h2> 5.2 <b>Recursos Opcionais </b></h2>
+<h3>5.2.1 <b>Cartilha</b></h3>
+<p align="justify">O sistema deverá, caso  conter os dados da cartilha do PNAE.</p>
+<h3>5.2.2 <b>Hospedagem de Documentos</b></h3>
+<p align="justify">A plataforma deverá contar com uma opção de hospedagem de documentos e arquivos digitalizados.</p>
 <h1> 6. Restrições </h1>
 
 <h1>7:    Faixas de Qualidade</h1>
