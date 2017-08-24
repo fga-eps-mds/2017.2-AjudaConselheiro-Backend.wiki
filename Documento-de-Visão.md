@@ -175,13 +175,50 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |**<div align="center">Comentários/Problemas</div>**|-|
 
 <h2> 3.6 Perfis do Usuário </h2>
+<h2> 3.6.1 Conselheiros do CAE </h2>
+
+|**Representantes**|Conselheiros|
+|:---|:---|
+|**Descrição**|Atua na fiscalização de recursos destinados a alimentação escolar.|
+|**Responsabilidades**|Disponibilizar os dados sobre a merenda escolar.|
+|**Critérios de Sucesso**|Certificação da aplicação de recursos na alimentação de qualidade de estudantes de escolas públicas.|
+|**Envolvimento**|Alto|
+
+<h2> 3.6.2 Conselheiros do CAE </h2>
+
+|**Representantes**|Presidentes|
+|:---|:---|
+|**Descrição**|-|
+|**Responsabilidades**|Efetivar cadastro dos conselheiros.|
+|**Critérios de Sucess**o|-|
+|**Envolvimento** |Médio|
+
 <h2> 3.7 Principais Necessidades da Parte Interessada ou do Usuário </h2>
+
+|Necessidade|Prioridade|Interesses|Solução Atual|Solução proposta|
+|-----------|----------|----------|-------------|----------------|
+|Unificação de dados.|Alta.| Facilitar a introdução e verificação de dados.|Forma manual por meio de uso de formulários em papel.|Reunir em uma banco de dados através de um software todas as informações coletadas pelos conselheiros.|
+|Checklist.|Alta.|Tornar o trabalho do conselheiro mais ágil e preciso.|Lista de checagem e papel.|Reproduzir em um ambiente virtual a mesma lista de checagem, que será arquivada junto  aos dados coletados.|
+|Agenda de visitação dos conselheiros online.|Alta.|Poder verificar quais escolas estão sendo visitas.|-|Utilizar uma agenda digital para que os horários e dias de visitação esteja disponível para os presidentes do 
+CAE.|
+
 <h2> 3.8 Alternativas e Concorrência </h2>
+<p align="justify">A disponibilidade de ferramentas que tem a capacidade de atender as necessidades do cliente é quase escassa no mercado, deste modo levando a uma concorrência quase nula. 
+Em 2016 houve um desenvolvimento de um aplicativo por estudantes da Universidade Católica de Brasília(UCB), que tinha como alvo atender as necessidades proposta pelo TCU por meio de uma aplicação mobile para plataforma iOS. A ferramenta possuía requisitos fortes para torná-la um instrumento padrão para o uso dos conselheiros do CAE, porém seu estado atual de desenvolvimento e/ou conclusão é incerto e desconhecido.
+Atualmente o trabalho é realizado usando papel, onde todo o tipo de informação e observações vai em uma folha, porém não há facilidade de acesso posterior a mesma.</p>
 
 <h1> 4. Visão Geral do Produto </h1>
 <h2> 4.1 Perspectiva do Produto </h2>
 <p align="justify">O sistema irá oferecer uma maneira sistematizada, eficiente e ágil de controlar os dados gerados pelos conselheiros, alem de verificar como as verbas disponibilizadas para os programas do CAE estão sendo gastas. A organização desses dados de forma sistemática e segura promoverá a possibilidade de análise de dados que poderá dizer valores de verbas e pagamentos que se caracterizam anormais, ou seja dará uma maior transparência aos dados disponibilizados. Assim a tarefa do presidente de validar os dados dos conselheiros será facilitada e mais confiável.</p>
 <h2> 4.2 Resumo das Capacidades </h2>
+
+|Benefício para o Cliente|Recursos de Suporte|
+|------------------------|-------------------|
+|Facilidade no gerenciamento dos documentos.|A base de conhecimento ajuda a equipe de suporte a identificar rapidamente as correções e soluções alternativas conhecidas.|
+|Simplicidade no acessos aos dados coletados.|A compartilhamento de estatísticas e observações na plataforma comum gera uma melhor compreensão sobre cada contexto analisado pelos servidores e fiscalizadores.|
+|Agilidade na prestação de serviço.|A automação de alguns processos fornecido pelo ambiente digital resultará no aumento de produtividade e na qualidade do serviço dos servidores.|
+|Melhor gerenciamento de pessoal.|Melhor gerenciamento de pessoal.|
+
 <h2> 4.3 Suposições e Dependências </h2>
 
 <h1> 5. Recursos do Produto </h1>
