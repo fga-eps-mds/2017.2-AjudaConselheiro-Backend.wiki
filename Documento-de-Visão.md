@@ -44,8 +44,8 @@ Data|Versão|Descrição|Autor(es)
  * 4.2 [Resumo das Capacidades](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-42-resumo-das-capacidades-)
  * 4.3 [Suposições e Dependências](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#-43-suposi%C3%A7%C3%B5es-e-depend%C3%AAncias-)
 
-5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-5-recursos-do-produto-)
- * 5.1 [Recursos Obrigatórios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-51-recurso-1-)
+5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#-5-recursos-do-produto-)
+ * 5.1 [Recursos Obrigatórios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-51-recursos-obrigat%C3%B3rios-)
    * 5.1.1 [Cadastramento de Usuários](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#511-cadastramento-de-usu%C3%A1rios)
    * 5.1.2 [Agendamento de Visitas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#512-agendamento-de-visitas)
    * 5.1.3 [Histórico de Visitas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#513-hist%C3%B3rico-de-visitas)
@@ -55,7 +55,7 @@ Data|Versão|Descrição|Autor(es)
    * 5.1.7 [Comunicação Indireta com o Aplicativo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#517-comunica%C3%A7%C3%A3o-indireta-com-o-aplicativo)
    * 5.1.8 [_Checklist_ das Informações](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#518-checklist-das-informa%C3%A7%C3%B5es)
 
- * 5.2 [Recursos Opcionais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-52-recurso-2-)
+ * 5.2 [Recursos Opcionais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-52-recursos-opcionais-)
    * 5.2.1 [Cartilha](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#521-cartilha)
    * 5.2.2 [Hospedagem de Documentos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#522-hospedagem-de-documentos)
 
@@ -238,7 +238,7 @@ Atualmente o trabalho é realizado usando papel, onde todo o tipo de informaçã
 <p align="justify"> O Produto contará com os recursos listados abaixo,sendo os obrigatórios, tidos como prioridade em relação aos opcionais/desejáveis.</p>
 <h2> 5.1 <b>Recursos Obrigatórios</b> </h2>
 <h3>5.1.1 <b>Cadastramento de usuários</b></h3>
-<p align="justify">A aplicação contará com registros de usuários os quais serão restritos aos conselheiros e ao presidente. A aplicação proverá ao presidente poder de aprovação de cadastros de forma que, todo novo cadastro de conselheiro deverá ser aprovado pelo presidente.</p>
+<p align="justify">A aplicação contará com registros de usuários os quais serão restritos aos conselheiros e aos presidentes. A aplicação proverá ao presidente poder de aprovação de cadastros de forma que, todo novo cadastro de conselheiro deverá ser aprovado pelo presidente.</p>
 <h3>5.1.2 <b>Agendamento de Visitas</b></h3>
 <p align="justify">Permitirá ao seu usuário criar uma lista de agendamento de visitas às escolas com o fim de acompanhar e fiscalizar o PNAE.</p>
 <h3>5.1.3 <b>Histórico de Visitas</b></h3>
@@ -255,7 +255,7 @@ Atualmente o trabalho é realizado usando papel, onde todo o tipo de informaçã
 <p align="justify">A aplicação web deverá ter disponível uma lista de checagem ou passos a serem seguidos para facilitar e agilizar o trabalho dos conselheiros.</p>
 <h2> 5.2 <b>Recursos Opcionais </b></h2>
 <h3>5.2.1 <b>Cartilha</b></h3>
-<p align="justify">O sistema deverá, caso  conter os dados da cartilha do PNAE.</p>
+<p align="justify">O sistema deverá conter os dados da cartilha do PNAE.</p>
 <h3>5.2.2 <b>Hospedagem de Documentos</b></h3>
 <p align="justify">A plataforma deverá contar com uma opção de hospedagem de documentos e arquivos digitalizados.</p>
 
