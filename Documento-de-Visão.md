@@ -7,45 +7,49 @@ Data|Versão|Descrição|Autor(es)
 21/08/2017|0.5|Elaboração da seção 3.5 e Edições|Amanda Pires|
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 23/08/2017|0.7|Elaboração do sumário e das seções 1.4, 3.3, 3.4, 4.1, 5.1 e 5.2, 7, 8.1, 8.2 e 8.3|Filipe Dias, Caio Azevedo, Gabriel Ziegler, Gustavo Carvalho, João Carlos, Thiago Ferreira|
+23/08/2017|1.0|Correção do sumário e da seção 1.4. Elaboração da seção 1.5, 3.5.2, 3.5.3|Filipe Dias|
 
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
-* 1.1 [Propósito](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-11-prop%C3%B3sito-)
-* 1.2 [Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-12-escopo-)
-* 1.3 [Definições, acrônimos e abreviações](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es-)
-* 1.4 [Referências](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-14-refer%C3%AAncias-)
-* 1.5 [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-15-vis%C3%A3o-geral-)
+ * 1.1 [Propósito](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-11-prop%C3%B3sito-)
+ * 1.2 [Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-12-escopo-)
+ * 1.3 [Definições, acrônimos e abreviações](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es-)
+ * 1.4 [Referências](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-14-refer%C3%AAncias-)
+ * 1.5 [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-15-vis%C3%A3o-geral-)
 
 2. [Posição](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-2-posi%C3%A7%C3%A3o-)
-* 2.1 [Oportunidade De Negócios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-21-oportunidade-de-neg%C3%B3cios-)
-* 2.2 [Instrução do Problema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-22-instru%C3%A7%C3%A3o-do-problema-)
+ * 2.1 [Oportunidade De Negócios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-21-oportunidade-de-neg%C3%B3cios-)
+ * 2.2 [Instrução do Problema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-22-instru%C3%A7%C3%A3o-do-problema-)
 
 3. [Descrições da Parte Interessada e do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-3-descri%C3%A7%C3%B5es-da-parte-interessada-e-do-usu%C3%A1rio-)
-* 3.1 [Demográficos de Mercado](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-31-demogr%C3%A1ficos-de-mercado-)
-* 3.2 [Resumo da Parte Interessada](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-32-resumo-da-parte-interessada-)
-* 3.3 [Resumo do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-33-resumo-do-usu%C3%A1rio-)
-* 3.4 [Ambiente do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-34-ambiente-do-usu%C3%A1rio-)
-* 3.5 [Perfis das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-35-perfis-das-partes-interessadas-)
-* 3.6 [Perfis do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-36-perfis-do-usu%C3%A1rio-)
-* 3.7 [Principais Necessidades da Parte Interessada ou do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-37-principais-necessidades-da-parte-interessada-ou-do-usu%C3%A1rio-)
+ * 3.1 [Demográficos de Mercado](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-31-demogr%C3%A1ficos-de-mercado-)
+ * 3.2 [Resumo da Parte Interessada](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-32-resumo-da-parte-interessada-)
+ * 3.3 [Resumo do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-33-resumo-do-usu%C3%A1rio-)
+ * 3.4 [Ambiente do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-34-ambiente-do-usu%C3%A1rio-)
+ * 3.5 [Perfis das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-35-perfis-das-partes-interessadas-)
+  * 3.5.1 [Equipe de Gestão de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#351-equipe-de-gest%C3%A3o-de-projeto)
+  * 3.5.2 [Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#352-equipe-de-desenvolvimento)
+ * 3.5.3 [Equipe de Avaliação](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#353-equipe-de-avalia%C3%A7%C3%A3oorienta%C3%A7%C3%A3o)
+ * 3.6 [Perfis do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-36-perfis-do-usu%C3%A1rio-)
+ * 3.7 [Principais Necessidades da Parte Interessada ou do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-37-principais-necessidades-da-parte-interessada-ou-do-usu%C3%A1rio-)
 * 3.8 [Alternativas e Concorrência](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-38-alternativas-e-concorr%C3%AAncia-)
 
 4. [Visão Geral do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-4-vis%C3%A3o-geral-do-produto-)
-* 4.1 [Perspectiva do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-41-perspectiva-do-produto-)
-* 4.2 [Resumo das Capacidades](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-42-resumo-das-capacidades-)
-* 4.3 [Suposições e Dependências](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-43-suposi%C3%A7%C3%B5es-e-depend%C3%AAncias-)
+ * 4.1 [Perspectiva do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-41-perspectiva-do-produto-)
+ * 4.2 [Resumo das Capacidades](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-42-resumo-das-capacidades-)
+ * 4.3 [Suposições e Dependências](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#-43-suposi%C3%A7%C3%B5es-e-depend%C3%AAncias-)
 
 5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-5-recursos-do-produto-)
-* 5.1 [Recursos Obrigatórios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-51-recurso-1-)
-* 5.2 [Recursos Opcionais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-52-recurso-2-)
+ * 5.1 [Recursos Obrigatórios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-51-recurso-1-)
+ * 5.2 [Recursos Opcionais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-52-recurso-2-)
 
 6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-6-restri%C3%A7%C3%B5es-)
 7. [Faixas de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#7----faixas-de-qualidade)
 8. [Outros Requisitos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#8----outros-requisitos-do-produto)
-* 8.1 [Requisitos de Usabilidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#81----requisitos-de-usabilidade)
-* 8.2 [Requisitos do Sistema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#82----requisitos-do-sistema)
-* 8.3 [Requisitos de Desempenho](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#83----requisitos-de-desempenho)
+ * 8.1 [Requisitos de Usabilidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#81----requisitos-de-usabilidade)
+ * 8.2 [Requisitos do Sistema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#82----requisitos-do-sistema)
+ * 8.3 [Requisitos de Desempenho](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#83----requisitos-de-desempenho)
 
 <h1> 1. Introdução </h1>	
 <p align="justify">Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.</p>
@@ -67,13 +71,15 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 * UnB: Universidade de Brasília
 * PNAE: Programa Nacional de Alimentação Escolar
 
-<h2> 1.4 Referências </h2>
-1. Template do Documento: https://www.ibm.com/support/knowledgecenter/en/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm
+## 1.4 Referências 
+* 1 [Template do Documento](https://www.ibm.com/support/knowledgecenter/en/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm)
+* 2 Material Disponibilizado pelo TCU
  
 
 <h2> 1.5 Visão geral </h2>
 
-<p align="justify">Este documento detalha as características do software, classificando problemas que influenciaram na criação dessa solução em um software. O documento se divide na problemática que levou à criação do software, nas partes interessadas em tal criação, e por fim, nos recursos, restrições e requisitos do produto. </p>
+<p align="justify">Este documento define, as principais características do website, desde a definição do problema até as especificações das funcionalidades propostas para a solução, o documento é separado em tópicos, onde cada um irá abordar uma característica diferente do projeto. 
+O primeiro tópico é a introdução, onde a finalidade do documento é descrita. O segundo tópico tem como objetivo explicar as oportunidades de negócios, realizar uma descrição geral do problema que pretendemos solucionar e qual seria a sua posição no mercado. O terceiro tópico, abordará os envolvidos no projeto, incluindo perfis de usuário, principais necessidades dos envolvidos e dos usuários, e os concorrentes que atuam no mercado. O quarto tópico descreve a visão geral do projeto, contendo um resumo sobre benefícios para o cliente e recursos de suporte existentes. O quinto tópico irá abordar as principais capacidades da aplicação de forma clara e objetiva. O sexto tópico irá descrever as principais restrições existentes no projeto. O sétimo tópico irá abordar alguns requisitos não funcionais da aplicação. Por fim, o oitavo tópico irá definir as prioridades dos diferentes recursos do sistema.</p>
 
 <h1> 2. Posição </h1>
 <h2> 2.1 Oportunidade de Negócios </h2>
@@ -119,14 +125,27 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 <p align="justify">Em relação ao sistema a ser desenvolvidos, todas as partes interessadas se caracterizam como um usuário informal, já que não possuem domínio do conhecimento técnico, e todas terão como recompensa um processo de fiscalização mais transparente, dinâmico e rápido.</p>
 <p align="justify">As auditorias nas escolas públicas (fizcalização) são feitas pelo CAE com um agente sanitário e os relatórios referentes a essas auditorias serão passados aos órgão públicos citados anteriormente.</p>
 <p align="justify">As equipes de MDS e GPP são formadas por alunos desenvolvedores e gestores e possuem perfis de usuários avançados, já que possuem experiência técnica com o projeto. A organização e o bom desempenho dessas equipes são fundamentais no sucessos dos órgãos interessados.</p>
-<h3> 3.5.1 Equipe de Gestão de Projeto </h3>
-|Representantes|Gabriel Viana, Thiago Felix, Matheus Oliveira, Stefânia Bezerra, Iolane Andrade|
+
+### 3.5.1 Equipe de Gestão de Projeto
+
+### 3.5.2 Equipe de Desenvolvimento
+|Representantes|Amanda Pires, Caio Azevedo, Filipe Dias, Gabriel Ziegler, Gustavo Barbosa, João Carlos, Thiago Ferreira|
 |----------------|-------|
-|**<div align="center">Descrição</div>**|Gerentes de Projeto|
-|**<div align="center">Tipo</div>**|Estudantes de Engenharia de Software da Universidade de Brasília da disciplina Gestão de Portfólios e Projetos de Software|
-|**<div align="center">Responsabilidades</div>**|Estabelecer prazos e metas, organizar a equipe de desenvolvimento, administrar os riscos e completar os objetivos propostos|
-|**<div align="center">Critérios de Sucesso</div>**|Gerenciar corretamente os alunos de MDS e possíveis riscos que possam aparecer no decorrer do desenvolvimento do projeto, assim como entregar um produto de qualidade ao cliente|
+|**<div align="center">Descrição</div>**|Desenvolvedores|
+|**<div align="center">Tipo</div>**|Estudantes de Engenharia de Software da Universidade de Brasília da disciplina Métodos de Desenvolvimento de Software.|
+|**<div align="center">Responsabilidades</div>**|Desenvolvimento, implementação e realização de testes da aplicação|
+|**<div align="center">Critérios de Sucesso</div>**|Entregar o software com as funções requisitadas funcionando e dentro do prazo|
 |**<div align="center">Envolvimento</div>**|Alto|
+|**<div align="center">Comentários/Problemas</div>**|-|
+
+### 3.5.3 Equipe de Avaliação/Orientação
+|Representantes|Dra. Carla Rocha, Coaches|
+|----------------|-------|
+|**<div align="center">Descrição</div>**|Equipe de avaliação das equipes de GPP e MDS|
+|**<div align="center">Tipo</div>**|Professor e Coaches das disciplinas|
+|**<div align="center">Responsabilidades</div>**|Direcionar os alunos durante o semestre |
+|**<div align="center">Critérios de Sucesso</div>**|A entrega do projeto e sua referente documentação de forma completa e correta para o cliente.|
+|**<div align="center">Envolvimento</div>**|Médio-Alto|
 |**<div align="center">Comentários/Problemas</div>**|-|
 
 <h2> 3.6 Perfis do Usuário </h2>
