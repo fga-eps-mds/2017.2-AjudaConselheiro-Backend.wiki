@@ -8,7 +8,8 @@ Data|Versão|Descrição|Autor(es)
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 23/08/2017|0.7|Elaboração do sumário e das seções 1.4, 3.3, 3.4, 4.1, 5.1 e 5.2, 7, 8.1, 8.2 e 8.3|Filipe Dias, Caio Azevedo, Gabriel Ziegler, Gustavo Carvalho, João Carlos, Thiago Ferreira|
 23/08/2017|1.0|Correção do sumário e da seção 1.4. Elaboração da seção 1.5, 3.5.1, 3.5.2, 3.5.3|Filipe Dias, Caio Azevedo|
-24/08/2017|1.1|Ajustes na seção 3.1 e Desenvolvimento 2.2; Alteração 2.2 e Desenvolvimento 2.3;Desenvolvimento 3.6,3.7,3.8 e 4.2|João Carlos Porto; Amanda Pires;Gustavo Barbosa|
+24/08/2017|1.1|Ajustes na seção 3.1 e Desenvolvimento 2.2; Alteração 2.2 e Desenvolvimento 2.3; Desenvolvimento 3.6,3.7,3.8 e 4.2|João Carlos Porto; Amanda Pires; Gustavo Barbosa|
+24/08/2017|1.2|Revisão|Filipe Dias|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
@@ -21,6 +22,7 @@ Data|Versão|Descrição|Autor(es)
 2. [Posição](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-2-posi%C3%A7%C3%A3o-)
  * 2.1 [Oportunidade De Negócios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-21-oportunidade-de-neg%C3%B3cios-)
  * 2.2 [Instrução do Problema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-22-instru%C3%A7%C3%A3o-do-problema-)
+ * 2.3 [Instrução de Posição do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)
 
 3. [Descrições da Parte Interessada e do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-3-descri%C3%A7%C3%B5es-da-parte-interessada-e-do-usu%C3%A1rio-)
  * 3.1 [Demográficos de Mercado](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-31-demogr%C3%A1ficos-de-mercado-)
@@ -28,12 +30,14 @@ Data|Versão|Descrição|Autor(es)
  * 3.3 [Resumo do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-33-resumo-do-usu%C3%A1rio-)
  * 3.4 [Ambiente do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-34-ambiente-do-usu%C3%A1rio-)
  * 3.5 [Perfis das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-35-perfis-das-partes-interessadas-)
-  * 3.5.1 [Equipe de Gestão de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#351-equipe-de-gest%C3%A3o-de-projeto)
-  * 3.5.2 [Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#352-equipe-de-desenvolvimento)
- * 3.5.3 [Equipe de Avaliação](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#353-equipe-de-avalia%C3%A7%C3%A3oorienta%C3%A7%C3%A3o)
+   * 3.5.1 [Equipe de Gestão de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#351-equipe-de-gest%C3%A3o-de-projeto)
+   * 3.5.2 [Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#352-equipe-de-desenvolvimento)
+   * 3.5.3 [Equipe de Avaliação](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#353-equipe-de-avalia%C3%A7%C3%A3oorienta%C3%A7%C3%A3o)
  * 3.6 [Perfis do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-36-perfis-do-usu%C3%A1rio-)
+   * 3.6.1 [Conselheiros do CAE](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-361-conselheiros-do-cae-)
+   * 3.6.2 [Presidentes do CAE](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#-362-presidentes-do-cae-)
  * 3.7 [Principais Necessidades da Parte Interessada ou do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-37-principais-necessidades-da-parte-interessada-ou-do-usu%C3%A1rio-)
-* 3.8 [Alternativas e Concorrência](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-38-alternativas-e-concorr%C3%AAncia-)
+ * 3.8 [Alternativas e Concorrência](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-38-alternativas-e-concorr%C3%AAncia-)
 
 4. [Visão Geral do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-4-vis%C3%A3o-geral-do-produto-)
  * 4.1 [Perspectiva do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-41-perspectiva-do-produto-)
@@ -42,22 +46,33 @@ Data|Versão|Descrição|Autor(es)
 
 5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-5-recursos-do-produto-)
  * 5.1 [Recursos Obrigatórios](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-51-recurso-1-)
+   * 5.1.1 [Cadastramento de Usuários](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#511-cadastramento-de-usu%C3%A1rios)
+   * 5.1.2 [Agendamento de Visitas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#512-agendamento-de-visitas)
+   * 5.1.3 [Histórico de Visitas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#513-hist%C3%B3rico-de-visitas)
+   * 5.1.4 [Dados Escolares e Dados Pessoais dos Conselheiros/Presidentes](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#514-dados-escolares-e-dados-pessoais-dos-conselheirospresidentes)
+   * 5.1.5 [Espaço para Denúncias](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#515-espa%C3%A7o-para-den%C3%BAncias)
+   * 5.1.6 [Sincronização de Banco de Dados para API](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#516-sincroniza%C3%A7%C3%A3o-de-banco-de-dados-para-api)
+   * 5.1.7 [Comunicação Indireta com o Aplicativo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#517-comunica%C3%A7%C3%A3o-indireta-com-o-aplicativo)
+   * 5.1.8 [_Checklist_ das Informações](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#518-checklist-das-informa%C3%A7%C3%B5es)
+
  * 5.2 [Recursos Opcionais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-52-recurso-2-)
+   * 5.2.1 [Cartilha](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#521-cartilha)
+   * 5.2.2 [Hospedagem de Documentos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#522-hospedagem-de-documentos)
 
 6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-6-restri%C3%A7%C3%B5es-)
 7. [Faixas de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#7----faixas-de-qualidade)
 8. [Outros Requisitos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#8----outros-requisitos-do-produto)
- * 8.1 [Requisitos de Usabilidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#81----requisitos-de-usabilidade)
- * 8.2 [Requisitos do Sistema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#82----requisitos-do-sistema)
- * 8.3 [Requisitos de Desempenho](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#83----requisitos-de-desempenho)
+   * 8.1 [Requisitos de Usabilidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#81----requisitos-de-usabilidade)
+   * 8.2 [Requisitos do Sistema](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#82----requisitos-do-sistema)
+   * 8.3 [Requisitos de Desempenho](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#83----requisitos-de-desempenho)
 
 <h1> 1. Introdução </h1>	
 <p align="justify">Este documento visa descrever o funcionamento geral do software, detalhando cada passo seguido pelos desenvolvedores e caracterizando o mesmo, buscando reduzir ao máximo os riscos do produto, protegendo os desenvolvedores e os clientes.</p>
 <h2> 1.1 Propósito </h2>
-<p align="justify">Desenvolver uma aplicação web para auxiliar os conselheiros do CAE.</p>
+<p align="justify">Desenvolver uma aplicação web para auxiliar os conselheiros do Conselho de Alimentação Escolar.</p>
 
 <h2> 1.2 Escopo </h2>
-<p align="justify">Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento e melhor compreensão de dados gerados pelo PNAE, além de sanar dúvidas originadas em atividades de acompanhamento e fiscalização conduzida por conselheiros.</p>
+<p align="justify">Este projeto tem como finalidade suprir a necessidade de controle, gerenciamento e melhor compreensão de dados gerados pelo Programa Nacional de Alimentação Escolar, além de sanar dúvidas originadas em atividades de acompanhamento e fiscalização conduzida por conselheiros.</p>
 <h2> 1.3 Definições, acrônimos e abreviações </h2>
 
 Alguns dos acrônimos, definições e abreviações usados ao longo deste documento são:
@@ -77,9 +92,9 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 * 2 Material Disponibilizado pelo TCU
  
 
-<h2> 1.5 Visão geral </h2>
+## 1.5 Visão geral 
 
-<p align="justify">Este documento define, as principais características do website, desde a definição do problema até as especificações das funcionalidades propostas para a solução, o documento é separado em tópicos, onde cada um irá abordar uma característica diferente do projeto. 
+<p align="justify">Este documento define, as principais características do website, desde a definição do problema até as especificações das funcionalidades propostas para a solução. O documento é separado em tópicos, onde cada um irá abordar uma característica diferente do projeto. 
 O primeiro tópico é a introdução, onde a finalidade do documento é descrita. O segundo tópico tem como objetivo explicar as oportunidades de negócios, realizar uma descrição geral do problema que pretendemos solucionar e qual seria a sua posição no mercado. O terceiro tópico, abordará os envolvidos no projeto, incluindo perfis de usuário, principais necessidades dos envolvidos e dos usuários, e os concorrentes que atuam no mercado. O quarto tópico descreve a visão geral do projeto, contendo um resumo sobre benefícios para o cliente e recursos de suporte existentes. O quinto tópico irá abordar as principais capacidades da aplicação de forma clara e objetiva. O sexto tópico irá descrever as principais restrições existentes no projeto. O sétimo tópico irá abordar alguns requisitos não funcionais da aplicação. Por fim, o oitavo tópico irá definir as prioridades dos diferentes recursos do sistema.</p>
 
 <h1> 2. Posição </h1>
@@ -88,7 +103,7 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 <p align="justify">A maneira como se dá o controle e gestão das atividades dos conselheiros atualmente não se adequa às necessidades dos conselheiros do PNAE. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis sobre possíveis discrepâncias nas faturas.</p>
 <h2> 2.2 Instrução do Problema </h2>
 
-<p align="justify">Infelizmente hoje a fiscalização dos recursos advindos do FNDE ao PNAE é um procedimento arcaico, já que todas atividades são realizadas manualmente. Sabe-se que esse processo é realizado pelos Conselheiros, sendo que estes deparam-se com diversos problemas na hora do cumprimentos de suas tarefas, tais como:</p>
+<p align="justify">Infelizmente, hoje a fiscalização dos recursos advindos do FNDE ao PNAE é um procedimento arcaico, já que todas atividades são realizadas manualmente. Sabe-se que esse processo é realizado pelos Conselheiros, sendo que estes deparam-se com diversos problemas na hora do cumprimentos de suas tarefas, tais como:</p>
 <ul>
   <li> Falta de informação, pois em caso de dúvidas ao fazer as auditorias, não possuem meios para buscar as informações;</li>
   <li> Falta de meios para o armazenamento e compartilhamento das informações coletadas, já que as informações são documentada em folhas de papéis; </li>
@@ -174,8 +189,8 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |**<div align="center">Envolvimento</div>**|Médio-Alto|
 |**<div align="center">Comentários/Problemas</div>**|-|
 
-<h2> 3.6 Perfis do Usuário </h2>
-<h2> 3.6.1 Conselheiros do CAE </h2>
+## 3.6 Perfis do Usuário 
+### 3.6.1 Conselheiros do CAE </h2>
 
 |**Representantes**|Conselheiros|
 |:---|:---|
@@ -184,7 +199,7 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |**Critérios de Sucesso**|Certificação da aplicação de recursos na alimentação de qualidade de estudantes de escolas públicas.|
 |**Envolvimento**|Alto|
 
-<h2> 3.6.2 Conselheiros do CAE </h2>
+### 3.6.2 Presidentes do CAE 
 
 |**Representantes**|Presidentes|
 |:---|:---|
@@ -219,8 +234,6 @@ Atualmente o trabalho é realizado usando papel, onde todo o tipo de informaçã
 |Agilidade na prestação de serviço.|A automação de alguns processos fornecido pelo ambiente digital resultará no aumento de produtividade e na qualidade do serviço dos servidores.|
 |Melhor gerenciamento de pessoal.|Melhor gerenciamento de pessoal.|
 
-<h2> 4.3 Suposições e Dependências </h2>
-
 <h1> 5. Recursos do Produto </h1>
 <p align="justify"> O Produto contará com os recursos listados abaixo,sendo os obrigatórios, tidos como prioridade em relação aos opcionais/desejáveis.</p>
 <h2> 5.1 <b>Recursos Obrigatórios</b> </h2>
@@ -245,12 +258,14 @@ Atualmente o trabalho é realizado usando papel, onde todo o tipo de informaçã
 <p align="justify">O sistema deverá, caso  conter os dados da cartilha do PNAE.</p>
 <h3>5.2.2 <b>Hospedagem de Documentos</b></h3>
 <p align="justify">A plataforma deverá contar com uma opção de hospedagem de documentos e arquivos digitalizados.</p>
-<h1> 6. Restrições </h1>
 
-<h1>7:    Faixas de Qualidade</h1>
+<h1> 6. Restrições </h1>
+<p align="justify">O atual projeto da aplicação não apresenta nenhuma restrição que possa interferir no seu funcionamento correto ou até mesmo na  corrupção do mesmo</p>
+
+<h1>7.    Faixas de Qualidade</h1>
 <p align="justify">O sistema deve ser utilizado em qualquer dispositivo que suporte o navegador Google Chrome com acesso a internet, de forma estável e com eficiência. Visando atender as necessidades do cliente e conseguir uma maior agilidade, suporte e organização no desempenho de suas atividades.</p>
 
-<h1>8:    Outros Requisitos do Produto</h1>
+<h1>8.    Outros Requisitos do Produto</h1>
 
 <h2>8.1    Requisitos de Usabilidade</h2>
 <p align="justify">A interface do sistema deve ser organizada de forma que qualquer usuário, que tenha acesso a ele, possa usufruir facilmente de todas as suas funcionalidades, levando em consideração que esse contato com o sistema se dê de forma intuitiva, agradável e funcional.</p>
