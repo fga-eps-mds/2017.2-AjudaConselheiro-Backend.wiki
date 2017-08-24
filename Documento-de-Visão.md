@@ -119,6 +119,15 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 <p align="justify">Em relação ao sistema a ser desenvolvidos, todas as partes interessadas se caracterizam como um usuário informal, já que não possuem domínio do conhecimento técnico, e todas terão como recompensa um processo de fiscalização mais transparente, dinâmico e rápido.</p>
 <p align="justify">As auditorias nas escolas públicas (fizcalização) são feitas pelo CAE com um agente sanitário e os relatórios referentes a essas auditorias serão passados aos órgão públicos citados anteriormente.</p>
 <p align="justify">As equipes de MDS e GPP são formadas por alunos desenvolvedores e gestores e possuem perfis de usuários avançados, já que possuem experiência técnica com o projeto. A organização e o bom desempenho dessas equipes são fundamentais no sucessos dos órgãos interessados.</p>
+<h3> 3.5.1 Equipe de Gestão de Projeto </h3>
+|Representantes|Gabriel Viana, Thiago Felix, Matheus Oliveira, Stefânia Bezerra, Iolane Andrade|
+|----------------|-------|
+|**<div align="center">Descrição</div>**|Gerentes de Projeto|
+|**<div align="center">Tipo</div>**|Estudantes de Engenharia de Software da Universidade de Brasília da disciplina Gestão de Portfólios e Projetos de Software|
+|**<div align="center">Responsabilidades</div>**|Estabelecer prazos e metas, organizar a equipe de desenvolvimento, administrar os riscos e completar os objetivos propostos|
+|**<div align="center">Critérios de Sucesso</div>**|Gerenciar corretamente os alunos de MDS e possíveis riscos que possam aparecer no decorrer do desenvolvimento do projeto, assim como entregar um produto de qualidade ao cliente|
+|**<div align="center">Envolvimento</div>**|Alto|
+|**<div align="center">Comentários/Problemas</div>**|-|
 
 <h2> 3.6 Perfis do Usuário </h2>
 <h2> 3.7 Principais Necessidades da Parte Interessada ou do Usuário </h2>
