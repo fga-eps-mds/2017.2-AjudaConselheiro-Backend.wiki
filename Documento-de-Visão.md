@@ -8,8 +8,7 @@ Data|Versão|Descrição|Autor(es)
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 23/08/2017|0.7|Elaboração do sumário e das seções 1.4, 3.3, 3.4, 4.1, 5.1 e 5.2, 7, 8.1, 8.2 e 8.3|Filipe Dias, Caio Azevedo, Gabriel Ziegler, Gustavo Carvalho, João Carlos, Thiago Ferreira|
 23/08/2017|1.0|Correção do sumário e da seção 1.4. Elaboração da seção 1.5, 3.5.1, 3.5.2, 3.5.3|Filipe Dias, Caio Azevedo|
-23/08/2017|1.1|Ajustes na seção 3.1, Desenvolvimento 2.2|João Carlos Porto|
-
+23/08/2017|1.1|Ajustes na seção 3.1 e Desenvolvimento 2.2; Alteração 2.2 e Desenvolvimento 2.3|João Carlos Porto; Amanda Pires|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
@@ -72,7 +71,8 @@ Alguns dos acrônimos, definições e abreviações usados ao longo deste docume
 * UnB: Universidade de Brasília
 * PNAE: Programa Nacional de Alimentação Escolar
 
-## 1.4 Referências 
+<h2> 1.4 Referências </h2>
+
 * 1 [Template do Documento](https://www.ibm.com/support/knowledgecenter/en/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm)
 * 2 Material Disponibilizado pelo TCU
  
@@ -84,14 +84,31 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 
 <h1> 2. Posição </h1>
 <h2> 2.1 Oportunidade de Negócios </h2>
+
 <p align="justify">A maneira como se dá o controle e gestão das atividades dos conselheiros atualmente não se adequa às necessidades dos conselheiros do PNAE. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis sobre possíveis discrepâncias nas faturas.</p>
 <h2> 2.2 Instrução do Problema </h2>
 
-|O Problema||
-|----------------|-------|
-|**<div align="center">Afetados</div>**||
-|**<div align="center">Impacto</div>**|Os conselheiros não têm onde consultar informações necessárias para o melhor cumprimento de suas atividades.|
-|**<div align="center">Possível Solução</div>**|Um sistema que faça a coleta e armazenagem de todos os dados e registros feitos pelos conselheiro e assim possibilitando uma fiscalização integra.|
+<p align="justify">Infelizmente hoje a fiscalização dos recursos advindos do FNDE ao PNAE é um procedimento arcaico, já que todas atividades são realizadas manualmente. Sabe-se que esse processo é realizado pelos Conselheiros, sendo que estes deparam-se com diversos problemas na hora do cumprimentos de suas tarefas, tais como:</p>
+<ul>
+  <li> Falta de informação, pois em caso de dúvidas ao fazer as auditorias, não possuem meios para buscar as informações;</li>
+  <li> Falta de meios para o armazenamento e compartilhamento das informações coletadas, já que as informações são documentada em folhas de papéis; </li>
+  <li>Falta de meios para  a organização sistemática das informações coletadas, em vista que todos os dados coletados nas auditorias, o parecer do agente de vigilância sanitária, e-mails trocados, entre outros, são impressos e entregues ao CAE; </li>
+  <li>Falta de automação, todas as atividades são feitas manualmente.</li>
+</ul>
+<p align="justify">Esses problemas afetam diretamente o desempenho da fiscalização e acompanhamento realizados pelos Conselheiros, cujo impacto é a fragilidade no gerenciamento das merendas escolares (perda de qualidade da comida, falta de recursos financeiros, estudante mal alimentado). Desse modo, uma solução seria um sistema que faça a coleta e o armazenamento de todos os dados e registros feitos pelos conselheiro, o agendamento de visitas nas escolas, e-mails automatizados, entre outros, possibilitando uma fiscalização correta.</p>
+
+<h2> 2.3 Instrução de Posição do Produto
+
+<p align="justify">No contexto do problema relatado anteriormente, foi proposta uma solução web para potencializar e modernizar o processo de fiscalização dos recursos destinados às merendas escolares das escolas públicas brasileiras. A solução consiste em um website para auxiliar e facilitar as auditorias feitas nas escolas pelos Conselheiros. Com esse produto, os Conselheiros poderão agendar visitas nas escolas urbanas e rurais, convidar um agente de vigilância sanitária, fazer denúncias aos órgãos competentes caso vejam irregularidades, ter um formulário pronto para coletar dados das auditorias, entre outros. Sendo assim, a solução se caracteriza como um website para a fiscalização dos recursos destinados às merendas escolares, sem concorrência no mercado.</p>
+<p align="justify">Aos conselheiros, que são os usuários do sistema, o produto final irá aprimorar a eficiência de processos, a comunicação entre as partes interessadas, a organização das informações, agilidade no agendamento das visitas e a transparência nos trâmites dos recursos financeiros. Nessa conjuntura,  torna-se clara a sua importância e seus impactos na gestão de certos recursos federais.</p>
+
+|Tópico  |Descrição|
+--------|---------
+|Para |Os conselheiros| 
+|Que  |Necessitam de amparo tecnológico para coletar dados e tirar possíveis dúvidas|
+|O    |Ajuda Conselheiro|
+|Diferente do|Não possui nenhum concorrente|
+|Nosso produto|É um alternativa funcional para o problema existente disponibilizando roteiros e checklists,  legislação para consulta e agendamentos de visitas|
 
 <h1> 3: Descrições da Parte Interessada e do Usuário </h1>
 <h2> 3.1 Demográficos de Mercado </h2>
