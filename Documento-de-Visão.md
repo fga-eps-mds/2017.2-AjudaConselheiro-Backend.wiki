@@ -127,6 +127,14 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 <p align="justify">As equipes de MDS e GPP são formadas por alunos desenvolvedores e gestores e possuem perfis de usuários avançados, já que possuem experiência técnica com o projeto. A organização e o bom desempenho dessas equipes são fundamentais no sucessos dos órgãos interessados.</p>
 
 ### 3.5.1 Equipe de Gestão de Projeto
+|Representantes|Gabriel Viana, Thiago Felix, Matheus Oliveira, Stefânia Bezerra,Iolane Andrade|
+|----------------|-------|
+|**<div align="center">Descrição</div>**|Gerentes de Projeto|
+|**<div align="center">Tipo</div>**|Estudantes de Engenharia de Software da Universidade de Brasília da disciplina Gestão de Portfólios e Projetos de Software|
+|**<div align="center">Responsabilidades</div>**|Estabelecer prazos e metas, organizar a equipe de desenvolvimento, administrar os riscos e completar os objetivos propostos|
+|**<div align="center">Critérios de Sucesso</div>**|Gerenciar corretamente os alunos de MDS e possíveis riscos que possam aparecer no decorrer do desenvolvimento do projeto, assim como entregar um produto de qualidade ao cliente|
+|**<div align="center">Envolvimento</div>**|Alto|
+|**<div align="center">Comentários/Problemas</div>**|-|
 
 ### 3.5.2 Equipe de Desenvolvimento
 |Representantes|Amanda Pires, Caio Azevedo, Filipe Dias, Gabriel Ziegler, Gustavo Barbosa, João Carlos, Thiago Ferreira|
