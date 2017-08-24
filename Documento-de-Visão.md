@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor(es)
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 23/08/2017|0.7|Elaboração do sumário e das seções 1.4, 3.3, 3.4, 4.1, 5.1 e 5.2, 7, 8.1, 8.2 e 8.3|Filipe Dias, Caio Azevedo, Gabriel Ziegler, Gustavo Carvalho, João Carlos, Thiago Ferreira|
 23/08/2017|1.0|Correção do sumário e da seção 1.4. Elaboração da seção 1.5, 3.5.1, 3.5.2, 3.5.3|Filipe Dias, Caio Azevedo|
-23/08/2017|1.1|Ajustes na seção 3.1 e Desenvolvimento 2.2; Alteração 2.2 e Desenvolvimento 2.3|João Carlos Porto; Amanda Pires|
+24/08/2017|1.1|Ajustes na seção 3.1 e Desenvolvimento 2.2; Alteração 2.2 e Desenvolvimento 2.3;Desenvolvimento 3.6,3.7,3.8 e 4.2|João Carlos Porto; Amanda Pires;Gustavo Barbosa|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
