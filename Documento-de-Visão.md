@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor(es)
 22/08/2017|0.6|Escopo e Oportunidade de Negócios|Gabriel Ziegler|
 23/08/2017|0.7|Elaboração do sumário e das seções 1.4, 3.3, 3.4, 4.1, 5.1 e 5.2, 7, 8.1, 8.2 e 8.3|Filipe Dias, Caio Azevedo, Gabriel Ziegler, Gustavo Carvalho, João Carlos, Thiago Ferreira|
 23/08/2017|1.0|Correção do sumário e da seção 1.4. Elaboração da seção 1.5, 3.5.1, 3.5.2, 3.5.3|Filipe Dias, Caio Azevedo|
+23/08/2017|1.1|Ajustes na seção 3.1, Desenvolvimento 2.2|João Carlos Porto|
 
 
 ## Sumário
@@ -89,8 +90,8 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |O Problema||
 |----------------|-------|
 |**<div align="center">Afetados</div>**||
-|**<div align="center">Impacto</div>**||
-|**<div align="center">Possível Solução</div>**|
+|**<div align="center">Impacto</div>**|Os conselheiros não têm onde consultar informações necessárias para o melhor cumprimento de suas atividades.|
+|**<div align="center">Possível Solução</div>**|Um sistema que faça a coleta e armazenagem de todos os dados e registros feitos pelos conselheiro e assim possibilitando uma fiscalização integra.|
 
 <h1> 3: Descrições da Parte Interessada e do Usuário </h1>
 <h2> 3.1 Demográficos de Mercado </h2>
