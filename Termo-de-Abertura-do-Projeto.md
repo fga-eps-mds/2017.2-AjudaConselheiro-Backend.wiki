@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
-26/08/2017|0.1|Preenchimento parcial do documento|Stefania Bezerra|
+26/08/2017|1.0|Preenchimento parcial do documento|Stefania Bezerra|
 
 # Sumário
 
