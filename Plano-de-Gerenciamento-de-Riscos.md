@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 24/08/2017|0.2|Estrutura inicial; Metodologia inicial; Definições iniciais|Matheus Oliveira|
+26/08/2017|0.3|EAR e categorias; Atualizações menores|Matheus Oliveira|
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
@@ -88,7 +89,45 @@ Controle/Monitoramento de riscos| Todos os membros de GPP
 
 Nesta seção, é possível agrupar possíveis causas dos riscos dos projetos utilizando uma estrutura analítica dos riscos (EAR). Essas possíveis causas podem ser separadas em categorias na EAR.
 
-![](http://imgur.com/RQGDKmb.png)
+![](http://imgur.com/dGlIlPF.png)
+
+## Descrição das categorias da EAR
+### 1. Técnico
+
+Identificador|Categoria|Descrição
+:-----------:|:-----------:|:-----------:
+1.1|Requisitos|Essa categoria de riscos se refere a riscos que podem ocorrer com o levantamento de requisitos e definição do escopo.
+1.2|Tecnologia|Riscos que estão relacionados com a tecnologia que está em uso no projeto. Por exemplo, a maturidade da tecnologia, a complexidade da tecnologia, os limites dela, dentre outros.
+1.3|Complexidade|Riscos que estão relacionados com a complexidade técnica do projeto, gerados pelo relacionamento das interfaces do sistema e complexidade de construção. Além disso, podem estar relacionados com a viabilidade do projeto e relação com o escopo.
+1.4|Interfaces/Serviços|Riscos que estão relacionados com as interfaces e serviços, tais como a Nuvem Cívica do TCU.
+1.5|Qualidade|Riscos que envolvem a qualidade do produto; qualidades definidas pela ISO/IEC 25000 (SQuaRE) , como desempenho, confiabilidade, segurança, dentre outros. 
+
+### 2. Externo
+
+Identificador|Categoria|Descrição
+:-----------:|:-----------:|:-----------:
+2.1|Hospedagem|Riscos que dependem dos fatores externos causados pelo serviço de hospedagem do sistema.
+2.2|Cliente|Riscos que dependem dos fatores relacionados com o cliente. Isso podem incluir a satisfação, mudanças no escopo, dentre outras.
+2.3|Mercado|Riscos que estão relacionados com o ambiente de mercado em que o sistema está sendo desenvolvido. Por exemplo, algum outro projeto oferecer concorrência.
+2.4|UnB|Riscos que estão relacionados com o ambiente em que os desenvolvedores estão envolvidos. Por exemplo, uma greve geral na UnB poderá paralisar o projeto.
+
+
+### 3. Gerenciamento do projeto
+
+Identificador|Categoria|Descrição
+:-----------:|:-----------:|:-----------:
+3.1|Dependências do projeto|Riscos que envolvem a necessidade do projeto em ter algumas coisas previamente para o andamento.
+3.2|Recursos|Riscos que envolvem a utilização dos recursos humanos, recursos tecnológicos, equipamentos, orçamento.
+3.3|Priorização|Riscos que envolvem a priorização dos recursos e atividades do projeto.
+
+### 4. Organizacional
+
+Identificador|Categoria|Descrição
+:-----------:|:-----------:|:-----------:
+4.1|Estimativa|Riscos que envolvem as estimativas do projeto, como estimativas de tempo, custos.
+4.2|Planejamento|Riscos que envolvem o planejamento geral do projeto. Por exemplo, um planejamento de riscos mal feito pode impactar diretamente o projeto caso aconteça algum outro risco _Unknown Unknown_.
+4.3|Controle|Riscos que envolvem o controle e o monitoramento das equipes e do projeto.
+4.4|Comunicação|Riscos que envolvem a comunicação entre equipes e entre as equipes e o cliente.
 
 <a name="definicoes-riscos"></a><a name="6."></a>
 # Definições de probabilidade dos riscos
