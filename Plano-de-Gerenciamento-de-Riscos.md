@@ -122,13 +122,13 @@ Custo|Adição insignificante de fundos ao orçamento do projeto|Adição de aco
 
 De acordo com a seção que contém as tabelas de classificação de probabilidade e impacto, é possível montar uma matriz de probabilidade vs. impacto. Assim, os riscos são priorizados de acordo com as suas consequências no projeto.
 
-## Matriz de probabilidade e impacto
+## Matriz de probabilidade vs. impacto
 
-![]()
+![](http://imgur.com/TMLXXkG.jpg)
 
 ## Relação de impacto do projeto e resposta adequada
 
-![]()
+![](http://imgur.com/6kIPdgd.jpg)
 
 <a name="relatorios-acompanhamento"></a><a name="8."></a>
 # Relatórios e acompanhamento
