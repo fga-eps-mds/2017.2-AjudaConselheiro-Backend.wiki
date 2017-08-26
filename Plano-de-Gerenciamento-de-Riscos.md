@@ -88,6 +88,8 @@ Controle/Monitoramento de riscos| Todos os membros de GPP
 
 Nesta seção, é possível agrupar possíveis causas dos riscos dos projetos utilizando uma estrutura analítica dos riscos (EAR). Essas possíveis causas podem ser separadas em categorias na EAR.
 
+![](http://imgur.com/RQGDKmb.png)
+
 <a name="definicoes-riscos"></a><a name="6."></a>
 # Definições de probabilidade dos riscos
 
@@ -116,6 +118,17 @@ Tempo|Adição insignificante de tempo ao escopo do projeto|Adição de acordo c
 Custo|Adição insignificante de fundos ao orçamento do projeto|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica
 
 > Não houve definição de "qualidade" para impacto positivo
+
+> Vale notar que “melhoria” na tabela de escalas positivas, na categoria de escopo, é relativo para o momento em que o projeto se encontra. Por exemplo, caso o tempo planejado seja curto e o projeto sofre reduções no escopo de forma que não afete outras áreas do projeto, como a retirada de itens desnecessários do escopo, pode-se considerar uma melhoria do escopo.
+
+## Escala de probabilidade usada no projeto
+
+Ocorrência|Improvável|Baixa|Média|Alta|Provável
+----------|:----------:|:----------:|:----------:|:----------:|:----------:|
+Probabilidade|< 10%|10% até < 30%|30% até < 50%|50% até < 70%|> 70%
+Peso|1|2|3|5|8
+
+> Importante notar que para a classificação dos pesos, foi utilizado a sequência de Fibonacci para melhor separar as categorias futuramente.
 
 <a name="matriz"></a><a name="7."></a>
 # Matriz de probabilidade e impacto
