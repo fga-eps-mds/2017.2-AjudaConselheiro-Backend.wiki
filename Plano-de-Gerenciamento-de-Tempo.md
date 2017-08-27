@@ -48,7 +48,7 @@ Processo responsável para estabelecer os procedimentos que virão a ser utiliza
 ## 2.2. Definição das Atividades
 Definições de atividades é o processo de identificação e documentação de atividades específicas, que serão desenvolvidas no decorrer do projeto.
 - Entrada
-    - Plano de gerenciamento do cronograma
+    - Plano de gerenciamento do cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto
     - Linha de base do escopo: é composta pelos artefatos que servem para orientar a equipe do projeto em relação as entregas e o resultado esperado do projeto
     - Fatores ambientais da empresa: referem-se as condições fora do controle da equipe do projeto que influenciam, restringem ou direcionam o projeto
 - Saída
@@ -90,7 +90,22 @@ Definições de atividades é o processo de identificação e documentação de 
 
 <a name="Estimativa de Recursos das Atividades"></a>
 ## 2.4 Estimativa de recursos das Atividades
+É o processo que faz uma estimativa do numero de recursos que serão utilizados para a execução de uma atividade, determinando pessoas, equipamentos, entre outros. 
 
+- Entrada
+    - Plano de gerenciamento do cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto
+    - Lista das atividades: contém todas as atividades do projeto
+    - Atributos das atividades: descrevem as particularidades de cada atividade
+    - Calendários dos recursos: contêm a quantidade e a disponibilidade dos recursos do projeto
+    - Registro dos riscos
+    - Estimativas de custos das atividades
+    - Fatores ambientais da empresa: condições fora do controle da equipe do projeto
+    - Ativos de processos organizacionais: processos da empresa que contribuem para o sucesso do projeto
+
+- Saídas
+    - Requisitos de recursos das atividades: todo recurso necessário para a realização de cada atividade
+    - Estrutura analítica dos recursos: é uma estrutura hierárquica dos recursos identificados organizada por categoria e tipo de recursos
+    - Atualizações dos Documentos do projeto: 
 
 <a name="Estimativa de Duração da Atividade"></a>
 ## 2.5 Estimativa de Duração da Atividade
