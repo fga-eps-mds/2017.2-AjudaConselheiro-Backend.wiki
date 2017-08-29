@@ -14,6 +14,8 @@ Data|Versão|Descrição|Autor
     * 2.4 [Estimativa de Recursos das Atividades](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#24-estimativa-de-recursos-das-atividades)
     * 2.5 [Estimativa de Duração da Atividade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#25-estimativa-de-dura%C3%A7%C3%A3o-da-atividade)
     * 2.6 [Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#26-desenvolvimento-do-cronograma)
+        * 2.6.1 [Principais marcos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo/_edit#261-principais-marcos)
+        * 2.6.2 [Linha de base](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo/_edit#261-linhas-de-base)
     * 2.7 [Controlar o Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#27-controlar-o-cronograma)
         * 2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#271-avan%C3%A7o-f%C3%ADsico)
 
@@ -150,6 +152,14 @@ Estimativa de duração de uma atividade é medir o tempo que uma determinada at
     - Calendários do projeto
     - Atualizações do Plano de gerenciamento do projeto
     - Atualizações dos Documentos do projeto
+
+<a name="Principais marcos"></a>
+### 2.6.1 Principais marcos
+Esta atividade tem como objetivo apresentar quais são os pontos mais importantes no decorrer de um projeto, para que a equipe fique atenta às datas de entrega.
+
+<a name="Linha de base"></a>
+### 2.6.1 Linha de base
+Esta parte tem como definição informar quais são as versões em que o projeto se encontra estável o suficiente para poder ser tomado como base para o início de desenvolvimento de novas funcionalidades do sistema.
 
 <a name="Controlar o Cronograma"></a>
 ## 2.7 Controlar o Cronograma
