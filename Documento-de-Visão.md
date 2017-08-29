@@ -30,7 +30,7 @@ Data|Versão|Descrição|Autor(es)
  * 3.3 [Resumo do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-33-resumo-do-usu%C3%A1rio-)
  * 3.4 [Ambiente do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-34-ambiente-do-usu%C3%A1rio-)
  * 3.5 [Perfis das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-35-perfis-das-partes-interessadas-)
-   * 3.5.1 [Equipe de Gestão de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#351-equipe-de-gest%C3%A3o-de-projeto)
+   * 3.5.1 [Equipe de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#351-equipe-de-gest%C3%A3o-de-projeto)
    * 3.5.2 [Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#352-equipe-de-desenvolvimento)
    * 3.5.3 [Equipe de Avaliação](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o/_edit#353-equipe-de-avalia%C3%A7%C3%A3oorienta%C3%A7%C3%A3o)
  * 3.6 [Perfis do Usuário](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-36-perfis-do-usu%C3%A1rio-)
@@ -136,7 +136,7 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |Nome|Descrição|Interesse|Responsabilidade|
 |----|---------|---------|----------------|
 |Equipe de Desenvolvimento|Alunos da disciplina MDS|Positivo|Desenvolvimento e validação do Software|
-|Equipe de Gestão|Alunos da Disciplina GPP|Positivo|Gerenciamento da equipe de Desenvolvimento, auxiliando na identificação e solução dos problemas impostos|
+|Equipe de Gerenciamento|Alunos da Disciplina GPP|Positivo|Gerenciamento da equipe de Desenvolvimento, auxiliando na identificação e solução dos problemas impostos|
 |Auditores do Tribunal de Contas da União|<div align="center">---</div>|Positivo|Auditor|
 |Secretaria de Controle Externo da Educação|<div align="center">---</div>|Positivo|Fiscalizam|
 |Escolas públicas estaduais e municipais|<div align="center">Escolas de Ensino Médio e Fundamental</div>|Positivo|Distribuição da Merenda|
@@ -159,7 +159,7 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 <p align="justify">As auditorias nas escolas públicas (fizcalização) são feitas pelo CAE com um agente sanitário e os relatórios referentes a essas auditorias serão passados aos órgão públicos citados anteriormente.</p>
 <p align="justify">As equipes de MDS e GPP são formadas por alunos desenvolvedores e gestores e possuem perfis de usuários avançados, já que possuem experiência técnica com o projeto. A organização e o bom desempenho dessas equipes são fundamentais no sucessos dos órgãos interessados.</p>
 
-### 3.5.1 Equipe de Gestão de Projeto
+### 3.5.1 Equipe de Gerenciamento de Projeto
 |Representantes|Gabriel Viana, Thiago Felix, Matheus Oliveira, Stefânia Bezerra,Iolane Andrade|
 |----------------|-------|
 |**<div align="center">Descrição</div>**|Gerentes de Projeto|
