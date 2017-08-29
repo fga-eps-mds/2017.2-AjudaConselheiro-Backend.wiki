@@ -1,3 +1,13 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
+28/08/2017|0.2|Estruturação do documento, Introdução e Caso de Uso UC01|Filipe Dias|
+
+1. [Introdução](#1-introdução)
+2. [UC01: Manter Conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC01---Manter-Conselheiro)
+
+# **1. Introdução**
+<p align="justify">Para certificar as especificações de caso de uso relacionados ao projeto "Ajuda Conselheiro", tal documento fora elaborado. Desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software do segundo semestre de 2017, o projeto "Ajuda Conselheiro" possui como principal cliente o Tribunal de Contas da União e os Conselheiros da Merenda Escolar.</p>
+
+# [2. UC01 - Manter Conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC01---Manter-Conselheiro)
+
