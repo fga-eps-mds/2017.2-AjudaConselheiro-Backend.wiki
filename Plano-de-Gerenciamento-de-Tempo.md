@@ -2,7 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 20/08/2017|1.0|Preenchimento parcial do documento|Stefania Bezerra|
-29/08/2017|1.0|Finalização do documento|Stefania Bezerra|
+29/08/2017|1.1|Finalização do documento|Stefania Bezerra|
 
 ## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#1-objetivo)
