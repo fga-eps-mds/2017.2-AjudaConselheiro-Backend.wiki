@@ -25,9 +25,6 @@ Data|Versão|Descrição|Autor
 10. [Tamanho e Desempenho](#10-tamanho-e-desempenho)
 11. [Qualidade](#11-qualidade)
 
-Documento de Arquitetura de Software
-------------------------------------
-
 ## 1. Introdução
 
 *[A introdução do Documento de Arquitetura de Software deve apresentar uma visão geral de todo o Documento de Arquitetura de Software. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral do Documento de Arquitetura de Software.]*
