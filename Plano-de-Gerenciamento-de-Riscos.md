@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 24/08/2017|0.2|Estrutura inicial; Metodologia inicial; Definições iniciais|Matheus Oliveira|
 26/08/2017|0.3|EAR e categorias; Atualizações menores|Matheus Oliveira|
+29/08/2017|0.4|Tipos de relatório|Matheus Oliveira|
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
@@ -185,6 +186,63 @@ De acordo com a seção que contém as tabelas de classificação de probabilida
 <a name="relatorios-acompanhamento"></a><a name="8."></a>
 # Relatórios e acompanhamento
 
+Nesta seção, estão descritos os formatos que serão utilizados para documentar artefatos relacionados com o gerenciamento de riscos do projeto, além de possíveis análises e comunicação.
+
+## Análise SWOT (Forças, Fraquezas, Oportunidades e Ameaças)
+A análise SWOT é uma técnica usada regularmente em diversas situações, e nesse caso, é utilizada para melhorar a eficiência de identificação de riscos no projeto. A análise SWOT pode ser identificada pela matriz abaixo, onde cada quadrante deverá possuir uma série de tópicos compatíveis.
+
+Forças|Oportunidades
+:------:|:------:
+**Fraquezas**|**Ameaças**
+
+## Registro de riscos
+Na segunda etapa da metodologia, é importante registrar os riscos com a maior quantidade de detalhes possível, para que o entendimento do risco seja o melhor possível. Para isso, são utilizadas tabelas como as listadas abaixo para identificação de riscos e respostas potenciais.
+
+### Identificação do risco
+
+Tipo|Valor
+:----------|:----------:
+ID do risco|RX.Y
+Nome|-
+Descrição|-
+Classificação EAR|-
+Fase esperada|-
+Frequência esperada de ocorrência|-
+
+### Análise qualitativa
+
+Tipo|Valor
+:----------|:----------:
+ID - Nome do risco|RX.Y - Nome
+Probabilidade|-
+Impacto|-
+Matriz de probabilidade vs. impacto|-
+Priorização do risco|-
+
+### Planejamento de resposta ao risco
+
+Tipo|Valor
+:----------|:----------:
+ID - Nome do risco|RX.Y - Nome
+Causa|-
+Possível resultado|-
+Responsável|-
+Entidades envolvidas|-
+Tipo de ação de resposta|Preventiva; Contingência; Corretiva.
+Resposta|Evitar/Explorar; Mitigar/Melhorar; Transferir/Compartilhar; Aceitar.
+Planejamento de resposta|-
+
+### Monitoramento e controle dos riscos
+
+Tipo|Valor
+:----------|:----------:
+ID - Nome do risco|RX.Y - Nome
+Status|-
+Descrição|-
+Lições de gerenciamento de risco|-
 
 <a name="referencias"></a><a name="9."></a>
 # Referências bibliográficas
+
+* PEIXOTO, Joana;  TERESO, Anabela; FERNANDES, Gabriela; ALMEIDA, Rui. Project Risk Management Methodology: A Case Study of an Electric Energy Organization. ScienceDirect. CENTERIS 2014.
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
