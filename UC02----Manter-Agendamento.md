@@ -1,4 +1,4 @@
-# **1. UC02 - Agendamento**
+# **1. UC02 - Manter Agendamento**
 
 ## 1.1 Breve Descrição
 <p align="justify">Esta funcionalidade define as operações de Create, Read, Update, Delete (Cadastrar, Visualizar, Atualizar, Deletar) de alguma Reunião no sistema</p>
