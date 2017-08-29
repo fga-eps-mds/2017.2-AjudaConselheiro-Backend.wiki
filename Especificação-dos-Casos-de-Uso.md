@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 3. [UC02: Manter Agendamento](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC02----Manter-Agendamento)
 
 # **1. Introdução**
-<p align="justify">Para certificar as especificações de caso de uso relacionados ao projeto "Ajuda Conselheiro", tal documento fora elaborado. Desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software do segundo semestre de 2017, o projeto "Ajuda Conselheiro" possui como principal cliente o Tribunal de Contas da União e os Conselheiros da Merenda Escolar.</p>
+<p align="justify">Para certificar as especificações de caso de uso relacionados ao projeto "Ajuda Conselheiro", tal documento fora elaborado. Desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software do segundo semestre de 2017, o projeto "Ajuda Conselheiro" possui como principal cliente o Tribunal de Contas da União e os Conselheiros da Merenda Escolar. Para a primeira entrega, foram escolhidos os casos de uso "Manter Conselheiro", "Manter Agendamento" e "Manter Checklist".</p>
 
 # [2. UC01 - Manter Conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC01---Manter-Conselheiro)
 # [3. UC02 - Manter Agendamento](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC02----Manter-Agendamento)
