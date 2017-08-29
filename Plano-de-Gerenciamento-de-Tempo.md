@@ -2,7 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 20/08/2017|1.0|Preenchimento parcial do documento|Stefania Bezerra|
-
+29/08/2017|1.0|Finalização do do documento|Stefania Bezerra|
 
 ## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#1-objetivo)
@@ -14,11 +14,8 @@ Data|Versão|Descrição|Autor
     * 2.4 [Estimativa de Recursos das Atividades](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#24-estimativa-de-recursos-das-atividades)
     * 2.5 [Estimativa de Duração da Atividade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#25-estimativa-de-dura%C3%A7%C3%A3o-da-atividade)
     * 2.6 [Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#26-desenvolvimento-do-cronograma)
-        * 2.6.1. [Principais Marcos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#261-principais-marcos)
-        * 2.6.2. [Linha de base](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#262-linha-de-base)
     * 2.7 [Controlar o Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#27-controlar-o-cronograma)
         * 2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#271-avan%C3%A7o-f%C3%ADsico)
-        * 2.7.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#272-tarefas-atrasadas)
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#3-cronograma)
 
@@ -109,39 +106,75 @@ Definições de atividades é o processo de identificação e documentação de 
 
 <a name="Estimativa de Duração da Atividade"></a>
 ## 2.5 Estimativa de Duração da Atividade
+Estimativa de duração de uma atividade é medir o tempo que uma determinada atividade leva para ser realizada, levando em consideração os recursos que foram estimados no processo de Estimar recursos de atividades.
 
+- Entradas
+    - Plano de Gerenciamento do Cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto
+    - Lista de atividades: lista das atividades contém todas as atividades do projeto
+    - Atributos das atividades: descreve as particularidades de cada atividade
+    - Requisitos de recursos das atividades: determinam os tipos e as quantidades de recursos necessários para cada atividade do pacote de trabalho
+    - Calendário de recursos: contêm a quantidade e a disponibilidade dos recursos do projeto
+    - Especificação do escopo do projeto: descreve as entregas do projeto e o trabalho necessário para criá-las
+    - Registro dos riscos
+    - Estrutura analítica dos recursos: uma estrutura hierárquica dos recursos identificados organizada por categoria e tipo de recursos
+    - Fatores ambientais da empresa: condições fora do controle da equipe do projeto
+    - Ativos de processos organizacionais: processos da empresa que contribuem para o sucesso do projeto
+
+- Saídas
+    - Estimativas das durações das atividades:
+    - Atualizações nos documentos do projeto
 
 <a name="Desenvolvimento do Cronograma"></a>
 ## 2.6 Desenvolvimento do Cronograma
+É a parte do processo no qual a análise da sequencia de quais atividades serão executadas, qual será a sua duração.
 
+- Entrada
+    - Plano de gerenciamento do cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto
+    - Lista das atividades: lista das atividades contém todas as atividades do projeto
+    - Atributos das atividades: descrevem as particularidades de cada atividade
+    - Diagramas de rede do cronograma do projeto: apresentam graficamente as dependências/relações entre as atividades
+    - Requisitos de recursos das atividades: determinam os tipos e as quantidades de recursos necessários para cada atividade do pacote de trabalho
+    - Calendários dos recursos
+    - Estimativas de duração das atividades: quantidade e a disponibilidade dos recursos do projeto
+    - Especificação do escopo do projeto: indicam o número de período de trabalhos necessários para completar uma atividade usando os recursos definidos
+    - Registro dos riscos
+    - Designações do pessoal do projeto
+    - Estrutura analítica dos recursos: estrutura hierárquica dos recursos identificados 
+    - Fatores ambientais da empresa: se referem as condições fora do controle da equipe do projeto que influenciam, restringem ou direcionam o projeto
+    - Ativos de processos organizacionais: os ativos relacionados aos processos da empresa que contribuem para o sucesso do projeto
 
-<a name="Principais Marcos"></a>
-### 2.6.1. Principais Marcos
-
-
-<a name="Linhas de base"></a>
-### 2.6.2. Linha de base
-
+- Saídas
+    - Linha de base do cronograma: é como uma fotografia retirada no momento da aprovação do que foi planejado, similar a um congelamento do cronograma planejado
+    - Cronograma do projeto
+    - Dados do cronograma
+    - Calendários do projeto
+    - Atualizações do Plano de gerenciamento do projeto
+    - Atualizações dos Documentos do projeto
 
 <a name="Controlar o Cronograma"></a>
 ## 2.7 Controlar o Cronograma
-
+É o processo em que ocorre o monitoramento do desenvolvimento das atividades que compõe o projeto para atualização do seu progresso e gerenciamento das mudanças feitas no cronograma para realizar o planejado.
 
 <a name="Avanço Físico"></a>
 ### 2.7.1 Avanço Físico
+Para o controle de avanço físico das atividades do projeto, fica especificado o seguinte critério:
 
-
-<a name="Tarefas Atrasadas"></a>
-### 2.7.2 Tarefas Atrasadas
-
+|Status|Atividade|
+|----|------|
+|0%|Não iniciada|
+|20%|Iniciada|
+|40%|Com razoável evolução após o início|
+|60%|Ligeiramente acima da metade do trabalho|
+|80%|Faltando pequenos ajustes para a conclusão|
+|100%|Concluída|
 
 <a name="Cronograma"></a>
 ## 3. Cronograma
-
+O cronograma é representado por todas as atividade que irá compor o projeto, assim como sua data de inicio e fim.
 
 <a name="Gráfico de Gantter"></a>
 ## 4. Gráfico do Gantter
-
+O Gráfico de Gantter é um diagrama que mostra a precedência e a dependência de cada atividade no decorrer do projeto
 
 <a name="Referências"></a>
 Referências
