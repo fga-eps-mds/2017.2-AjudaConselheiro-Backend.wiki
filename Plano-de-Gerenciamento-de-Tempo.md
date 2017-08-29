@@ -14,8 +14,8 @@ Data|Versão|Descrição|Autor
     * 2.4 [Estimativa de Recursos das Atividades](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#24-estimativa-de-recursos-das-atividades)
     * 2.5 [Estimativa de Duração da Atividade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#25-estimativa-de-dura%C3%A7%C3%A3o-da-atividade)
     * 2.6 [Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#26-desenvolvimento-do-cronograma)
-        * 2.6.1 [Principais marcos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo/_edit#261-principais-marcos)
-        * 2.6.2 [Linha de base](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo/_edit#261-linhas-de-base)
+        * 2.6.1 [Principais marcos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#261-principais-marcos)
+        * 2.6.2 [Linha de base](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#261-linha-de-base)
     * 2.7 [Controlar o Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#27-controlar-o-cronograma)
         * 2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#271-avan%C3%A7o-f%C3%ADsico)
 
