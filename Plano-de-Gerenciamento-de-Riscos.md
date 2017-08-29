@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 24/08/2017|0.2|Estrutura inicial; Metodologia inicial; Definições iniciais|Matheus Oliveira|
 26/08/2017|0.3|EAR e categorias; Atualizações menores|Matheus Oliveira|
-29/08/2017|0.4|Tipos de relatório|Matheus Oliveira|
+29/08/2017|0.4|Tipos de relatório; Acompanhamento|Matheus Oliveira|
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
@@ -240,6 +240,25 @@ ID - Nome do risco|RX.Y - Nome
 Status|-
 Descrição|-
 Lições de gerenciamento de risco|-
+
+## Acompanhamento
+Como já dito anteriormente, é ideal que todos os membros de ambos os grupos colaborem para o gerenciamento dos riscos do projeto. Porém, devido à experiência dos membros do grupo de GPP, é mais adequado alocar a maior parte do gerenciamento de riscos com o grupo de GPP.
+Para melhor acompanhamento, foi escolhido atribuir membros de GPP para certas categorias de riscos propostas na EAR. Assim, é possível distribuir o gerenciamento de forma que a eficácia do controle seja melhorada.
+
+### Tabela de responsábilidades
+
+Categoria|Membro
+:---------|:---------:
+Técnico|- 
+Externo|-
+Gerenciamento do projeto|-
+Organizacional|-
+
+### Formas/Técnicas de acompanhamento
+Descrito na metodologia, foram escolhidas algumas técnicas e ferramentas de controle dos riscos.São elas:
+* Reavaliação de riscos: As reavaliações de riscos serão feitas juntamente com as reuniões programadas. Nessas, serão verificados o status dos riscos atuais e identificação de novos riscos caso sejam necessário.
+* Medição de desempenho técnico: Caso existam dados suficientes de desempenho técnico, que são dependentes da etapa do projeto e do grupo de Medição e Análise responsável, durante as reuniões, essa técnica será utilizada juntamente com a Reavaliação de riscos.
+* Reuniões: Durante o ciclo de vida do projeto, reuniões irão ser programadas de forma periódica para verificar como está o andamento do projeto. Dessa forma, é mais fácil fazer o gerenciamento de riscos, já que será feito com uma boa frequência.
 
 <a name="referencias"></a><a name="9."></a>
 # Referências bibliográficas
