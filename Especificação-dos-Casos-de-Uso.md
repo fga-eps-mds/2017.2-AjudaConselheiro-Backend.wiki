@@ -14,4 +14,4 @@ Data|Versão|Descrição|Autor
 
 # [2. UC01 - Manter Conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC01---Manter-Conselheiro)
 # [3. UC02 - Manter Agendamento](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC02----Manter-Agendamento)
-# [3. UC02 - Manter Checklist](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC03----Manter-Checklist)
+# [3. UC03 - Manter Checklist](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC03----Manter-Checklist)
