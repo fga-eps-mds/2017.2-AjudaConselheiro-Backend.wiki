@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 29/08/2017|0.3|Estruturação e feitas seções 1.3, 2.2, 4, 6.3|Gabriel Ziegler|
 29/08/2017|0.4|Desenvolvimento das seções 1.5, 2.1, 2.5|Amanda Pires|
 29/08/2017|0.5|Desenvolvimento da seção 6.2|Filipe Dias|
-29/08/2017|0.6|Desenvolvimento da seção 5.1|João Carlos Porto|
+29/08/2017|0.6|Desenvolvimento da seção 5.1 1.4|João Carlos Porto|
 
 <h1> 1. Introdução </h1>	
 
@@ -29,6 +29,8 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 * UX: User Experience, refere-se à experiência do usuário ao usar a aplicação.
 
 <h2> 1.4 Referências </h2>
+
+<li>Documento de visão;</li>
 
 
 <h2> 1.5 Visão Geral </h2>
