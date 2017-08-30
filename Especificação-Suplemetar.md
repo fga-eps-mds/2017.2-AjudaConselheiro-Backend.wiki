@@ -1,4 +1,4 @@
-``Data|Versão|Descrição|Autor
+Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 29/08/2017|0.2|Estruturação do Documento e criação dos tópicos 1.1, 1.2, 2.3, 2.4, 3.1, 3.2, 3.3, 6.1 |Caio Azevedo|
