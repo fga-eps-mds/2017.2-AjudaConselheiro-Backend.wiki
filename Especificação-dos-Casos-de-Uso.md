@@ -2,7 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 28/08/2017|0.2|Estruturação do documento, Introdução e Caso de Uso UC01, UC02|Filipe Dias|
-28/08/2017|0.3|Introdução e Caso de Uso UC03|Gustavo Carvalho|
+28/08/2017|0.3|Caso de Uso UC03|Gustavo Carvalho|
 
 1. [Introdução](#1-introdução)
 2. [UC01: Manter Conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/UC01---Manter-Conselheiro)
