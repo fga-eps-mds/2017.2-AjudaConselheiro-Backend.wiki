@@ -1,9 +1,9 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-17/08/2017|0.1|Criação do documento|Stefania Bezerra|
-24/08/2017|0.2|Estrutura inicial; Metodologia inicial; Definições iniciais|Matheus Oliveira|
-26/08/2017|0.3|EAR e categorias; Atualizações menores|Matheus Oliveira|
-29/08/2017|0.4|Tipos de relatório; Acompanhamento|Matheus Oliveira|
+17/08/2017|0.1|Criação do documento|[Stefânia Bezerra](https://github.com/stebezs)
+24/08/2017|0.2|Estrutura inicial; Metodologia inicial; Definições iniciais|[Matheus Oliveira](https://github.com/MFire30)
+26/08/2017|0.3|EAR e categorias; Atualizações menores|[Matheus Oliveira](https://github.com/MFire30)
+29/08/2017|0.4|Tipos de relatório; Acompanhamento|[Matheus Oliveira](https://github.com/MFire30)
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
