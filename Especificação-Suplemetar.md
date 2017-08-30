@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 29/08/2017|0.3|Estruturação e feitas seções 1.3, 2.2, 4, 6.3|Gabriel Ziegler|
 29/08/2017|0.4|Desenvolvimento das seções 1.5, 2.1, 2.5|Amanda Pires|
 29/08/2017|0.5|Desenvolvimento da seção 6.2|Filipe Dias|
-29/08/2017|0.6|Desenvolvimento da seção 5.1 1.4|João Carlos Porto|
+29/08/2017|0.6|Desenvolvimento da seção 1.4, 5.1|João Carlos Porto|
 
 <h1> 1. Introdução </h1>	
 
@@ -30,7 +30,7 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 
 <h2> 1.4 Referências </h2>
 
-<li>Documento de visão;</li>
+[Documento de visão](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o)
 
 
 <h2> 1.5 Visão Geral </h2>
@@ -77,7 +77,7 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 
 <h2> 5.1 Interface Responsiva </h2>
 
-Os inúmeros dispositivos que são usados hoje para acessar a internet possuem diferentes tamanhos de tela, assim como diferentes resoluções e a  interface do sistema deverá se adequar a qualquer tamanho de tela.
+<p align="justify">Os inúmeros dispositivos que são usados hoje para acessar a internet possuem diferentes tamanhos de tela, assim como diferentes resoluções e a  interface do sistema deverá se adequar a qualquer tamanho de tela.</p>
 
 <h1> 6. Interfaces </h1>
 
