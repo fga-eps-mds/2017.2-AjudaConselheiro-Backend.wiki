@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 30/08/2017|0.1|Criação do documento|[Matheus Oliveira](https://github.com/MFire30)
-30/08/2017|0.2|Análise SWOT|[Matheus Oliveira](https://github.com/MFire30)
+30/08/2017|0.2|Análise SWOT; Riscos negativos|[Matheus Oliveira](https://github.com/MFire30)
 
 <a name="sumario"></a><a name="1."></a>
 # Sumário
@@ -92,10 +92,29 @@ RN2.5|Clientes necessitarem de um prazo menor|O sistema deverá ser entregue mai
 RN2.6|Cronograma da disciplina instável|Alguma mudança crítica no calendário, necessitando mudanças no cronograma do projeto|UnB|Todas|Alta
 RN2.7|Greve geral da UnB|UnB e seus servidores estão em greve|UnB|Todas|Baixa
 
-
-
 ## Gerenciamento do projeto
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+RN3.1|Equipamentos de desenvolvimento defeituosos|Algum equipamento defeituoso, que impede o desenvolvimento|Dependências do projeto|Desenvolvimento - Testes|Média
+RN3.2|Tamanho da equipe|A equipe possui muitos membros|Recursos|Todas|Média
+RN3.3|Equipe desmotivada|A equipe está com a motivação muito baixa|Recursos|Todas|Alta
+RN3.4|Equipe sobrecarregada|A equipe está sobrecarregada com tarefas|Recursos|Todas|Alta
+RN3.5|Membro da equipe desistir|Um membro da equipe abandonou a disciplina|Recursos|Todas|Baixa
+RN3.6|Orçamento limitado para hospedagem|Não há orçamento para hospedagem|Recursos|Desenvolvimento - Testes|Média
+RN3.7|Serviço de internet indisponível|Não há internet para os membros|Recursos|Todas|Alta
+RN3.8|Membro ocioso|Algum membro não está sendo produtivo como deveria|Recursos|Todas|Alta
+RN3.9|Funcionalidades mal priorizadas|Houve falha na priorização das funcionalidades|Priorização|Desenvolvimento|Média
+RN3.10|Requisitos mal priorizados|Os requisitos foram priorizados incorretamente|Priorização|Elaboração - Desenvolvimento|Baixa
+
 ## Organizacional
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+RN4.1|Tempo mal estimado|O tempo para uma atividade não foi suficiente para sua finalização|Estimativa|Todas|Alta
+RN4.2|Cronograma atrasado|O projeto está atrasado no cronograma|Estimativa|Todas|Alta
+RN4.3|Planos não seguidos|Os planos não estão sendo seguidos como deveriam|Planejamento|Todas|Médio
+RN4.4|Controle e monitoramento inconsistentes|O controle e monitoramento do projeto estão atrasados ou não são constantes|Controle|Todos|Média
+RN4.5|Equipe desinformada|Falha na comunicação e membros desatualizados|Comunicação|Todos|Baixa
+RN4.6|Cliente inalcançável|O contato foi feito com o cliente mas não há resposta|Comunicação|Todos|Média
 
 <a name="riscos-positivos"></a><a name="4."></a>
 # Riscos positivos
