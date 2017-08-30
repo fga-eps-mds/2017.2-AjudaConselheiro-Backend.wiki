@@ -5,6 +5,7 @@ Data|Versão|Descrição|Autor
 29/08/2017|0.3|Estruturação e feitas seções 1.3, 2.2, 4, 6.3|Gabriel Ziegler|
 29/08/2017|0.4|Desenvolvimento das seções 1.5, 2.1, 2.5|Amanda Pires|
 29/08/2017|0.5|Desenvolvimento da seção 6.2|Filipe Dias|
+29/08/2017|0.6|Desenvolvimento da seção 5.1|João Carlos Porto|
 
 <h1> 1. Introdução </h1>	
 
@@ -73,6 +74,8 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 <h1> 5. Restrições de Design </h1>
 
 <h2> 5.1 Interface Responsiva </h2>
+
+Os inúmeros dispositivos que são usados hoje para acessar a internet possuem diferentes tamanhos de tela, assim como diferentes resoluções e a  interface do sistema deverá se adequar a qualquer tamanho de tela.
 
 <h1> 6. Interfaces </h1>
 
