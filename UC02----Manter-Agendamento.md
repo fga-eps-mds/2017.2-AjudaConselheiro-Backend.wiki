@@ -39,16 +39,16 @@ Tal fluxo se inicia quando algum usuário do sistema cadastra um novo agendament
 ## 2.3 Fluxo de Exceção
 
 **[FE01] Validação de Data**
-<p align="justify">No passo 3 do fluxo básico, o usuário deixa de preencher o campo de data. O sistema automaticamente exibe uma mensagem de erro e retorna ao passo 3.</p>
+<p align="justify">No passo 3 do fluxo principal, o usuário deixa de preencher o campo de data. O sistema automaticamente exibe uma mensagem de erro e retorna ao passo 3.</p>
 
 **[FE02] Validação de Hora.**
-<p align="justify">No passo 3 do fluxo básico, o usuário deixa de preencher o campo de hora. O sistema exibe uma mensagem de erro e retorna ao passo 3.</p>
+<p align="justify">No passo 3 do fluxo principal, o usuário deixa de preencher o campo de hora. O sistema exibe uma mensagem de erro e retorna ao passo 3.</p>
 
 **[FE03] Validação de Participantes.**
-<p align="justify">No passo 3 do fluxo básico, o usuário deixa de preencher o campo de participantes. O sistema exibe uma mensagem de erro e retorna ao passo 3.</p>
+<p align="justify">No passo 3 do fluxo principal, o usuário deixa de preencher o campo de participantes. O sistema exibe uma mensagem de erro e retorna ao passo 3.</p>
 
 **[FE04] Validação de Local.**
-<p align="justify">No passo 3 do fluxo básico, o usuário não preenche o local da reunião. O sistema exibe uma mensagem de erro e retorna ao passo 3.</p>
+<p align="justify">No passo 3 do fluxo principal, o usuário não preenche o local da reunião. O sistema exibe uma mensagem de erro e retorna ao passo 3.</p>
 
 # 3. Condições Prévias
 ## 3.1 Logar
