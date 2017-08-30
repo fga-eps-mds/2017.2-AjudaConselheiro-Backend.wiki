@@ -8,8 +8,8 @@ Data|Versão|Descrição|Autor
 1. [Sumário](#sumario)
 1. [Introdução](#intro)
 1. [Análise SWOT](#swot)
-1. [Riscos negativos](#riscos-positivos)
-1. [Riscos positivos](#riscos-negativos)
+1. [Riscos negativos](#riscos-negativos)
+1. [Riscos positivos](#riscos-positivos)
 1. [Referências bibliográficas](#referencias)
 
 <a name="intro"></a><a name="1."></a>
@@ -63,15 +63,37 @@ A análise SWOT (forças, fraquezas, oportunidades e ameaças) permite uma melho
 
 ## Técnico
 
-ID do risco|RNX.Y
-:----------|:----------:
-Nome|-
-Descrição|-
-Classificação EAR|-
-Fase esperada|-
-Frequência esperada de ocorrência|-
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+RN1.1|Falha no levantamento de requisitos|Os requisitos não foram levantados corretamente, não atendendo algum parâmetro|Requisitos|Elaboração|Baixa
+RN1.2|Novos requisitos|O cliente especificou a necessidade de novos requisitos|Requisitos|Elaboração - Desenvolvimento|Média
+RN1.3|Requisito não entendido pelas equipes|As equipes possuem dúvidas sobre algum requisito|Requisitos|Elaboração - Desenvolvimento|Média
+RN1.4|Tecnologia desconhecida|As equipes possuem dúvidas sobre a tecnologia|Tecnologia|Desenvolvimento|Alta
+RN1.5|Tecnologia não adequada|As equipes consideram que a tecnologia não foi bem escolhida|Tecnologia|Elaboração - Desenvolvimento|Baixa
+RN1.6|Ambiente de desenvolvimento instável|As equipes estão usando ambientes diferentes|Tecnologia|Desenvolvimento|Baixa
+RN1.7|Integração entre tecnologias instável|A complexidade entre as tecnologias é alta|Complexidade|Desenvolvimento|Baixa
+RN1.8|API externa não suporta a demanda de acesso|API não suporta o estresse|Interface/Serviços|Desenvolvimento - Testes|Baixa
+RN1.9|API externa instável|API apresenta falhas|Interface/Serviços|Desenvolvimento - Testes|Baixa
+RN1.10|Sistema com problemas de comunicação entre suas interfaces|As interfaces não estão se comunicando corretamente|Interfaces/Serviços|Desenvolvimento - Testes|Baixa
+RN1.11|Sistema com desempenho duvidoso|Sistema se encontra lento demais para uso|Qualidade|Desenvolvimento - Testes|Baixa
+RN1.12|Sistema não suporta quantidade de acessos|Sistema não suporta estresse de acesso|Qualidade|Testes|Média
+RN1.13|Sistema não possui consistência de dados|Os dados no sistema não são manipulados corretamente|Qualidade|Desenvolvimento - Testes|Média
+RN1.14|Sistema não é agradável de usar|O sistema possui interface falha de baixa usabilidade|Qualidade|Desenvolvimento - Testes|Média
+RN1.15|Sistema não testado|O sistema não possui a cobertura de testes necessária na disciplina|Qualidade|Desenvolvimento - Testes|Alta
 
 ## Externo
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+RN2.1|Serviço de hospedagem instável|O serviço que hospeda o sistema apresenta problemas|Hospedagem|Desenvolvimento - Testes|Média
+RN2.2|Cliente não satisfeito|O cliente não está satisfeito com o sistema no estado atual|Cliente|Elaboração - Testes|Média
+RN2.3|Cliente não disponível|O cliente não está disponível para discutir o projeto|Cliente|Todas|Alta
+RN2.4|Concorrência apresentar um sistema melhor|O cliente encontrou um sistema que mais o satisfaz|Mercado|Elaboração - Testes|Alta
+RN2.5|Clientes necessitarem de um prazo menor|O sistema deverá ser entregue mais cedo por motivos de mercado|Mercado|Todas|Baixa
+RN2.6|Cronograma da disciplina instável|Alguma mudança crítica no calendário, necessitando mudanças no cronograma do projeto|UnB|Todas|Alta
+RN2.7|Greve geral da UnB|UnB e seus servidores estão em greve|UnB|Todas|Baixa
+
+
+
 ## Gerenciamento do projeto
 ## Organizacional
 
