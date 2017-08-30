@@ -32,10 +32,10 @@ Este caso tem início a partir da seleção “checklist” por parte do usuári
 
 ## 2.2 Fluxo de Exceção
 **[FE01] Validação dos Nomes dos Conselheiros.**
-<p align="justify">Na parte 2 do fluxo básico, o usuário deixa de preencher o campo dos conselheiros que compareceram a visita. O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
+<p align="justify">Na parte 2 do fluxo principal, o usuário deixa de preencher o campo dos conselheiros que compareceram a visita. O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
 
 **[FE02] Validação de Estado.**
-<p align="justify">Na parte 2 do fluxo básico, o usuário deixa de selecionar o estado. O sistema exibe uma mensagem de erro e retorna à parte 3.</p>
+<p align="justify">Na parte 2 do fluxo principal, o usuário deixa de selecionar o estado. O sistema exibe uma mensagem de erro e retorna à parte 3.</p>
 
 **[FE03] Validação do Município.**
 <p align="justify">Na parte 2 do fluxo principal, o usuário deixa de preencher o campo referente ao município . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
