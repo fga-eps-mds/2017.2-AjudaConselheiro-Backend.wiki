@@ -38,22 +38,22 @@ Este caso tem início a partir da seleção “checklist” por parte do usuári
 <p align="justify">Na parte 2 do fluxo básico, o usuário deixa de selecionar o estado. O sistema exibe uma mensagem de erro e retorna à parte 3.</p>
 
 **[FE03] Validação do Município.**
-<p align="justify">Na parte 2 do fluxo básico, o usuário deixa de preencher o campo referente ao município . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
+<p align="justify">Na parte 2 do fluxo principal, o usuário deixa de preencher o campo referente ao município . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
 
 **[FE04] Validação do Nome da Escola.**
-<p align="justify">Na parte 2 do fluxo básico, o usuário deixa de preencher o campo referente ao nome da escola . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
+<p align="justify">Na parte 2 do fluxo principal, o usuário deixa de preencher o campo referente ao nome da escola . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
 
 **[FE05] Validação do CNPJ.**
-<p align="justify">Na parte 2 do fluxo básico, o usuário deixa de preencher o campo referente ao CNPJ ou preenche de forma inadequada . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
+<p align="justify">Na parte 2 do fluxo principal, o usuário deixa de preencher o campo referente ao CNPJ ou preenche de forma inadequada . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
 
 **[FE06] Validação do Endereço da Escola.**
-<p align="justify">Na parte 2 do fluxo básico, o usuário não seleciona o campo referente ao endereço da escola . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
+<p align="justify">Na parte 2 do fluxo principal, o usuário não seleciona o campo referente ao endereço da escola . O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
 
 **[FE07] Validação da Data de Visita.**
-<p align="justify">Na parte 2 do fluxo básico, o usuário deixa de selecionar a opção referente a data. O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
+<p align="justify">Na parte 2 do fluxo principal, o usuário deixa de selecionar a opção referente a data. O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
 
 **[FE08] Validação do Telefone.**
-<p align="justify">Na parte 2 do fluxo básico, o usuário deixa de preencher o campo referente ao telefone. O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
+<p align="justify">Na parte 2 do fluxo principal, o usuário deixa de preencher o campo referente ao telefone. O sistema exibe uma mensagem de erro e retorna a parte 2.</p>
 
 # 3. Condições Prévias
 ## 3.1 Logar
