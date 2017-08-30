@@ -1,9 +1,10 @@
-Data|Versão|Descrição|Autor
+``Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 29/08/2017|0.2|Estruturação do Documento e criação dos tópicos 1.1, 1.2, 2.3, 2.4, 3.1, 3.2, 3.3, 6.1 |Caio Azevedo|
 29/08/2017|0.3|Estruturação e feitas seções 1.3, 2.2, 4, 6.3|Gabriel Ziegler|
 29/08/2017|0.4|Desenvolvimento das seções 1.5, 2.1, 2.5|Amanda Pires|
+29/08/2017|0.5|Desenvolvimento da seção 6.2|Filipe Dias|
 
 <h1> 1. Introdução </h1>	
 
@@ -83,8 +84,10 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 * Tela de alteração de cadastro
 * Tela de agendamento
 
-
 <h2> 6.2 Interfaces de Hardware </h2>
+
+* Notebooks
+* Computadores de Mesa
 
 <h2> 6.3 Interfaces de Software </h2>
 
