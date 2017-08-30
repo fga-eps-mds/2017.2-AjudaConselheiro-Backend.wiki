@@ -100,6 +100,6 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 * Todos os sistemas operacionais que possuem suporte a navegadores e acesso a internet.
 * Todos navegadores web.
 
-<h2> 7. Observações Legais, Direitos Autorais </h2>
+<h1> 7. Observações Legais, Direitos Autorais </h1>
 <p align="justify">Este Programa será licenciado futuramente como um software livre, após criação deste. Esta será feita em algum órgão regulamentador do tipo.</p>
 <p align="justify">O software será distribuído para que, possivelmente possa suprir as necessidades dos usuários deste de forma adequada e facilitar os processos os quais serão abordados na criação do software.</p>
