@@ -1,6 +1,97 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-30/08/2017|0.1|Criação do documento|Matheus Oliveira|
+30/08/2017|0.1|Criação do documento|[Matheus Oliveira](https://github.com/MFire30)
+30/08/2017|0.2|Análise SWOT|[Matheus Oliveira](https://github.com/MFire30)
 
-# Sumário
 <a name="sumario"></a><a name="1."></a>
+# Sumário
+1. [Sumário](#sumario)
+1. [Introdução](#intro)
+1. [Análise SWOT](#swot)
+1. [Riscos negativos](#riscos-positivos)
+1. [Riscos positivos](#riscos-negativos)
+1. [Referências bibliográficas](#referencias)
+
+<a name="intro"></a><a name="1."></a>
+# Introdução
+De acordo com o PMBoK 5ª Edição, identificar riscos é o processo de determinação dos riscos que de alguma forma podem afetar o projeto, seus artefatos e características. Assim, é extremamente necessário manter um bom controle desses riscos de forma que as equipes envolvidas com o projeto possam antecipar os eventos de risco.
+
+Este documento representa a segunda etapa da metodologia descrita no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Riscos), e aqui estarão os riscos identificados e descritos brevemente. Suas eventuais análises e respostas estarão descritos em outros documentos, para melhor organização.
+
+Vale lembrar que o processo de identificar riscos é interativo, ou seja, novos riscos podem surgir ou riscos podem deixar de existir. Assim, existem processos de controle e monitoramento para que o registro de riscos seja atualizado constantemente e o documento seja relevante e consistente.
+
+<a name="swot"></a><a name="2."></a>
+# Análise SWOT
+A análise SWOT (forças, fraquezas, oportunidades e ameaças) permite uma melhor visualização para a identificação dos riscos envolvidos no projeto, incluindo os riscos gerados internamente. Ou seja, com a técnica, é possível ter uma visão geral dos riscos que estão envolvidos no processo.
+
+> Um diagrama irá substituir os tópicos abaixo em breve!
+
+## Forças - Fator interno
+* Equipe de desenvolvimento grande
+* Integração entre as equipes de GPP e MDS
+* Boa comunicação entre as equipes
+* Equipe de desenvolvimento motivada e esforçada
+* Alguns membros possuem conhecimento de desenvolvimento Web
+* Alguns membros possuem conhecimento de desenvolvimento de UI
+
+## Fraquezas - Fator interno
+* Equipes com pouca experiência com as tecnologias
+* Equipe de GPP com pouca experiência de gerência
+* Equipe de GPP sem experiência de gerência de um grupo grande
+
+## Oportunidades - Fator externo
+* Cliente muito interessado no projeto
+* Os grupos envolvidos no projeto podem se ajudar
+* Futura visibilidade do projeto
+* Futura utilização do sistema
+* _Coach_ de GPP sempre verificando o andamento do projeto
+
+## Ameaças - Fator externo
+* Três grupos envolvidos com o mesmo projeto
+* Concorrência de outros grupos
+* A equipe de MDS não possui um _coach_ específico
+* Cronograma da disciplina instável
+* Atrasos no cronograma do projeto
+* Indisponibilidade do cliente
+* Produto não atender as expectativas do cliente
+* Alterações no escopo do projeto
+* Integração entre interfaces de comunicação do sistema
+* APIs do TCU
+
+<a name="riscos-negativos"></a><a name="3."></a>
+# Riscos negativos
+
+## Técnico
+
+ID do risco|RNX.Y
+:----------|:----------:
+Nome|-
+Descrição|-
+Classificação EAR|-
+Fase esperada|-
+Frequência esperada de ocorrência|-
+
+## Externo
+## Gerenciamento do projeto
+## Organizacional
+
+<a name="riscos-positivos"></a><a name="4."></a>
+# Riscos positivos
+
+## Técnico
+
+ID do risco|RPX.Y
+:----------|:----------:
+Nome|-
+Descrição|-
+Classificação EAR|-
+Fase esperada|-
+Frequência esperada de ocorrência|-
+
+## Externo
+## Gerenciamento do projeto
+## Organizacional
+
+<a name="referencias"></a><a name="5."></a>
+# Referências bibliográficas
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
