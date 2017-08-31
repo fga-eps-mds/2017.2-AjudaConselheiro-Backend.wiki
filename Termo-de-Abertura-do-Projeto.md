@@ -58,8 +58,8 @@ Assim sendo, é necessário o desenvolvimento de uma aplicação web que funcion
 ## 6.2 Fora do Escopo
 # 7. Estratégia de Comunicação
 # 8. Recursos do Projeto
-* 8.1 Recursos Humanos
-* 8.2 Aquisições e serviços
+## 8.1 Recursos Humanos
+## 8.2 Aquisições e serviços
 # 9. Riscos Iniciais
 # 10. Cronograma e Marcos
 
