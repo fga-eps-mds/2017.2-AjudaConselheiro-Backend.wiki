@@ -5,21 +5,24 @@ Data|Versão|Descrição|Autor
 28/08/2017|0.3|Introdução, Justificativa e Partes Interessadas|Thiago Felix|
 # Sumário
 
-1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/)
-2. [Propósito ou justificativa do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#1-prop%C3%B3sito-ou-justificativa-do-projeto)
-3. [Objetivos do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#2-objetivos-do-projeto)	
-4. [Requisitos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#3-requisitos-de-alto-n%C3%ADvel)
-5. [Premissas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#4-premissas)
-6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#5-restri%C3%A7%C3%B5es)
-7. [Descrição do Projeto em alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#6-descri%C3%A7%C3%A3o-do-projeto-em-alto-n%C3%ADvel)	
-8. [Limites do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#7-limites-do-projeto)
-9. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#8-riscos-de-alto-n%C3%ADvel)
-10. [Resumo do cronograma de marcos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#9-resumo-do-cronograma-de-marcos)
-11. [Resumo do orçamento](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#10-resumo-do-or%C3%A7amento)
-12. [Lista das partes interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#11-lista-das-partes-interessadas)
-13. [Requisitos para aprovação do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#12-requisitos-para-aprova%C3%A7%C3%A3o-do-projeto)
-14. [Gerente do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#13-gerente-do-projeto)
-15. [Patrocinador](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#14-patrocinador)
+1. [Introdução]()
+2. [Justificatica]()
+3. [Objetivo]()
+    * 3.1 [Objetivos Gerais]()
+    * 3.2 [Objetivos Específicos]()
+4. [Descrição do projeto]()
+5. [Partes interessadas]()
+6. [Escopo do projeto]()
+    * 6.1 [Dentro do Escopo]()
+    * 6.2 [Fora do Escopo]()
+7. [Estratégia de Comunicação]()
+8. [Recursos do Projeto]()
+    * 8.1 [Recursos Humanos]()
+    * 8.2 [Aquisições e serviços]()
+9. [Riscos Iniciais]()
+10. [Cronograma e Marcos]()
+
+[Referências]()
 
 <a name="Introdução"></a>
 # 1. Introdução
@@ -44,60 +47,18 @@ Assim sendo, é necessário o desenvolvimento de uma aplicação web que funcion
 * Disponibilizar informações aos conselheiros
 * Fazer a integração de dados com a Nuvem Cívica, com requisições e envios de dados
 * A aplicação deverá ter uma cobertura de teste de no mínimo 90% e integração com a Nuvem Cívica do TCU.
+    * 3.1 Objetivos Gerais
+    * 3.2 Objetivos Específicos
+# 4. Descrição do projeto
+# 5. Partes interessadas
+# 6. Escopo do projeto
+* 6.1 Dentro do Escopo
+* 6.2 Fora do Escopo
+# 7. Estratégia de Comunicação
+# 8. Recursos do Projeto
+* 8.1 Recursos Humanos
+* 8.2 Aquisições e serviços
+# 9. Riscos Iniciais
+# 10. Cronograma e Marcos
 
-<a name="Requisitos de alto nível"></a>
-# 4. Requisitos de alto nível
-* Cadastro dos presidentes e conselheiros do FNDE
-* Realização de agendamentos de visitas
-* Realização de checklist
-* Realização de relatórios 
-
-<a name="Premissas"></a>
-# 5. Premissas
-
-<a name="Restrições"></a>
-# 6. Restrições
-
-* Realização do projeto no decorrer do semestre
-* O projeto será desenvolvido pelos alunos de Gerência de Portfólios e Projetos e Métodos de Desenvolvimento de Software
-* Os dados deverão ser enviados pTCU - Tribunal de Contas da União
-CAE - Conselho de Alimentação Escolar
-GPP - Gestão de Portfólios e  Projetos
-MDS - Métodos de Desenvolvimento de  Software
-ara a Nuvem Cívica do TCU
-* O website deverá ter integração com a aplicação mobile
-
-<a name="Descrição do Projeto em alto nível"></a>
-# 7. Descrição do Projeto em alto nível
-
-<a name="Limites do Projeto"></a>
-# 8. Limites do Projeto
-
-<a name="Riscos de alto nível"></a>
-# 9. Riscos de alto nível
-
-<a name="Resumo do cronograma de marcos"></a>
-# 10. Resumo do cronograma de marcos
-
-<a name="Resumo do orçamento"></a>
-# 11. Resumo do orçamento
-
-<a name="Lista das partes interessadas"></a>
-# 12. Lista das partes interessadas
-
-TCU - Tribunal de Contas da União
-
-CAE - Conselho de Alimentação Escolar
-
-GPP - Gestão de Portfólios e  Projetos
-
-MDS - Métodos de Desenvolvimento de  Software
-
-<a name="Requisitos para aprovação do Projeto"></a>
-# 13. Requisitos para aprovação do Projeto
-
-<a name="Gerente do Projeto"></a>
-# 14. Gerente do Projeto
-
-<a name="Patrocinador"></a>
-# 15. Patrocinador
+# Referências
