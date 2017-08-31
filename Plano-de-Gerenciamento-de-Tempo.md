@@ -21,7 +21,7 @@ Data|Versão|Descrição|Autor
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#3-cronograma)
 
-4. [Gráfico do Gantter](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#4-gr%C3%A1fico-do-gantter)
+4. [Gráfico de Gantter](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#4-gr%C3%A1fico-do-gantter)
 
 <a href="#Referências">Referências</a>
 
