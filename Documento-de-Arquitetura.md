@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 28/08/2017|0.2|Estruturação do documento|Filipe Dias|
 31/08/2017|0.2|Criação Topicos 10 e 11|Caio Azevedo|
+31/08/2017|0.2|Criação Topicos 8 e 1.5|Thiago Ferreira|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -50,7 +51,7 @@ Este documento apresenta uma visão geral abrangente da arquitetura do sistema e
 
 ### 1.5 Visão Geral
 
-*[Esta subseção deve descrever o conteúdo restante do Documento de Arquitetura de Software e explicar como o Documento de Arquitetura de Software está organizado.]*
+<p align = "justify">O documento visa aprofundar e clarificar os escopos do projeto, trazendo maior detalhes a respeito dos requisitos do mesmo e sua arquitetura. Este abordará na respectiva sequência, a arquitetura do projeto, as metas estabelecidas para o mesmo assim como as restrições para a arquitetura, os casos de uso, a visão lógica geral e de design, de processos, de implantação e implementação, essa abordando as camadas e a visão geral do projeto, a visão de dados, o tamanho e o desempenho do software e sua qualidade.</p>
 
 ## 2. Representação da Arquitetura
 
@@ -92,7 +93,9 @@ Para cada classe significativa no pacote, inclua o respectivo nome, uma breve de
 
 ## 8. Visão de Implementação
 
-*[Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.]*
+<p align="justify">No pacote de Templates, serão armazenados todos os arquivos que correspondem a parte visual, sendo estes representados por arquivos de HTML, CSS e Javascript. Neste pacote também será feita a integração do Back-End com o Front-End do projeto, que será feito com a plataforma Angular4.</p>
+<p align="justify">Nas pacote das Views, acontecerá a administração de requisições dentro do software, manipulando informações e arquivos, enviando-os para os locais adequados para o processamento da informação e  redirecionando-o de acordo com a informação ou função solicitada dentro do site.</p>
+<p align="justify">Com relação ao pacote de Models, este faz a comunicação entre os objetos e o banco de dados, sendo responsável pela manipulação e o comportamento das informações que circulam dentro do software.</p>
 
 ### 8.1 Visão Geral
 
