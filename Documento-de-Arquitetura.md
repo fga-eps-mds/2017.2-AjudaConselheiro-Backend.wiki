@@ -2,9 +2,10 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 28/08/2017|0.2|Estruturação do documento|Filipe Dias|
-31/08/2017|0.2|Criação Tópicos 10 e 11|Caio Azevedo|
-31/08/2017|0.2|Criação Tópicos 8 e 1.5|Thiago Ferreira|
-31/08/2017|0.2|Criação Tópicos 1.1,1.2, 1.3 e 3|Gustavo Carvalho e Gabriel Ziegler|
+31/08/2017|0.3|Criação Tópicos 10 e 11|Caio Azevedo|
+31/08/2017|0.4|Criação Tópicos 8 e 1.5|Thiago Ferreira|
+31/08/2017|0.5|Criação Tópicos 1.1,1.2, 1.3 e 3|Gustavo Carvalho e Gabriel Ziegler|
+01/09/2017|0.6|Criação Tópicos 4, 4.1|João Carlos Porto dos Reis|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -74,6 +75,15 @@ Data|Versão|Descrição|Autor
 *[Esta seção lista os casos de uso ou cenários do modelo de casos de uso se eles representam uma funcionalidade central e significativa do sistema final ou se têm uma ampla cobertura de arquitetura, ou seja, se experimentam muitos elementos arquiteturais ou se enfatizam ou ilustram um determinado ponto frágil da arquitetura.]*
 
 ### 4.1 Realizações de Casos de Uso
+### 4.1 Atores de Casos de Uso
+
+| **Ator** | **Descrição** |
+| --- | --- |
+| **Admin** | O admin irá consultar cadastro e pode excluir ou não |
+| **Conselheiro** | O conselheiro poderá, cadastrar, agendar visitas, fazer o checklist das visitas nas escolas|
+| **Presidente** | Mesmas funções de um conselheiro e validação de cadastros dos mesmos|
+
+
 
 *[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]*
 
