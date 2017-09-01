@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 28/08/2017|0.2|Estruturação do documento|Filipe Dias|
+31/08/2017|0.2|Criação Topicos 10 e 11|Caio Azevedo|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -107,8 +108,8 @@ Para cada classe significativa no pacote, inclua o respectivo nome, uma breve de
 
 ## 10. Tamanho e Desempenho
 
-No Brasil existem cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil conselheiros, tendo em vista que todos os conselheiros serão cadastrados no sistema e além disso será proporcionado agendamentos disponíveis a cada município. Está prevista uma grande quantidade de acessos e processamento de um grande volume de dados  por parte do nosso software.O desempenho pode ser definido, pela conexão à internet, mas também pela qualidade do código, que seguirá padrões de programação visando uma maior facilidade de manutenção do mesmo.
+<p align="justify">No Brasil existem cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil conselheiros, tendo em vista que todos os conselheiros serão cadastrados no sistema e além disso será proporcionado agendamentos disponíveis a cada município. Está prevista uma grande quantidade de acessos e processamento de um grande volume de dados  por parte do nosso software.O desempenho pode ser definido, pela conexão à internet, mas também pela qualidade do código, que seguirá padrões de programação visando uma maior facilidade de manutenção do mesmo.</p>
 
 ## 11. Qualidade
 
-A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e torna o código com uma maior facilidade de compreensão e manutenção, seguindo os padrões utilizados na arquitetura MTV (necessária devido à utilização do framework Django), teremos um sistema mais confiável. Além desta ser uma arquitetura com uma grande comunidade por trás torna-se, de certa forma, mais fácil de ocorrer a manutenção da aplicação. O software garantirá a segurança dos dados informados pelo usuário, de modo que esses dados sejam guardados de forma segura e confiável, por meio de padrões de segurança que proporcionará ao usuário sua devida privacidade. Além de disponibilizar ferramentas simples, funcionais e intuitivas ao usuário.
+<p align="justify">A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e torna o código com uma maior facilidade de compreensão e manutenção, seguindo os padrões utilizados na arquitetura MTV (necessária devido à utilização do framework Django), teremos um sistema mais confiável. Além desta ser uma arquitetura com uma grande comunidade por trás torna-se, de certa forma, mais fácil de ocorrer a manutenção da aplicação. O software garantirá a segurança dos dados informados pelo usuário, de modo que esses dados sejam guardados de forma segura e confiável, por meio de padrões de segurança que proporcionará ao usuário sua devida privacidade. Além de disponibilizar ferramentas simples, funcionais e intuitivas ao usuário.</p>
