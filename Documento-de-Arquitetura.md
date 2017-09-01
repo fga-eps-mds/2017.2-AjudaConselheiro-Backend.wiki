@@ -2,9 +2,9 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 28/08/2017|0.2|Estruturação do documento|Filipe Dias|
-31/08/2017|0.2|Criação Topicos 10 e 11|Caio Azevedo|
+31/08/2017|0.2|Criação Tópicos 10 e 11|Caio Azevedo|
 31/08/2017|0.2|Criação Tópicos 8 e 1.5|Thiago Ferreira|
-31/08/2017|0.2|Criação Tópicos 1.1,1.2 e 1.3|Gustavo Carvalho|
+31/08/2017|0.2|Criação Tópicos 1.1,1.2, 1.3 e 3|Gustavo Carvalho e Gabriel Ziegler|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -60,7 +60,14 @@ Data|Versão|Descrição|Autor
 
 ## 3. Metas e Restrições de Arquitetura
 
-*[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]*
+<p align = "justify">A aplicação do modelo MTV arquitetural no projeto terá como metas e restrições as seguintes:  
+
+* Modularidade: o sistema deve seguir o padrão de arquitetura MTV (model, template, view), em que as interações internas são bem definidas pelos módulos.
+* Reusabilidade: o modelo deve possibilitar o reuso de código, o que favorece diretamente na qualidade do software
+* Manutenibilidade: a decisão arquitetural em módulos traz maior facilidade na manutenção do software. 
+* Utilização do framework Django, versão 1.11.4, associado com python3.
+* Utilização do banco de dados MongoDB 3.4.
+</p>
 
 ## 4. Visão de Casos de Uso
 
