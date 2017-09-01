@@ -3,10 +3,11 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 28/08/2017|0.2|Estruturação do documento|Filipe Dias|
 31/08/2017|0.3|Criação Tópicos 10 e 11|Caio Azevedo|
-31/08/2017|0.4|Criação Tópicos 8 e 1.5|Thiago Ferreira|
+31/08/2017|0.4|Criação Tópicos 7 e 1.5|Thiago Ferreira|
 31/08/2017|0.5|Criação Tópicos 1.1,1.2, 1.3 e 3|Gustavo Carvalho e Gabriel Ziegler|
 01/09/2017|0.6|Criação Tópicos 4, 4.1|João Carlos|
-01/09/2017|0.6|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
+01/09/2017|0.7|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
+01/09/2017|0.8|Reinserção Tópico 7 e Alteração 1.5|Thiago Ferreira|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -53,7 +54,7 @@ Data|Versão|Descrição|Autor
 
 ## 1.5 Visão Geral
 
-<p align = "justify">O documento visa aprofundar e clarificar os escopos do projeto, trazendo maior detalhes a respeito dos requisitos do mesmo e sua arquitetura. Este abordará na respectiva sequência, a arquitetura do projeto, as metas estabelecidas para o mesmo assim como as restrições para a arquitetura, os casos de uso, a visão lógica geral e de design, de processos, de implantação e implementação, essa abordando as camadas e a visão geral do projeto, a visão de dados, o tamanho e o desempenho do software e sua qualidade.</p>
+<p align = "justify">O documento visa aprofundar e clarificar os escopos do projeto, trazendo maior detalhes a respeito dos requisitos do mesmo e sua arquitetura. Este abordará na respectiva sequência, a arquitetura do projeto, as metas estabelecidas para o mesmo assim como as restrições para a arquitetura, os casos de uso, a visão lógica geral e de design, de processos, de implementação, essa abordando as camadas e a visão geral do projeto, o tamanho e desempenho do software e sua qualidade.</p>
 
 # 2. Representação da Arquitetura
 
@@ -97,9 +98,16 @@ Data|Versão|Descrição|Autor
 
 *[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]*
 
-# 7. Visão de Implantação
+# 7. Visão de Implementação
 
-*[Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. Para cada configuração, ela deve indicar no mínimo os nós físicos (computadores, CPUs) que executam o software e as respectivas interconexões (barramento, LAN, ponto a ponto e assim por diante.) Inclua também um mapeamento dos processos da Visão de Processos nos nós físicos.]*
+<p align="justify">No pacote de Templates, serão armazenados todos os arquivos que correspondem a parte visual, sendo estes representados por arquivos de HTML, CSS e Javascript. Neste pacote também será feita a integração do Back-End com o Front-End do projeto, que será feito com a plataforma Angular4.</p>
+<p align="justify">Nas pacote das Views,  acontecerá a administração de requisições dentro do software, manipulando informações e arquivos, enviando-os para os locais adequados para o processamento da informação e  redirecionando-o de acordo com a informação ou função solicitada dentro do site.</p>
+<p align="justify">Com relação ao pacote de Models, este faz a comunicação entre os objetos e o banco de dados, sendo responsável pela manipulação e o comportamento das informações que circulam dentro do software.</p>
+
+# 7.1. Visão Geral
+
+# 7.2. Camadas
+
 
 # 8. Tamanho e Desempenho
 
