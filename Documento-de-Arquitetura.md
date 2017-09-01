@@ -83,10 +83,6 @@ Data|Versão|Descrição|Autor
 | **Conselheiro** | O conselheiro poderá, cadastrar, agendar visitas, fazer o checklist das visitas nas escolas|
 | **Presidente** | Mesmas funções de um conselheiro (exceto cadastrar) e validação de cadastros dos mesmos|
 
-
-
-*[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]*
-
 # 5. Visão Lógica
 ## 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 * 5.1.1 Classe
@@ -105,28 +101,10 @@ Data|Versão|Descrição|Autor
 
 *[Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. Para cada configuração, ela deve indicar no mínimo os nós físicos (computadores, CPUs) que executam o software e as respectivas interconexões (barramento, LAN, ponto a ponto e assim por diante.) Inclua também um mapeamento dos processos da Visão de Processos nos nós físicos.]*
 
-# 8. Visão de Implementação
-
-<p align="justify">No pacote de Templates, serão armazenados todos os arquivos que correspondem a parte visual, sendo estes representados por arquivos de HTML, CSS e Javascript. Neste pacote também será feita a integração do Back-End com o Front-End do projeto, que será feito com a plataforma Angular4.</p>
-<p align="justify">Nas pacote das Views, acontecerá a administração de requisições dentro do software, manipulando informações e arquivos, enviando-os para os locais adequados para o processamento da informação e  redirecionando-o de acordo com a informação ou função solicitada dentro do site.</p>
-<p align="justify">Com relação ao pacote de Models, este faz a comunicação entre os objetos e o banco de dados, sendo responsável pela manipulação e o comportamento das informações que circulam dentro do software.</p>
-
-## 8.1 Visão Geral
-
-*[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas.]*
-
-## 8.2 Camadas
-
-*[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]*
-
-# 9. Visão de Dados (opcional)
-
-*[Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.]*
-
-# 10. Tamanho e Desempenho
+# 8. Tamanho e Desempenho
 
 <p align="justify">No Brasil existem cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil conselheiros, tendo em vista que todos os conselheiros serão cadastrados no sistema e além disso será proporcionado agendamentos disponíveis a cada município. Está prevista uma grande quantidade de acessos e processamento de um grande volume de dados  por parte do nosso software.O desempenho pode ser definido, pela conexão à internet, mas também pela qualidade do código, que seguirá padrões de programação visando uma maior facilidade de manutenção do mesmo.</p>
 
-# 11. Qualidade
+# 9. Qualidade
 
 <p align="justify">A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e torna o código com uma maior facilidade de compreensão e manutenção, seguindo os padrões utilizados na arquitetura MTV (necessária devido à utilização do framework Django), teremos um sistema mais confiável. Além desta ser uma arquitetura com uma grande comunidade por trás torna-se, de certa forma, mais fácil de ocorrer a manutenção da aplicação. O software garantirá a segurança dos dados informados pelo usuário, de modo que esses dados sejam guardados de forma segura e confiável, por meio de padrões de segurança que proporcionará ao usuário sua devida privacidade. Além de disponibilizar ferramentas simples, funcionais e intuitivas ao usuário.</p>
