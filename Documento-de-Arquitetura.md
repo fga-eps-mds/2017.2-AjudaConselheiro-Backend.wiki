@@ -72,7 +72,7 @@ Data|Versão|Descrição|Autor
 
 ## 4. Visão de Casos de Uso
 
-*[Esta seção lista os casos de uso ou cenários do modelo de casos de uso se eles representam uma funcionalidade central e significativa do sistema final ou se têm uma ampla cobertura de arquitetura, ou seja, se experimentam muitos elementos arquiteturais ou se enfatizam ou ilustram um determinado ponto frágil da arquitetura.]*
+![](https://conselhotcu.files.wordpress.com/2017/09/captura-de-tela-2017-09-01-acc80s-14-10-25.png)
 
 ### 4.1 Realizações de Casos de Uso
 ### 4.1 Atores de Casos de Uso
