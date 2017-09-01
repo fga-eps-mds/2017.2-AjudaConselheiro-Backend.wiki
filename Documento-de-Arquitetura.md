@@ -3,7 +3,8 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 28/08/2017|0.2|Estruturação do documento|Filipe Dias|
 31/08/2017|0.2|Criação Topicos 10 e 11|Caio Azevedo|
-31/08/2017|0.2|Criação Topicos 8 e 1.5|Thiago Ferreira|
+31/08/2017|0.2|Criação Tópicos 8 e 1.5|Thiago Ferreira|
+31/08/2017|0.2|Criação Tópicos 1.1,1.2 e 1.3|Gustavo Carvalho|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -29,21 +30,21 @@ Data|Versão|Descrição|Autor
 
 ## 1. Introdução
 
-*[A introdução do Documento de Arquitetura de Software deve apresentar uma visão geral de todo o Documento de Arquitetura de Software. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral do Documento de Arquitetura de Software.]*
-
 ### 1.1 Finalidade
 
-Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
-
-*[Esta seção define a finalidade do Documento de Arquitetura de Software, na documentação geral do projeto, e contém uma breve descrição da estrutura do documento. Os públicos específicos do documento devem ser identificados, com uma indicação de como devem usá-lo.]*
+<p align="justify">O documento em questão tem como objetivo expor a arquitetura que é empregada neste projeto, descrevendo todos os fundamentos aplicados na construção do software e como se dá a interação dos elementos computacionais que o compõe, de modo a estabelecer a estruturação do sistema, que tem como cliente alvo o Tribunal de Contas da União.</p>
 
 ### 1.2 Escopo
 
-*[Faça uma breve descrição da aplicação do Documento de Arquitetura de Software; o que é afetado ou influenciado por este documento.]*
+<p align="justify">O desenvolvimento do projeto tem como referência arquitetural toda a base apresentada neste documento, desde sua organização até a estruturação, expondo a tecnologia utilizada para o desenvolvimento,consequentemente servindo como guia para a evitar a inexatidão e garantir sua coerência.</p>
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
-*[Esta subseção deve apresentar as definições de todos os termos, acrônimos e abreviações necessários para a correta interpretação do Documento de Arquitetura de Software. Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]*
+* MVC- Model,view e controller.
+* MTV- Model, template e view.
+* CSS- Cascading Style Sheets.
+* HTML- Hypertext Markup Language.
+* HTTP- Hypertext Transfer Protocol.
 
 ### 1.4 Referências
 
