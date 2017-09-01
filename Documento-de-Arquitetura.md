@@ -93,6 +93,10 @@ Data|Versão|Descrição|Autor
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/2017-09-01-15-03-59.jpg?w=840)
 
+* 5.1.2 Pastas
+
+![](https://conselhotcu.files.wordpress.com/2017/09/2017-09-01-15-37-00.jpg?w=768)
+
 # 6. Visão de Processos
 
 *[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]*
