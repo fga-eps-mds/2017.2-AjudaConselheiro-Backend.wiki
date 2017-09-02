@@ -68,14 +68,14 @@ Data|Versão|Descrição|Autor
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/yyygt.png)
 
-<p align="justify">Fonte: https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api
-</p>
+[Fonte](https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api)
+
 
 <p align="justify">Na imagem abaixo, está ilustrada a comunicação entre as camadas do modelo MTV.</p>
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/si8ly3rgt026cdy3wwbf_mtv1.png)
 
-<p align="justify">Fonte: https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api</p>
+[Fonte](https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api)
 
 # 3. Metas e Restrições de Arquitetura
 
