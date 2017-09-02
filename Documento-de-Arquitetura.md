@@ -8,8 +8,7 @@ Data|Versão|Descrição|Autor
 01/09/2017|0.6|Criação Tópicos 4, 4.1|João Carlos|
 01/09/2017|0.7|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
 01/09/2017|0.8|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
-01/09/2017|0.9|Criação tópico 7.1|Caio Azevedo|
-01/09/2017|1.0|Criação tópico 2|Amanda Pires|
+01/09/2017|0.9|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo; Amanda Pires|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -52,7 +51,12 @@ Data|Versão|Descrição|Autor
 
 ## 1.4 Referências
 
-*[Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Documento de Arquitetura de Software. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]*
+* 1. [Template do Documento](https://github.com/DroidFoundry/DroidMetronome/wiki/Documento-de-Arquitetura-de-Software-(DAS))
+* 2. <https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padr%C3%B5es-Arquiteturais---MVC-X-Arquitetura-do-Django>
+* 3. <https://docs.djangoproject.com/en/1.11/faq/general/>
+* 4. <https://docs.djangoproject.com/en/1.11/topics/db/models/>
+* 5. <https://docs.djangoproject.com/en/1.11/topics/templates/>
+
 
 ## 1.5 Visão Geral
 
@@ -60,7 +64,7 @@ Data|Versão|Descrição|Autor
 
 # 2. Representação da Arquitetura
 
-<p align="justify">O modelo arquitetural utilizado no desenvolvimento da aplicação é o MTV (model-template, view), que é padrão do framework Django. Esse modelo quebra a aplicação em três partes, são elas: o modelo, o template e a visão.</p>
+<p align="justify">O modelo arquitetural utilizado no desenvolvimento da aplicação é o MTV (model-template-view), que é padrão do framework Django. Esse modelo quebra a aplicação em três partes, são elas: o modelo, o template e a visão.</p>
 <p align="justify">O MTV tem o objetivo de mapear as entradas, o processamento e as saídas de um programa. É bastante similar ao MVC (model-view-controller) , utilizado no Ruby on Rails, mudando apenas as definições view por template e controller por view.</p>
 <p align="justify">A camada de visão recebe os inputs de entrada do usuário e mapeia essas ações que são enviadas ao modelo. Ela também pode fazer manipulações de dados vindos do modelo. O modelo  lida diretamente com os dados da aplicação, é ele que irá fazer alguma alteração no estado de uma informação. O template é a camada que conversa com o usuário, por onde há entrada e saída de informação.</p>
 <p align="justify">Para o armazenamento, consulta e alteração de dados da aplicação, será usada a Nuvem Cívica e o MongoDB 3.4 como banco de dados local. A Nuvem cívica é uma API que disponibiliza uma conjunto de serviços REST para servir qualquer aplicativo de cunho social. Foi criada para facilitar o acesso a dados abertos do governo. </p>
@@ -69,14 +73,14 @@ Data|Versão|Descrição|Autor
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/yyygt.png)
 
-[Fonte](https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api)
+[Fonte da imagem](https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api)
 
 
 <p align="justify">Na imagem abaixo, está ilustrada a comunicação entre as camadas do modelo MTV.</p>
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/si8ly3rgt026cdy3wwbf_mtv1.png)
 
-[Fonte](https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api)
+[Fonte da imagem](https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api)
 
 # 3. Metas e Restrições de Arquitetura
 
