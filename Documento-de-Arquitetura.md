@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 01/09/2017|0.7|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
 01/09/2017|0.8|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
 01/09/2017|0.9|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo; Amanda Pires|
+02/08/2017|1.0|Criação tópico 6|Gustavo Carvalho|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -117,7 +118,7 @@ Data|Versão|Descrição|Autor
 
 # 6. Visão de Processos
 
-*[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]*
+![](https://conselhotcu.files.wordpress.com/2017/09/processo.png)
 
 # 7. Visão de Implementação
 <p align = "justify>Neste projeto será adotado um sistema de arquitetura em camadas, especificamente o MTV (Model, Template, View), própria do framework Django, que é, basicamente, uma variação do sistema MVC (Model, View, Controller). De acordo como o Django Book, o Django segue o padrão MVC suficientemente para ser considerado um framework MVC. Essa separação por camadas tem por objetivo tornar cada camada independente logicamente uma das outras, tendo em vista que cada uma possa ser modificada sem proporcionar uma alteração no funcionamento da outra.</p>
