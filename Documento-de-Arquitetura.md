@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor
 28/08/2017|0.2|Estruturação do documento|Filipe Dias|
 31/08/2017|0.3|Criação Tópicos 10 e 11|Caio Azevedo|
 31/08/2017|0.4|Criação Tópicos 7 e 1.5|Thiago Ferreira|
-31/08/2017|0.5|Criação Tópicos 1.1,1.2, 1.3 e 3|Gustavo Carvalho e Gabriel Ziegler|
+31/08/2017|0.5|Criação Tópicos 1.1, 1.2, 1.3 e 3|Gustavo Carvalho e Gabriel Ziegler|
 01/09/2017|0.6|Criação Tópicos 4, 4.1|João Carlos|
 01/09/2017|0.7|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
 01/09/2017|0.8|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
