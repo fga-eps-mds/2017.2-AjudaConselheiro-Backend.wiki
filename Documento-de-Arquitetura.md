@@ -2,14 +2,15 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 28/08/2017|0.2|Estruturação do documento|Filipe Dias|
-31/08/2017|0.3|Criação Tópicos 10 e 11|Caio Azevedo|
-31/08/2017|0.4|Criação Tópicos 7 e 1.5|Thiago Ferreira|
-31/08/2017|0.5|Criação Tópicos 1.1, 1.2, 1.3 e 3|Gustavo Carvalho e Gabriel Ziegler|
-01/09/2017|0.6|Criação Tópicos 4, 4.1|João Carlos|
-01/09/2017|0.7|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
-01/09/2017|0.8|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
-01/09/2017|0.9|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo; Amanda Pires|
-02/08/2017|1.0|Criação tópico 6|Gustavo Carvalho|
+31/08/2017|0.2|Criação Tópicos 10 e 11|Caio Azevedo|
+31/08/2017|0.3|Criação Tópicos 7 e 1.5|Thiago Ferreira|
+31/08/2017|0.4|Criação Tópicos 1.1, 1.2, 1.3 e 3|Gustavo Carvalho e Gabriel Ziegler|
+01/09/2017|0.5|Criação Tópicos 4, 4.1|João Carlos|
+01/09/2017|0.6|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
+01/09/2017|0.7|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
+01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo; Amanda Pires|
+02/08/2017|1.1|Criação tópico 6|Gustavo Carvalho|
+02/08/2017|1.2|Revisão|Filipe Dias|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
