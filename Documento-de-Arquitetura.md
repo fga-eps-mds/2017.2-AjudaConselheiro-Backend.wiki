@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 01/09/2017|0.7|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
 01/09/2017|0.8|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
 01/09/2017|0.9|Criação tópico 7.1|Caio Azevedo|
-01/09/2017|1.0|Amanda Pires|
+01/09/2017|1.0|Criação tópico 2|Amanda Pires|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
