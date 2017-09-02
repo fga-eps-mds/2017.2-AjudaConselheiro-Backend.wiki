@@ -59,7 +59,23 @@ Data|Versão|Descrição|Autor
 
 # 2. Representação da Arquitetura
 
-*[Esta seção descreve qual é a arquitetura de software do sistema atual e como ela é representada. Nas Visões de Casos de Uso, Lógica, do Processo, de Implantação e de Implementação, este documento enumera as visões necessárias e, para cada uma delas, explica os tipos de elementos do modelo que contém.]*
+<p align="justify">O modelo arquitetural utilizado no desenvolvimento da aplicação é o MTV (model-template, view), que é padrão do framework Django. Esse modelo quebra a aplicação em três partes, são elas: o modelo, o template e a visão.</p>
+<p align="justify">O MTV tem o objetivo de mapear as entradas, o processamento e as saídas de um programa. É bastante similar ao MVC (model-view-controller) , utilizado no Ruby on Rails, mudando apenas as definições view por template e controller por view.</p>
+<p align="justify">A camada de visão recebe os inputs de entrada do usuário e mapeia essas ações que são enviadas ao modelo. Ela também pode fazer manipulações de dados vindos do modelo. O modelo  lida diretamente com os dados da aplicação, é ele que irá fazer alguma alteração no estado de uma informação. O template é a camada que conversa com o usuário, por onde há entrada e saída de informação.</p>
+<p align="justify">Para o armazenamento, consulta e alteração de dados da aplicação, será usada a Nuvem Cívica e o MongoDB 3.4 como banco de dados local. A Nuvem cívica é uma API que disponibiliza uma conjunto de serviços REST para servir qualquer aplicativo de cunho social. Foi criada para facilitar o acesso a dados abertos do governo. </p>
+<p align="justify">Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de um conselheiro. O template receberá os dados básicos do usuário para cadastro e enviará a camada de visão. Nessa camada, serão mapeadas as ações necessárias para o cadastro e os dados serão enviados ao modelo, que fará o insert nas tabelas corretas da base de dados local (MongoDB). Após isso, na camada de modelo ainda, esses mesmos dados inseridos serão selecionados e enviados na forma de JSON, por meio de um serviço, para a Nuvem Cívica. A camada de modelo manda a resposta a view para ser tratada e enviada ao template, e ser exibida ao usuário.</p>
+<p align="justify">A Nuvem Cívica funciona como na imagem, em que o cliente (aplicação) envia uma URL (endpoint) para acessar os serviços da API (nuvem cívica), e tem como retorno um objeto na forma de um JSON.</p>
+
+![](https://conselhotcu.files.wordpress.com/2017/09/yyygt.png)
+
+<p align="justify">Fonte: https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api
+</p>
+
+<p align="justify">Na imagem abaixo, está ilustrada a comunicação entre as camadas do modelo MTV.</p>
+
+![](https://conselhotcu.files.wordpress.com/2017/09/si8ly3rgt026cdy3wwbf_mtv1.png)
+
+<p align="justify">Fonte: https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api</p>
 
 # 3. Metas e Restrições de Arquitetura
 
