@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor
 01/09/2017|0.6|Criação Tópicos 4, 4.1|João Carlos|
 01/09/2017|0.7|Criação Tópico 5.1.1|Filipe Dias, João Carlos|
 01/09/2017|0.8|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
+01/09/2017|0.9|Criação tópico 7.1|Caio Azevedo|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -18,7 +19,7 @@ Data|Versão|Descrição|Autor
 2. [Representação da Arquitetura](#2-representação-da-arquitetura)
 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)
 4. [Visão de Casos de Uso](#4-visão-de-casos-de-uso)
-    * 4.1 [Realizações de Casos de Uso](#41-realizações-de-casos-de-uso)
+    * 4.1 [Atores de Casos de Uso](#41-atores-de-casos-de-uso)
 5. [Visão Lógica](#5-visão-lógica)
     * 5.1 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#51-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)
 6. [Visão de Processos](#6-visão-de-processos)
@@ -75,8 +76,7 @@ Data|Versão|Descrição|Autor
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/captura-de-tela-2017-09-01-acc80s-14-10-25.png)
 
-## 4.1 Realizações de Casos de Uso
-## 4.2 Atores de Casos de Uso
+## 4.1 Atores de Casos de Uso
 
 | **Ator** | **Descrição** |
 | --- | --- |
@@ -105,6 +105,29 @@ Data|Versão|Descrição|Autor
 <p align="justify">Com relação ao pacote de Models, este faz a comunicação entre os objetos e o banco de dados, sendo responsável pela manipulação e o comportamento das informações que circulam dentro do software.</p>
 
 # 7.1. Visão Geral
+
+* Camada de Apresentação da aplicação: <p align="justify">Té a página principal, onde tem a opção do usuário se cadastrar ou efetuar login, solicitar um agendamento e acessar o checklist.</p>
+
+* Camada de cadastro: <p align="justify">Onde o usuário coloca algumas informações pedidas pelo sistema para efetuar a criação da sua conta.</p>
+
+* Camada de login: <p align="justify">Onde o usuário coloca seu username e password para entrar na conta.</p>
+
+* Camada de autenticação de usuário: <p align="justify">Onde os dados são verificados, e validados para assim poder ser possível executar as ações que o sistema proporciona, em caso de erro na autenticação a exceção é acionada.</p>
+
+* Camada de perfil do usuário: <p align="justify">Ali o usuário terá um página para funções de editar perfil as informações do seu perfil ou excluí-las.</p>
+
+* Camada de Agendamento: <p align="justify">Nessa camada o usuário poderá fazer agendamentos, preenchendo os campos necessários para executar tal ação.</p>
+
+* Camada de edição de Agendamento: <p align="justify">Aqui pode ser editado informações do agendamento e de sua possível exclusão, caso o usuário deseje.</p>
+
+* Camada de Checklist: <p align="justify">Nesta camada o usuário preenche os dados necessários para concluir o Checklist, é validado e confirmado o preenchimento pelo sistema.</p>
+
+* Camada do banco de dados do usuário: <p align="justify">Esta camada é onde ficará armazenada os dados do usuário.</p>
+
+* Camada do banco de dados dos projetos: <p align="justify">Onde ficará armazenada os dados dos projetos.</p>
+
+* Camada de autenticação: <p align="justify">A camada fará todo o tratamento referente a validação dos dados correspondentes ao preenchimento por conta do usuário.</p>
+
 
 # 7.2. Camadas
 
