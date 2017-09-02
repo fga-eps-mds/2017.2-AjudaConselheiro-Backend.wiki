@@ -9,7 +9,8 @@ Data|Versão|Descrição|Autor(es)
 23/08/2017|0.7|Elaboração do sumário e das seções 1.4, 3.3, 3.4, 4.1, 5.1 e 5.2, 7, 8.1, 8.2 e 8.3|Filipe Dias, Caio Azevedo, Gabriel Ziegler, Gustavo Carvalho, João Carlos, Thiago Ferreira|
 23/08/2017|1.0|Correção do sumário e da seção 1.4. Elaboração da seção 1.5, 3.5.1, 3.5.2, 3.5.3|Filipe Dias, Caio Azevedo|
 24/08/2017|1.1|Ajustes na seção 3.1 e Desenvolvimento 2.2; Alteração 2.2 e Desenvolvimento 2.3; Desenvolvimento 3.6,3.7,3.8 e 4.2|João Carlos Porto; Amanda Pires; Gustavo Barbosa|
-24/08/2017|1.2|Revisão|Filipe Dias|
+24/08/2017|1.2|Edições|Filipe Dias|
+02/08/2017|1.3|Edições 2.0|Filipe Dias|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
@@ -137,7 +138,6 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |----|---------|---------|----------------|
 |Equipe de Desenvolvimento|Alunos da disciplina MDS|Positivo|Desenvolvimento e validação do Software|
 |Equipe de Gerenciamento|Alunos da Disciplina GPP|Positivo|Gerenciamento da equipe de Desenvolvimento, auxiliando na identificação e solução dos problemas impostos|
-|Auditores do Tribunal de Contas da União|<div align="center">---</div>|Positivo|Auditor|
 |Secretaria de Controle Externo da Educação|<div align="center">---</div>|Positivo|Fiscalizam|
 |Escolas públicas estaduais e municipais|<div align="center">Escolas de Ensino Médio e Fundamental</div>|Positivo|Distribuição da Merenda|
 |Conselheiros do Programa Nacional de Alimentação Escolar<div align="center">|Utilizarão o Aplicativo para gerenciamento de visitas</div>|Positivo|<div align="center">Fiscalização da Merenda Escolas </div>|
@@ -150,7 +150,7 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |Presidente|Receberão informações adicionadas pelos conselheiros e confirmarão os dados|
 
 <h2> 3.4 Ambiente do Usuário </h2>
-<p align="justify">A aplicação web estará disponível para acesso dos usuários em todos os navegadores e em qualquer sistema operacional (Windows, Mac e Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. É sugerido o uso da aplicação na versão mais atualizada do navegador Google Chrome para melhor experiência.</p>
+<p align="justify">A aplicação web estará disponível para acesso dos usuários em todos os navegadores e em qualquer sistema operacional (Windows, Mac Os e GNU Linux). A performance da aplicação pode variar de um sistema para outro e também entre navegadores. É sugerido o uso da aplicação no navegador Google Chrome na versão 60.0.3112.113 (Versão oficial), por ele possuir maior suporte aos recursos do site.</p>
 <h2> 3.5 Perfis das Partes Interessadas: </h2>
 <p align="justify">Com o objetivo de otimizar o processo de fiscalização e acompanhamento do PNAE, serão desenvolvidos recursos tecnológicos capazes de atender a demanda da CGU, Ministério Público, TCU e do CAE.</p>
 <p align="justify">A CGU é um órgão do Governo Federal responsável por realizar atividades relacionadas ao patrimônio público e a transparência da gestão. O Ministério Público é um órgão autônomo que defende a ordem jurídica, o regime democrático e os interesses da sociedade brasileira. O TCU é o órgão que administra os bens e valores públicos federais. Já o CAE é um conselho formado por setores da sociedade.  São 7 conselheiros: 1 representante do poder executivo, 2 representantes de entidades docentes discentes e trabalhadores na área da educação, 2 representantes de pais de alunos e 2 representantes indicados por entidades civis organizadas. </p>
@@ -167,7 +167,7 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |**<div align="center">Responsabilidades</div>**|Estabelecer prazos e metas, organizar a equipe de desenvolvimento, administrar os riscos e completar os objetivos propostos|
 |**<div align="center">Critérios de Sucesso</div>**|Gerenciar corretamente os alunos de MDS e possíveis riscos que possam aparecer no decorrer do desenvolvimento do projeto, assim como entregar um produto de qualidade ao cliente|
 |**<div align="center">Envolvimento</div>**|Alto|
-|**<div align="center">Comentários/Problemas</div>**|-|
+
 
 ### 3.5.2 Equipe de Desenvolvimento
 |Representantes|Amanda Pires, Caio Azevedo, Filipe Dias, Gabriel Ziegler, Gustavo Barbosa, João Carlos, Thiago Ferreira|
@@ -177,17 +177,25 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |**<div align="center">Responsabilidades</div>**|Desenvolvimento, implementação e realização de testes da aplicação|
 |**<div align="center">Critérios de Sucesso</div>**|Entregar o software com as funções requisitadas funcionando e dentro do prazo|
 |**<div align="center">Envolvimento</div>**|Alto|
-|**<div align="center">Comentários/Problemas</div>**|-|
+
 
 ### 3.5.3 Equipe de Avaliação/Orientação
-|Representantes|Dra. Carla Rocha, Coaches|
+|Representante|Dra. Carla Rocha|
 |----------------|-------|
 |**<div align="center">Descrição</div>**|Equipe de avaliação das equipes de GPP e MDS|
 |**<div align="center">Tipo</div>**|Professor e Coaches das disciplinas|
 |**<div align="center">Responsabilidades</div>**|Direcionar os alunos durante o semestre |
 |**<div align="center">Critérios de Sucesso</div>**|A entrega do projeto e sua referente documentação de forma completa e correta para o cliente.|
-|**<div align="center">Envolvimento</div>**|Médio-Alto|
-|**<div align="center">Comentários/Problemas</div>**|-|
+|**<div align="center">Envolvimento</div>**|Alto|
+
+|Representante|Coaches de MDS|
+|----------------|-------|
+|**<div align="center">Descrição</div>**|Equipe de avaliação das equipes de GPP e MDS|
+|**<div align="center">Tipo</div>**|Coaches das disciplinas|
+|**<div align="center">Responsabilidades</div>**|Direcionar os alunos durante o semestre |
+|**<div align="center">Critérios de Sucesso</div>**|A entrega do projeto e sua referente documentação de forma completa e correta para o cliente.|
+|**<div align="center">Envolvimento</div>**|Baixa|
+
 
 ## 3.6 Perfis do Usuário 
 ### 3.6.1 Conselheiros do CAE </h2>
@@ -203,18 +211,18 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 
 |**Representantes**|Presidentes|
 |:---|:---|
-|**Descrição**|-|
+|**Descrição**|Usuários do sistema|
 |**Responsabilidades**|Efetivar cadastro dos conselheiros.|
-|**Critérios de Sucess**o|-|
+|**Critérios de Sucesso**|Utilizar o software de forma eficiente|
 |**Envolvimento** |Médio|
 
 <h2> 3.7 Principais Necessidades da Parte Interessada ou do Usuário </h2>
 
 |Necessidade|Prioridade|Interesses|Solução Atual|Solução proposta|
 |-----------|----------|----------|-------------|----------------|
-|Unificação de dados.|Alta.| Facilitar a introdução e verificação de dados.|Forma manual por meio de uso de formulários em papel.|Reunir em uma banco de dados através de um software todas as informações coletadas pelos conselheiros.|
-|Checklist.|Alta.|Tornar o trabalho do conselheiro mais ágil e preciso.|Lista de checagem e papel.|Reproduzir em um ambiente virtual a mesma lista de checagem, que será arquivada junto  aos dados coletados.|
-|Agenda de visitação dos conselheiros online.|Alta.|Poder verificar quais escolas estão sendo visitas.|-|Utilizar uma agenda digital para que os horários e dias de visitação esteja disponível para os presidentes do 
+|Unificação de dados.|Alta.|Facilitar a introdução e verificação de dados.|Os dados coletados estão distribuídos em diferentes sistemas|Reunir em uma banco de dados através de um software todas as informações coletadas pelos conselheiros.|
+|Sistematização do Checklist.|Alta.|Tornar o trabalho padronizado, facilitando o processo em todo o pais|Forma manual por meio de uso de formulários em papel.|Reproduzir em um ambiente virtual a mesma lista de checagem, que será arquivada junto  aos dados coletados.|
+|Agenda de visitação.|Alta.|Poder verificar quais escolas estão sendo visitas.|-|Utilizar uma agenda digital para que os horários e dias de visitação esteja disponível para os presidentes do 
 CAE.|
 
 <h2> 3.8 Alternativas e Concorrência </h2>
@@ -230,7 +238,7 @@ Atualmente o trabalho é realizado usando papel, onde todo o tipo de informaçã
 |Benefício para o Cliente|Recursos de Suporte|
 |------------------------|-------------------|
 |Facilidade no gerenciamento dos documentos.|A base de conhecimento ajuda a equipe de suporte a identificar rapidamente as correções e soluções alternativas conhecidas.|
-|Simplicidade no acessos aos dados coletados.|A compartilhamento de estatísticas e observações na plataforma comum gera uma melhor compreensão sobre cada contexto analisado pelos servidores e fiscalizadores.|
+|Simplicidade no acessos aos dados coletados.|Dados serão acessados pela nuvem cívica|
 |Agilidade na prestação de serviço.|A automação de alguns processos fornecido pelo ambiente digital resultará no aumento de produtividade e na qualidade do serviço dos servidores.|
 |Melhor gerenciamento de pessoal.|Melhor gerenciamento de pessoal.|
 
@@ -259,11 +267,20 @@ Atualmente o trabalho é realizado usando papel, onde todo o tipo de informaçã
 <h3>5.2.2 <b>Hospedagem de Documentos</b></h3>
 <p align="justify">A plataforma deverá contar com uma opção de hospedagem de documentos e arquivos digitalizados.</p>
 
-<h1> 6. Restrições </h1>
-<p align="justify">O atual projeto da aplicação não apresenta nenhuma restrição que possa interferir no seu funcionamento correto ou até mesmo na  corrupção do mesmo</p>
+# 6. Restrições 
+As restrições encontradas são: 
+ * Comunicação com o app;
+ * Comunicação com a nuvem cívica;
+ * Acesso exclusivo a conselheiros
+ * Linguagem da página: BR-PT
 
-<h1>7.    Faixas de Qualidade</h1>
-<p align="justify">O sistema deve ser utilizado em qualquer dispositivo que suporte o navegador Google Chrome com acesso a internet, de forma estável e com eficiência. Visando atender as necessidades do cliente e conseguir uma maior agilidade, suporte e organização no desempenho de suas atividades.</p>
+
+# 7. Faixas de Qualidade
+   De acordo com a série [ISO 25000](http://iso25000.com/index.php/en/iso-25000-standards/iso-25010/59-performance-efficiency), algumas faixas de qualidade devem ser analisadas: 
+   * Comportamento do tempo: 
+      * Operações com banco de dados: Em pior das hipóteses, a execução será de 5 segundos
+      * Operações internas: Em pior das hipóteses, a execução será de 100 ms
+   * Capacidade: Em pior das hipóteses, o sistema deve suporta o acesso simultâneo de 70.000 usuários
 
 <h1>8.    Outros Requisitos do Produto</h1>
 
@@ -271,8 +288,8 @@ Atualmente o trabalho é realizado usando papel, onde todo o tipo de informaçã
 <p align="justify">A interface do sistema deve ser organizada de forma que qualquer usuário, que tenha acesso a ele, possa usufruir facilmente de todas as suas funcionalidades, levando em consideração que esse contato com o sistema se dê de forma intuitiva, agradável e funcional.</p>
  
 <h2>8.2    Requisitos do Sistema</h2>
-<p align="justify">O usuário deverá, em seu ambiente de trabalho, ter um sistema operacional que possua suporte a um navegador. Para que dessa forma, juntamente com uma conexão à internet, o mesmo possa acessar o navegador e utilizar o software de forma rápida e segura.</p>
+<p align="justify">O usuário deverá, em seu ambiente de trabalho, ter um sistema operacional que possua suporte a um navegador. Para que dessa forma, juntamente com uma conexão à internet, o mesmo possa acessar o navegador e utilizar o software.</p>
  
 <h2>8.3    Requisitos de Desempenho</h2> 
-<p align="justify">O servidor deve ser capaz de operar mesmo com um volume de dados intenso, tendo em vista que a quantidade contabilizada de possíveis usuários é cerca de 80 mil em todo o Brasil a utilizar o sistema.</p>
+<p align="justify">O servidor deve ser capaz de operar mesmo com um tráfego intenso, tendo em vista que a quantidade contabilizada de possíveis usuários é cerca de 80 mil em todo o Brasil a utilizar o sistema.</p>
  
