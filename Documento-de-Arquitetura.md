@@ -128,10 +128,6 @@ Data|Versão|Descrição|Autor
 
 * Camada de autenticação: <p align="justify">A camada fará todo o tratamento referente a validação dos dados correspondentes ao preenchimento por conta do usuário.</p>
 
-
-# 7.2. Camadas
-
-
 # 8. Tamanho e Desempenho
 
 <p align="justify">No Brasil existem cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil conselheiros, tendo em vista que todos os conselheiros serão cadastrados no sistema e além disso será proporcionado agendamentos disponíveis a cada município. Está prevista uma grande quantidade de acessos e processamento de um grande volume de dados  por parte do nosso software.O desempenho pode ser definido, pela conexão à internet, mas também pela qualidade do código, que seguirá padrões de programação visando uma maior facilidade de manutenção do mesmo.</p>
