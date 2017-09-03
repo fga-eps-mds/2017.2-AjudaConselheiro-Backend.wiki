@@ -17,7 +17,7 @@ Tal fluxo se inicia quando algum usuário do sistema cadastra um novo agendament
    * Local **[FE04]**
 * 3 - O usuário preenche os campos.
 * 4 - O sistema valida os campos.
-* 5 - O agendamento é feito **[FA02]**
+* 5 - O agendamento é feito
 * 6 - Os seguintes campos ficarão disponíveis ao usuário:
    * Editar **[FA01]**
    * Excluir **[FA02]**
@@ -52,7 +52,7 @@ Tal fluxo se inicia quando algum usuário do sistema cadastra um novo agendament
 
 # 3. Condições Prévias
 ## 3.1 Logar
-Ter acesso à internet e ao site
+Ter acesso à internet e ao site e o usuário precisa ter um cadastro no sistema para acessar o agendamento.
 
 # 4. Condições Posteriores
 Ao final do caso de uso:
