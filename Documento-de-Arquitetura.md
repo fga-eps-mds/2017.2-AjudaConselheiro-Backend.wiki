@@ -97,7 +97,7 @@ Data|Versão|Descrição|Autor
 
 # 4. Visão de Casos de Uso
 
-![](https://conselhotcu.files.wordpress.com/2017/09/captura-de-tela-2017-09-01-acc80s-14-10-25.png)
+![](https://conselhotcu.files.wordpress.com/2017/09/usecase.png?w=1024)
 
 ## 4.1 Atores de Casos de Uso
 
