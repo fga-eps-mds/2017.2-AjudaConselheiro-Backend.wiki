@@ -8,7 +8,7 @@ Grupo 1
 |Gabriel Dias Viana|GPP|gabrielv14@gmail.com|[@GabrielDViana](https://github.com/GabrielDViana)|
 |Iolande Andrade|GPP|andrade.icaa@gmail.com|[@IolaneAndrade](https://github.com/IolaneAndrade)|
 |Matheus de Oliveira Silva|GPP|matheus_oliveira30@hotmail.com|[@MFire30](https://github.com/MFire30)|
-|Stefânia Bezerra da Silva|GPP|stebezerra@hotmail.com|[@stebezs](https://github.com/stebezs)|
+|Stefânia Bezerra da Silva|GPP|stefaniabezerra95@gmail.com|[@stebezs](https://github.com/stebezs)|
 |Thiago Rafael Felix Moreira|GPP|thiago.19.rafael@gmail.com|[@Thiagotrfm](https://github.com/Thiagotrfm)|
 
 
