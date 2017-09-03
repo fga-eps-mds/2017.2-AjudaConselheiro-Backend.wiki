@@ -103,7 +103,7 @@ Data|Versão|Descrição|Autor
 
 | **Ator** | **Descrição** |
 | --- | --- |
-| **Administrador** | O administrador irá consultar cadastro e pode excluir ou não |
+| **Administrador** | O administrador irá consultar cadastro e poderá gerenciar qualquer informação contida no sistema|
 | **Conselheiro** | O conselheiro poderá, cadastrar, agendar visitas, fazer o checklist das visitas nas escolas|
 | **Presidente** | Mesmas funções de um conselheiro (exceto cadastrar) e validação de cadastros dos mesmos|
 
