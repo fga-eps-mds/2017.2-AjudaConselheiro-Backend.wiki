@@ -8,7 +8,7 @@ Administrador, Conselheiro
 
 # 2. Fluxo de Eventos
 ## 2.1 Fluxo Principal
-Tal fluxo se inicia quando algum usuário do sistema se cadastra.
+Tal fluxo se inicia quando algum usuário do sistema vai se cadastrar.
 * 1 - O usuário clica na opção "Criar uma Conta" para se cadastrar.
 * 2 - Na página de cadastro é necessário o preenchimento dos campos:
    * Nome **[FE01]**
@@ -70,5 +70,5 @@ Ao final do caso de uso:
 |Nome Completo|String de 40 caracteres|Sim|
 |Email|nome@nome.com|Sim|
 |Telefone|Inteiro de 9 caracteres|Sim|
-|Segmento||Sim|
+|Segmento|String de até 20 caracteres|Sim|
 |CPF|Inteiro de 11 caracteres|Sim|
