@@ -4,7 +4,7 @@
 <p align="justify">O checklist tem como finalidade proporcionar um roteiro de passos a ser seguido pelo conselheiro durante suas visitas nas instituições de ensino.</p>
 
 ## 1.2 Ator(es)
-Conselheiro.
+Conselheiro, Presidente
 
 # 2. Fluxo de Eventos
 ## 2.1 Fluxo Principal
@@ -18,7 +18,7 @@ Este caso tem início a partir da seleção “checklist” por parte do usuári
    * CNPJ **[FE05]**
    * Endereço da Escola **[FE06]**
    * Data de Visita **[FE07]**
-* 3 - O sistema valida todas as informações dos campos da parte 2. 
+* 3 - O sistema valida todas as informações dos campos.
 * 4 - Passo 2: Uma lista de checagem das condições higiênicas-sanitárias das escolas atendidas pelo PNAE é apresentada ao usuário para verificação, com um pequeno cabeçalho de identificação da escola logo acima da mesma.
    * Nome da Escola **[FE04]**
    * CNPJ **[FE05]**
@@ -26,7 +26,7 @@ Este caso tem início a partir da seleção “checklist” por parte do usuári
    * Município. **[FE03]**
    * Estado **[FE02]**
    * Telefone **[FE08]**
-* 5 - O sistema valida todas as informações dos campos da parte 3.
+* 5 - O sistema valida todas as informações dos campos.
 * 6 - Passo 3: Um quadro informativo sobre adequação higiênica-sanitária baseada em legislação específica é exibida.
 * 7 - O checklist é completado com sucesso.
 
