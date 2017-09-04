@@ -9,8 +9,8 @@ Data|Versão|Descrição|Autor
 01/09/2017|0.6|Criação Tópico 5.1|Filipe Dias, João Carlos|
 01/09/2017|0.7|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
 01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo; Amanda Pires|
-02/08/2017|1.1|Criação tópico 6|Gustavo Carvalho|
-02/08/2017|1.2|Revisão|Filipe Dias|
+02/09/2017|1.1|Criação tópico 6|Gustavo Carvalho|
+04/09/2017|1.2|Revisão|Filipe Dias|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -53,11 +53,11 @@ Data|Versão|Descrição|Autor
 
 ## 1.4 Referências
 
-* 1. [Template do Documento](https://github.com/DroidFoundry/DroidMetronome/wiki/Documento-de-Arquitetura-de-Software-(DAS))
-* 2. <https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padr%C3%B5es-Arquiteturais---MVC-X-Arquitetura-do-Django>
-* 3. <https://docs.djangoproject.com/en/1.11/faq/general/>
-* 4. <https://docs.djangoproject.com/en/1.11/topics/db/models/>
-* 5. <https://docs.djangoproject.com/en/1.11/topics/templates/>
+*  [Template do Documento](https://github.com/DroidFoundry/DroidMetronome/wiki/Documento-de-Arquitetura-de-Software-(DAS))
+*  [Arquitetura do Django](https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padr%C3%B5es-Arquiteturais---MVC-X-Arquitetura-do-Django)
+*  [General](https://docs.djangoproject.com/en/1.11/faq/general/)
+*  [Models](https://docs.djangoproject.com/en/1.11/topics/db/models/)
+*  [Templates](https://docs.djangoproject.com/en/1.11/topics/templates/)
 
 
 ## 1.5 Visão Geral
@@ -93,6 +93,7 @@ Data|Versão|Descrição|Autor
 * Manutenibilidade: a decisão arquitetural em módulos traz maior facilidade na manutenção do software. 
 * Utilização do framework Django, versão 1.11.4, associado com python3.
 * Utilização do banco de dados MongoDB 3.4.
+* Interação entre front e back-end através de AngularJS e Django REST
 </p>
 
 # 4. Visão de Casos de Uso
@@ -157,4 +158,4 @@ Data|Versão|Descrição|Autor
 
 # 9. Qualidade
 
-<p align="justify">A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e torna o código com uma maior facilidade de compreensão e manutenção, seguindo os padrões utilizados na arquitetura MTV (necessária devido à utilização do framework Django), teremos um sistema mais confiável. Além desta ser uma arquitetura com uma grande comunidade por trás torna-se, de certa forma, mais fácil de ocorrer a manutenção da aplicação. O software garantirá a segurança dos dados informados pelo usuário, de modo que esses dados sejam guardados de forma segura e confiável, por meio de padrões de segurança que proporcionará ao usuário sua devida privacidade. Além de disponibilizar ferramentas simples, funcionais e intuitivas ao usuário.</p>
+<p align="justify">A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e tornam o código fácil de compreender e manter. Seguindo os padrões utilizados na arquitetura MTV (necessária devido à utilização do framework Django) e na arquitetura MVC (necessária devido à utilização do framework AngularJS), teremos um sistema mais confiável. Por esta ser uma arquitetura com uma grande comunidade por trás; torna-se, de certa forma, mais fácil de a manutenção da aplicação. O software garantirá a segurança dos dados informados pelo usuário, de modo que esses dados sejam guardados de forma segura e confiável, por meio de padrões de segurança que proporcionarão ao usuário sua devida privacidade. Além de disponibilizar ferramentas simples, funcionais e intuitivas ao usuário.</p>
