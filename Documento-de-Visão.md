@@ -222,8 +222,7 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 |-----------|----------|----------|-------------|----------------|
 |Unificação de dados.|Alta.|Facilitar a introdução e verificação de dados.|Os dados coletados estão distribuídos em diferentes sistemas|Reunir em uma banco de dados através de um software todas as informações coletadas pelos conselheiros.|
 |Sistematização do Checklist.|Alta.|Tornar o trabalho padronizado, facilitando o processo em todo o pais|Forma manual por meio de uso de formulários em papel.|Reproduzir em um ambiente virtual a mesma lista de checagem, que será arquivada junto  aos dados coletados.|
-|Agenda de visitação.|Alta.|Poder verificar quais escolas estão sendo visitas.|-|Utilizar uma agenda digital para que os horários e dias de visitação esteja disponível para os presidentes do 
-CAE.|
+|Agenda de visitação.|Alta.|Poder verificar quais escolas estão sendo visitas.|-|Utilizar uma agenda digital para que os horários e dias de visitação esteja disponível para os presidentes do CAE.|
 
 <h2> 3.8 Alternativas e Concorrência </h2>
 <p align="justify">A disponibilidade de ferramentas que tem a capacidade de atender as necessidades do cliente é quase escassa no mercado, deste modo levando a uma concorrência quase nula. 
