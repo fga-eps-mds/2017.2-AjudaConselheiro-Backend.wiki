@@ -7,5 +7,9 @@ Data|Versão|Descrição|Autor
 
 ![](https://imgur.com/geW30cu.png)
 
+Para ver com uma qualidade melhor: https://imgur.com/geW30cu.png
+
 ## Versão final da EAP
 ![](https://imgur.com/Fg4SiLj.png)
+
+Para ver com uma qualidade melhor: https://i.imgur.com/Fg4SiLj.png[/img]
