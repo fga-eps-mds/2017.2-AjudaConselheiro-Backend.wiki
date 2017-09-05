@@ -8,9 +8,9 @@ Data|Versão|Descrição|Autor
 01/09/2017|0.5|Criação Tópicos 4, 4.1|João Carlos|
 01/09/2017|0.6|Criação Tópico 5.1|Filipe Dias, João Carlos|
 01/09/2017|0.7|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
-01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo; Amanda Pires|
+01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo, Amanda Pires e Gabriel Ziegler|
 02/09/2017|1.1|Criação tópico 6|Gustavo Carvalho|
-04/09/2017|1.2|Revisão|Filipe Dias, Caio Azevedo|
+04/09/2017|1.2|Revisão|Filipe Dias, Caio Azevedo, Gabriel Ziegler|
 
 
 1. [Introdução](#1-introdução)
@@ -64,23 +64,64 @@ Data|Versão|Descrição|Autor
 
 # 2. Representação da Arquitetura
 
-<p align="justify">O modelo arquitetural utilizado no desenvolvimento da aplicação é o MTV (model-template-view), que é padrão do framework Django. Esse modelo quebra a aplicação em três partes, são elas: o modelo, o template e a visão.</p>
-<p align="justify">O MTV tem o objetivo de mapear as entradas, o processamento e as saídas de um programa. É bastante similar ao MVC (model-view-controller) , utilizado no Ruby on Rails, mudando apenas as definições view por template e controller por view.</p>
-<p align="justify">A camada de visão recebe os inputs de entrada do usuário e mapeia essas ações que são enviadas ao modelo. Ela também pode fazer manipulações de dados vindos do modelo. O modelo  lida diretamente com os dados da aplicação, é ele que irá fazer alguma alteração no estado de uma informação. O template é a camada que conversa com o usuário, por onde há entrada e saída de informação.</p>
+<p align="justify">O modelo arquitetural utilizado no desenvolvimento do back-end da aplicação é o MTV (model-template-view), que é padrão do framework Django e para o front-end será utilizada a arquitetura MVC (model-view-controller) do framework AngularJS. Esses modelos partem a aplicação em três módulos para o back-end e três módulos para o front-end.</p>
+<p align="justify">O MTV tem o objetivo de mapear as entradas, o processamento e as saídas de um programa. É bastante similar ao MVC, utilizado no AngularJS e em vários outros frameworks, mudando a nomenclatura das definições de view para template e controller para view.</p>
+<p align="justify">A comunicação desses dois lados (back end e front end) da aplicação será feita através de uma API no back end criada com Django REST framework que o AngularJS chamará para que essa integração ocorra.</p>
+<p align="justify">O front-end é a camada que conversa com o usuário, por onde há entrada e saída de informação.</p>
 <p align="justify">Para o armazenamento, consulta e alteração de dados da aplicação, será usada a Nuvem Cívica e o MongoDB 3.4 como banco de dados local. A Nuvem cívica é uma API que disponibiliza uma conjunto de serviços REST para servir qualquer aplicativo de cunho social. Foi criada para facilitar o acesso a dados abertos do governo. </p>
-<p align="justify">Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de um conselheiro. O template receberá os dados básicos do usuário para cadastro e enviará a camada de visão. Nessa camada, serão mapeadas as ações necessárias para o cadastro e os dados serão enviados ao modelo, que fará o insert nas tabelas corretas da base de dados local (MongoDB). Após isso, na camada de modelo ainda, esses mesmos dados inseridos serão selecionados e enviados na forma de JSON, por meio de um serviço, para a Nuvem Cívica. A camada de modelo manda a resposta a view para ser tratada e enviada ao template, e ser exibida ao usuário.</p>
-<p align="justify">A Nuvem Cívica funciona como na imagem, em que o cliente (aplicação) envia uma URL (endpoint) para acessar os serviços da API (nuvem cívica), e tem como retorno um objeto na forma de um JSON.</p>
+<p align="justify">Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de um conselheiro. O front-end receberá os dados básicos do usuário para cadastro e enviará para o back-end por meio da API. Nessa camada, serão mapeadas as ações necessárias para o cadastro e os dados serão enviados ao modelo do back-end, que fará o insert nas tabelas corretas da base de dados local (MongoDB). Após isso, na camada de modelo ainda, esses mesmos dados inseridos serão selecionados e enviados na forma de JSON, por meio de um serviço, para a Nuvem Cívica. A camada de modelo manda a resposta a view do back-end para ser tratada e retornada ao front-end, e ser exibida ao usuário.</p>
+<p align="justify">A Nuvem Cívica funciona como na imagem, em que o cliente (aplicação) envia uma URL (endpoint) para acessar os serviços da API (nuvem cívica), e tem como retorno um objeto na forma e um JSON.</p>
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/yyygt.png)
 
 [Fonte da imagem](https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api)
 
 
-<p align="justify">Na imagem abaixo, está ilustrada a comunicação entre as camadas do modelo MTV.</p>
+<p align="justify">Na imagem abaixo, está ilustrada a comunicação entre as camadas do modelo MTV do Django.</p>
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/si8ly3rgt026cdy3wwbf_mtv1.png)
 
 [Fonte da imagem](https://pt.stackoverflow.com/questions/86399/qual-a-diferen%C3%A7a-entre-endpoint-e-api)
+
+<p align="justify">
+MTV no Django:
+
+ 
+* Model:  
+As Models do MVC e do MVT são equivalentes em responsabilidades.   
+
+
+* View:
+	A camada View é responsável pela implementação das regras de apresentação e negócio do nosso sistema. É nela onde iremos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas. Retornando para o usuário uma resposta, como HTMLs, XML, ou erros encontrados.  
+
+
+* Template:  
+	Templates é a camada que retorna a visão para o usuário do programa.  
+
+
+Arquitetura MVC no AngularJS:  
+
+![](https://conselhotcu.files.wordpress.com/2017/09/mvc-framework.png?w=275&h=166)
+
+
+[Fonte da imagem](http://angularjstutorials.net/angularjs_mvc.html)
+
+MVC no AngularJS:
+
+
+* Model:
+Representa as classes de domínio. Leituras e escritas de dados (interface com o banco de dados).
+
+
+* Controller:
+Recebe e processa requisições dos usuários. Controla as models e views a serem utilizadas.
+
+
+* View:
+Exibição de dados para o usuário por meio de uma interface.
+
+
+</p>
 
 # 3. Metas e Restrições de Arquitetura
 
@@ -129,6 +170,8 @@ Data|Versão|Descrição|Autor
 ## 7.1 Visão Geral
 
 <p align="justify">Neste projeto será adotado um sistema de arquitetura em camadas, especificamente o MTV (Model, Template, View), própria do framework Django, que é, basicamente, uma variação do sistema MVC (Model, View, Controller). De acordo como o Django Book, o Django segue o padrão MVC suficientemente para ser considerado um framework MVC. Essa separação por camadas tem por objetivo tornar cada camada independente logicamente uma das outras, tendo em vista que cada uma possa ser modificada sem proporcionar uma alteração no funcionamento da outra. O framework adotada oferece uma interface com o banco de dados que permite uma comunicação entre suas classes e o banco. Além disso, a própria estrutura faz resoluções de urls.</p>
+
+![](https://conselhotcu.files.wordpress.com/2017/09/screenshot-from-2017-09-03-13-04-48.png?w=557&h=377)
 
 # 8. Tamanho e Desempenho
 
