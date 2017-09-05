@@ -10,8 +10,8 @@ Data|Versão|Descrição|Autor
 01/09/2017|0.7|Alteração Tópicos 1.5 e 7|Thiago Ferreira e Caio Azevedo|
 01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo; Amanda Pires|
 02/09/2017|1.1|Criação tópico 6|Gustavo Carvalho|
-04/09/2017|1.2|Revisão|Filipe Dias|
-04/09/2017|1.3|Revisão|Caio Azevedo|
+04/09/2017|1.2|Revisão|Filipe Dias, Caio Azevedo|
+
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -26,10 +26,10 @@ Data|Versão|Descrição|Autor
 5. [Visão Lógica](#5-visão-lógica)
     * 5.1 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#51-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)
 6. [Visão de Processos](#6-visão-de-processos)
-7. [Visão de Implementação](#8-visão-de-implementação)
-    * 8.1 [Visão Geral](#81-visão-geral)
-8. [Tamanho e Desempenho](#10-tamanho-e-desempenho)
-9. [Qualidade](#11-qualidade)
+7. [Visão de Implementação](#7-visão-de-implementação)
+    * 7.1 [Visão Geral](#71-visão-geral)
+8. [Tamanho e Desempenho](#8-tamanho-e-desempenho)
+9. [Qualidade](#9-qualidade)
 
 # 1. Introdução
 
