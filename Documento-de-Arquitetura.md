@@ -11,6 +11,7 @@ Data|Versão|Descrição|Autor
 01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo; Amanda Pires|
 02/09/2017|1.1|Criação tópico 6|Gustavo Carvalho|
 04/09/2017|1.2|Revisão|Filipe Dias|
+04/09/2017|1.3|Revisão|Caio Azevedo|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -25,13 +26,10 @@ Data|Versão|Descrição|Autor
 5. [Visão Lógica](#5-visão-lógica)
     * 5.1 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#51-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)
 6. [Visão de Processos](#6-visão-de-processos)
-7. [Visão de Implantação](#7-visão-de-implantação)
-8. [Visão de Implementação](#8-visão-de-implementação)
+7. [Visão de Implementação](#8-visão-de-implementação)
     * 8.1 [Visão Geral](#81-visão-geral)
-    * 8.2 [Camadas](#82-camadas)
-9. [Visão de Dados (opcional)](#9-visão-de-dados-opcional)
-10. [Tamanho e Desempenho](#10-tamanho-e-desempenho)
-11. [Qualidade](#11-qualidade)
+8. [Tamanho e Desempenho](#10-tamanho-e-desempenho)
+9. [Qualidade](#11-qualidade)
 
 # 1. Introdução
 
@@ -128,34 +126,18 @@ Data|Versão|Descrição|Autor
 <p align="justify">Nas pacote das Views,  acontecerá a administração de requisições dentro do software, manipulando informações e arquivos, enviando-os para os locais adequados para o processamento da informação e  redirecionando-o de acordo com a informação ou função solicitada dentro do site.</p>
 <p align="justify">Com relação ao pacote de Models, este faz a comunicação entre os objetos e o banco de dados, sendo responsável pela manipulação e o comportamento das informações que circulam dentro do software.</p>
 
-# 7.1. Visão Geral
+## 7.1 Visão Geral
 
-* Camada de Apresentação da aplicação: <p align="justify">Té a página principal, onde tem a opção do usuário se cadastrar ou efetuar login, solicitar um agendamento e acessar o checklist.</p>
-
-* Camada de cadastro: <p align="justify">Onde o usuário coloca algumas informações pedidas pelo sistema para efetuar a criação da sua conta.</p>
-
-* Camada de login: <p align="justify">Onde o usuário coloca seu username e password para entrar na conta.</p>
-
-* Camada de autenticação de usuário: <p align="justify">Onde os dados são verificados, e validados para assim poder ser possível executar as ações que o sistema proporciona, em caso de erro na autenticação a exceção é acionada.</p>
-
-* Camada de perfil do usuário: <p align="justify">Ali o usuário terá um página para funções de editar perfil as informações do seu perfil ou excluí-las.</p>
-
-* Camada de Agendamento: <p align="justify">Nessa camada o usuário poderá fazer agendamentos, preenchendo os campos necessários para executar tal ação.</p>
-
-* Camada de edição de Agendamento: <p align="justify">Aqui pode ser editado informações do agendamento e de sua possível exclusão, caso o usuário deseje.</p>
-
-* Camada de Checklist: <p align="justify">Nesta camada o usuário preenche os dados necessários para concluir o Checklist, é validado e confirmado o preenchimento pelo sistema.</p>
-
-* Camada do banco de dados do usuário: <p align="justify">Esta camada é onde ficará armazenada os dados do usuário.</p>
-
-* Camada do banco de dados dos projetos: <p align="justify">Onde ficará armazenada os dados dos projetos.</p>
-
-* Camada de autenticação: <p align="justify">A camada fará todo o tratamento referente a validação dos dados correspondentes ao preenchimento por conta do usuário.</p>
+<p align="justify">Neste projeto será adotado um sistema de arquitetura em camadas, especificamente o MTV (Model, Template, View), própria do framework Django, que é, basicamente, uma variação do sistema MVC (Model, View, Controller). De acordo como o Django Book, o Django segue o padrão MVC suficientemente para ser considerado um framework MVC. Essa separação por camadas tem por objetivo tornar cada camada independente logicamente uma das outras, tendo em vista que cada uma possa ser modificada sem proporcionar uma alteração no funcionamento da outra. O framework adotada oferece uma interface com o banco de dados que permite uma comunicação entre suas classes e o banco. Além disso, a própria estrutura faz resoluções de urls.</p>
 
 # 8. Tamanho e Desempenho
 
-<p align="justify">No Brasil existem cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil conselheiros, tendo em vista que todos os conselheiros serão cadastrados no sistema e além disso será proporcionado agendamentos disponíveis a cada município. Está prevista uma grande quantidade de acessos e processamento de um grande volume de dados  por parte do nosso software.O desempenho pode ser definido, pela conexão à internet, mas também pela qualidade do código, que seguirá padrões de programação visando uma maior facilidade de manutenção do mesmo.</p>
+<p align="justify">No Brasil existem cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil conselheiros. Tendo em vista que todos os conselheiros serão cadastrados no sistema, será possível agendar reuniões e visitas específicas a cada município. </p>
+<p align="justify">Está prevista uma grande quantidade de acessos ao sistema e um grande processamento de  volume de dados por parte do nosso software. Volume este, referente aos dados pessoais de todos os 80 mil possíveis usuários cadastrados no sistema, além dos dados relacionados às funcionalidades de agendamento e checklist.</p>
+<p align="justify">O desempenho pode ser definido, com base em análises referentes ao tempo de execução de determinadas ações, como a conexão à internet para o carregamento da página, estruturas desenvolvidas especificamente para a funcionalidade de salvar informações. Além da capacidade de segurança de informação referentes ao banco de dados do software em comunicação com a nuvem cívica.</p>
+
+
 
 # 9. Qualidade
 
-<p align="justify">A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e tornam o código fácil de compreender e manter. Seguindo os padrões utilizados na arquitetura MTV (necessária devido à utilização do framework Django) e na arquitetura MVC (necessária devido à utilização do framework AngularJS), teremos um sistema mais confiável. Por esta ser uma arquitetura com uma grande comunidade por trás; torna-se, de certa forma, mais fácil de a manutenção da aplicação. O software garantirá a segurança dos dados informados pelo usuário, de modo que esses dados sejam guardados de forma segura e confiável, por meio de padrões de segurança que proporcionarão ao usuário sua devida privacidade. Além de disponibilizar ferramentas simples, funcionais e intuitivas ao usuário.</p>
+<p align="justify">A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e tornam o código fácil de compreender e manter. Seguindo os padrões utilizados na arquitetura MTV (necessária devido à utilização do framework Django) e na arquitetura MVC (necessária devido à utilização do framework AngularJS), teremos um sistema mais confiável. Por esta ser uma arquitetura com uma grande comunidade por trás; torna-se, de certa forma, mais fácil a manutenção da aplicação. O software garantirá a segurança dos dados informados pelo usuário, de modo que esses dados sejam guardados de forma segura e confiável, por meio de padrões de segurança que proporcionarão ao usuário sua devida privacidade. Além de disponibilizar ferramentas simples, funcionais e intuitivas ao usuário.</p>
