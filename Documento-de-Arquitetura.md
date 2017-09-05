@@ -91,12 +91,12 @@ MTV no Django:
 As Models do MVC e do MVT são equivalentes em responsabilidades.   
 
 
-* View:
+* View:  
 	A camada View é responsável pela implementação das regras de apresentação e negócio do nosso sistema. É nela onde iremos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas. Retornando para o usuário uma resposta, como HTMLs, XML, ou erros encontrados.  
 
 
 * Template:  
-	Templates é a camada que retorna a visão para o usuário do programa.  
+	A camada template não será utilizada neste projeto visto que o retorno de dados para o usuário será efetuado pelo front-end 
 
 
 Arquitetura MVC no AngularJS:  
