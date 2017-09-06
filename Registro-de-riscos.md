@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 30/08/2017|0.1|Criação do documento|[Matheus Oliveira](https://github.com/MFire30)
 30/08/2017|0.2|Análise SWOT; Riscos negativos|[Matheus Oliveira](https://github.com/MFire30)
+06/09/2017|0.3|Novos riscos negativos identificados; Riscos positivos|[Matheus Oliveira](https://github.com/MFire30)
 
 <a name="sumario"></a><a name="1."></a>
 # Sumário
@@ -91,6 +92,7 @@ RN2.4|Concorrência apresentar um sistema melhor|O cliente encontrou um sistema 
 RN2.5|Clientes necessitarem de um prazo menor|O sistema deverá ser entregue mais cedo por motivos de mercado|Mercado|Todas|Baixa
 RN2.6|Cronograma da disciplina instável|Alguma mudança crítica no calendário, necessitando mudanças no cronograma do projeto|UnB|Todas|Alta
 RN2.7|Greve geral da UnB|UnB e seus servidores estão em greve|UnB|Todas|Baixa
+RN2.8|Cliente perder interesse|O cliente simplesmente não deseja mais o projeto|Cliente|Todas|Baixa
 
 ## Gerenciamento do projeto
 ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
@@ -105,6 +107,7 @@ RN3.7|Serviço de internet indisponível|Não há internet para os membros|Recur
 RN3.8|Membro ocioso|Algum membro não está sendo produtivo como deveria|Recursos|Todas|Alta
 RN3.9|Funcionalidades mal priorizadas|Houve falha na priorização das funcionalidades|Priorização|Desenvolvimento|Média
 RN3.10|Requisitos mal priorizados|Os requisitos foram priorizados incorretamente|Priorização|Elaboração - Desenvolvimento|Baixa
+RN3.11|Desentendimento entre membros da equipe|Alguns membros da equipe entrarem em conflito|Recursos|Todas|Baixa
 
 ## Organizacional
 ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
@@ -113,25 +116,38 @@ RN4.1|Tempo mal estimado|O tempo para uma atividade não foi suficiente para sua
 RN4.2|Cronograma atrasado|O projeto está atrasado no cronograma|Estimativa|Todas|Alta
 RN4.3|Planos não seguidos|Os planos não estão sendo seguidos como deveriam|Planejamento|Todas|Médio
 RN4.4|Controle e monitoramento inconsistentes|O controle e monitoramento do projeto estão atrasados ou não são constantes|Controle|Todos|Média
-RN4.5|Equipe desinformada|Falha na comunicação e membros desatualizados|Comunicação|Todos|Baixa
-RN4.6|Cliente inalcançável|O contato foi feito com o cliente mas não há resposta|Comunicação|Todos|Média
+RN4.5|Equipe desinformada|Falha na comunicação e membros desatualizados|Comunicação|Todas|Baixa
+RN4.6|Cliente inalcançável|O contato foi feito com o cliente mas não há resposta|Comunicação|Todas|Média
 
 <a name="riscos-positivos"></a><a name="4."></a>
 # Riscos positivos
 
 ## Técnico
-
-ID do risco|RPX.Y
-:----------|:----------:
-Nome|-
-Descrição|-
-Classificação EAR|-
-Fase esperada|-
-Frequência esperada de ocorrência|-
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+RP1.1|Cliente aprovar o protótipo|O cliente gostou do protótipo apresentado|Requisitos|Desenvolvimento|Baixa
 
 ## Externo
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+RP2.1|Cliente envolvido no projeto (_feedback_)|O cliente está se comunicando bem com os times|Cliente|Todas|Média
+RP2.2|Cliente satisfeito|O cliente está satisfeito com o projeto|Cliente|Todas|Média
+RP2.3|Serviço de hospedagem com preço promocional|Mais desempenho por um menor preço|Hospedagem|Desenvolvimento - Testes|Baixo
+RP2.4|Adesão em larga escala do sistema|O sistema está sendo bem aceito pelo cliente|Mercado|Desenvolvimento - Testes|Média
+RP2.5|Dia sem aula|Por algum motivo, não há aula em algum dia|UnB|Todas|Média
+
 ## Gerenciamento do projeto
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+RP3.1|Membros dos times bem envolvidos no projeto|Os times estão focados no projeto|Recursos|Todas|Média
+RP3.2|Membros dos times motivados|Os times estão motivados com o projeto|Recursos|Todas|Média
+
 ## Organizacional
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+RP4.1|Projeto adiantado com os prazos|O andamento do projeto está superando as expectativas|Estimativa|Todas|Baixa
+RP4.2|Os planos de controle e monitoramento estão adequados|O controle e monitoramento do projeto está eficaz|Controle|Todas|Média
+RP4.3|Times comunicativos|Os times estão se comunicando bem|Comunicação|Todas|Média
 
 <a name="referencias"></a><a name="5."></a>
 # Referências bibliográficas
