@@ -9,8 +9,8 @@
   - [Relatório de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Riscos)
   - [Registro de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Registro-de-riscos)
-  - Análise qualitativa dos riscos
-  - Respostas aos riscos
+  - [Análise qualitativa dos riscos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/An%C3%A1lise-qualitativa-dos-riscos)
+  - [Respostas aos riscos e controle](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Respostas-aos-riscos-e-controle)
 * [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Custos)
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
