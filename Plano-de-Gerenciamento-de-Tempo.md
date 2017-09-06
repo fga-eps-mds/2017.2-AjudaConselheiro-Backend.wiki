@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 20/08/2017|1.0|Preenchimento parcial do documento|Stefania Bezerra|
 29/08/2017|1.1|Finalização do documento|Stefania Bezerra|
+06/09/2017|1.2|Adição das estimativas de duração de atividade|Stefania Bezerra|
 
 ## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo#1-objetivo)
@@ -108,7 +109,7 @@ Definições de atividades é o processo de identificação e documentação de 
 
 <a name="Estimativa de Duração da Atividade"></a>
 ## 2.5 Estimativa de Duração da Atividade
-Estimativa de duração de uma atividade é medir o tempo que uma determinada atividade leva para ser realizada, levando em consideração os recursos que foram estimados no processo de Estimar recursos de atividades.
+Estimativa de duração de uma atividade é medir o tempo que uma determinada atividade leva para ser realizada, levando em consideração os recursos que foram ponderados no processo de Estimar recursos de atividades.
 
 - Entradas
     - Plano de Gerenciamento do Cronograma: estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto
@@ -125,6 +126,21 @@ Estimativa de duração de uma atividade é medir o tempo que uma determinada at
 - Saídas
     - Estimativas das durações das atividades:
     - Atualizações nos documentos do projeto
+
+### Técnicas de estimativas da duração das atividades
+
+Existem alguns meios de estimar a duração de uma atividades, e estas estarão listadas logo abaixo:
+
+* Estimativa análoga (top-down): essa estimativa compara as atividades de um projeto feito anteriormente pelo grupo. Geralmente é usada quando existem poucas informações para realização de uma estimativa mais precisa e detalhada. A vantagem do uso é que pode ser feita de uma maneira mais rápida, e a desvantagem deste método é que os projetos devem ser de fato muito similares para que não gere prejuízo para a equipe.
+
+* Estimativa paramétrica: utiliza padrões aplicados anteriormente em outros projetos e os aplica no atual. Pode ser utilizada em uma parte específica do projeto como nele como um todo. A vantagem da utilização dessa técnica é que ela é um pouco mais precisa que a estimativa análoga, em contra partida, as informações que serão reaproveitadas deverão ser confiáveis, e nem sempre os parâmetros utilizados são escaláveis. 
+
+* Estimativa de três pontos (PERT): a sua origem veio da técnica de revisão e avaliação de programa. Esta técnica é utilizada  quando existe um alto grau de incerteza e muitos riscos envolvidos. Utiliza-se três estimativas:
+    - otimista
+    - pessimista
+    - mais provável
+
+Estas estimativas ajudam a definir uma faixa mais aproximada para medir a duração de uma atividade.
 
 <a name="Desenvolvimento do Cronograma"></a>
 ## 2.6 Desenvolvimento do Cronograma
