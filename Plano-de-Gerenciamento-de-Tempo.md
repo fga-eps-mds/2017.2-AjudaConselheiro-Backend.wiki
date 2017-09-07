@@ -142,6 +142,18 @@ Existem alguns meios de estimar a duração de uma atividades, e estas estarão 
 
 Estas estimativas ajudam a definir uma faixa mais aproximada para medir a duração de uma atividade.
 
+Para calcular essas estimativas, existem duas fórmulas:
+
+    - Distribuição beta: tE = (tO + 4tM + tP)/6
+
+    - Distribuição triangular: tE = (tO + tM + tP)/3
+
+onde:
+- tE: tempo estimado
+- tO: tempo otimista
+- tM: tempo realista ou mais provável
+- tP: tempo pessimista
+
 <a name="Desenvolvimento do Cronograma"></a>
 ## 2.6 Desenvolvimento do Cronograma
 É a parte do processo no qual a análise da sequencia de quais atividades serão executadas, qual será a sua duração.
