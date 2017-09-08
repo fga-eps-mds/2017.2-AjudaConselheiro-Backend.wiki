@@ -94,6 +94,15 @@ O projeto tem como finalidade criar um website que tenha como funcionalidades pr
 <a name="Estratégia de Comunicação"></a>
 # 7. Estratégia de Comunicação
 
+|Ferramenta|Evento|Envolvidos|Descrição|
+|---|---|---|---|
+|Email|Contato com cliente|Equipe de gerenciamento e cliente|Utilizado para receber informações do cliente e marcar reuniões|
+|Telegram|Mensagens internas de curto e longo prazo|Equipes de gerenciamento de desenvolvimento|Mensageiro para troca de mensagens entre os membros de desenvolvimento e gerenciamento|
+|Hangouts|Reuniões não presenciais|Equipes de gerenciamento e desenvolvimento e cliente|Realização de reuniões não presenciais|
+|GitHub|Documentação|Equipes de gerenciamento e desenvolvimento e demais envolvidos|Serão disponibilizados as documentações desenvolvidas durante o projeto para o fácil acesso dos demais interessados|
+|Google Drive|Documentação|Equipes de gerenciamento e desenvolvimento|Antes de serem postados na wiki, os documentos serão desenvolvidos através do Google Drive|
+|Slack|Comunicação externa|Equipes de gerenciamento e desenvolvimento, coaches e professora|Recados importantes relacionados às disciplinas serão compartilhados por esse meio|
+
 <a name="Recursos do Projeto"></a>
 # 8. Recursos do Projeto
 
