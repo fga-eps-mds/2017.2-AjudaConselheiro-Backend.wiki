@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor
 26/08/2017|0.2|Preenchimento parcial do documento|Stefania Bezerra|
 28/08/2017|0.3|Introdução, Justificativa e Partes Interessadas|Thiago Felix|
 31/08/2017|0.4|Descrição,Escopo, Custo, Riscos, Cronograma|Stefania Bezerra|
+08/09/2017|1.0|Recursos humanos, Aquisições|Stefania Bezerra|
 
 # Sumário
 
@@ -21,6 +22,7 @@ Data|Versão|Descrição|Autor
 8. [Recursos do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#8-recursos-do-projeto)
     * 8.1 [Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#81-recursos-humanos)
     * 8.2 [Aquisições e serviços](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#82-aquisi%C3%A7%C3%B5es-e-servi%C3%A7os)
+    * 8.3 [Custo Total]()
 9. [Riscos Iniciais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#9-riscos-iniciais)
 10. [Cronograma e Marcos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#10-cronograma-e-marcos)
 
@@ -105,12 +107,55 @@ O Custo estimado do projeto será orçado em cima de 19 semanas de trabalho que 
 
 -|Número de membros|Horas por semana|Semanas|Custo por hora|Custo final|
 ---------|------|---------|--------|---------|---------
-Membro(Metodologia tradicional)|12|12|6|R$ 13,27|-
-Membro(Metodologia ágil)|12|12|13|R$ 13,27|-
-Coach|1|2|19|R$ 13,27|-
+Membro(Metodologia tradicional)|12|12|6|R$ 15.92|R$ 13754.88
+Membro(Metodologia ágil)|12|12|13|R$ 15.92|R$ 37252.8
+Coach|1|2|19|R$ 15.92|R$ 604.96
+-|-|-|-|Total|R$ 51612.64
 
 <a name="Aquisições e serviços"></a>
 ## 8.2 Aquisições e serviços
+Esta seção referem-se a todos os custos relacionados as aquisições e serviços necessários para o projeto.
+
+Os cálculo dos valores referentes aos notebooks e desktops da equipe se basearam no somatório de cada item que cada membro possui. Cada máquina possui requisitos mínimos para elaboração do projeto e ambiente configurado para o desenvolvimento pleno do produto.
+
+Itens como canetas hidrográficas, pincel para quadro branco, cartolinas, post-it, entre outros, são necessários para o gerenciamento do projeto e visibilidade do status do projeto durante a fase de desenvolvimento.
+
+Os serviços de banda larga e servidor são extremamente importantes para o desenvolvimento e disponibilidade do projeto. Para o cálculo da banda larga foi considerado uma banda larga de 35 megas, fornecida pela OI pelo valor unitário de R$ 84.90 ao mês, multiplicando esse valor por membro e por duração do projeto. Já o servidor foi considerado o valor de do plano escolhido no Droplet Digital Ocean que custa US$ 5.00, convertido para o valor do real na cotação do início de setembro onde o dólar custava R$ 3.09. Desta forma o servidor custa R$ 15.45 ao mês, e este valor foi multiplicado pelo tempo restante do projeto a partir de setembro, onde ele começa a ser necessário.
+
+Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0.608. 
+
+Considerando o consumo energético de uma pequena empresa semelhante ao de uma residência temos que o consumo de uma casa com 12 pessoas (número de membros do projeto) seja de aproximadamente 600 kWh e a duração do projeto é de 5 meses. temos que:
+
+    600kWh * R$ 0.608 * 5 meses = R$ 1824.00
+
+Levando em consideração todos esses itens, temos a tabela abaixo onde está mais detalhado os valores de cada tópico e o valor final correspondendo à R$ 39097.88.
+
+Item|Descrição|Preço|Quantidade|Total/item (R$)
+---------|------|---------|--------|---------
+Dell Inspirion 14 7000|Processador: 7ª geração do Processador Intel® Core™ i5-7200U (2.5 GHz expansível até 3.1 GHz, Cache de 3 MB).Memoria RAM: 8GB, DDR4, 2400MHz (Velocidade máxima de 2133MHz devido ao barramento do processador).HD: Disco rígido de 1 TB (5400 RPM).| R$ 3199|1| R$ 3199
+MacBook Air|11-inh, Mid 2013. Mac OS x sierra|R$ 1569|1|R$ 1569
+Dell Inspiron I14-5458-D37P|Intel:registered: Core:tm: i5-5200U,8GB, 1TB, Leitor de Cartões, HDMI,Wireless, Bluetooth, Webcam, LED 14" e Linux|R$ 1859|1|R$ 1859
+E557151AF Acer|Processador: intel core i5 5200U 5°geraçao,HD: 1TB,RAM: 4GB,SO: Windows 10 e Ubuntu 16.04|R$ 1799|1|R$ 1799
+Dell vostro 5470|Processador: Intel core i5-4210U dual-core de 1.7GHz,RAM: 4GB,HD: 500GB|R$ 2199|1|R$ 2199
+Samsung RV411|Processador Intel i5 6600k,Memória 8gb ram DDR4,1 HD 500gb,1 SSD 120gb,Windows 10 pro|R$ 4,800|1|R$ 4,800
+PC Personalizado|1tb, Gtx 1050ti, 8gb de ram, Dual Boot windows 10 pro e Ubuntu 16.04.03|R$ 3500|1|R$ 3500
+Dell Inspiron i15 5547 a30|Intel Core i7 - 16GB, 1TB Windows 8.1 LED 15,6,HDMI Placa Vídeo 2GB|R$ 2969.99|1|R$ 2969.99
+Dell inspiron 15|intel core i7 com placa GeForce 930|R$ 3500|1|R$ 3500
+ASUS N56JR|Intel i7, 1TB, 16gb ram|R$ 3200|1|R$ 3200
+Dell inspiron|Intel® Core™ i5-3337U CPU @ 1.80GHz × 4,HD: 1TB,RAM: 6 GB|R$ 2100|1|R$ 2100
+pincel quadro branco|Kit com 4 pinceis para quadro branco(1 vermelho, 1 azul e 2 pretos)|R$ 15.9|1|R$ 15.9
+post-it|Bloco Adesivo Post-it Novas Cores- 38 mm x 50 mm- 4 unidades de 100 folhas cada(total 400 folhas) PT 4 UN|R$ 11.3|1|R$ 11.3
+Caneta hidrográfica|kit Caneta para retro-projetor c/6 cores 2mm 10303 Pilot PT 6 UN|R$ 17.8|1|R$ 17.8
+Fita adesiva|Fita adesiva multiuso 48mmx05m silver tape branca Adelbras PT 1 UN|R$ 5.6|1|R$ 5.6
+Cartolina|Cartolinas brancas|R$ 0.75|6|R$ 4.5
+CEB|por 5 meses|R$ 364.8|1|R$ 1.824
+Banda larga OI|12 por 5 meses|R$ 84.9|12|R$ 5.094
+Droplet Digital Ocean (mês)|1 por 4 meses|R$ 15.45|1|R$ 61.8
+-|-|-|Total|R$ 39.097.88
+
+<a name="Custo Total"></a>
+8.3 - Custo Total
+Considerando os valores orçados para Recursos Humanos, Aquisições e Serviços e considerando uma margem de erro de 20%, temos que o orçamento para a realização de todo o projeto é de  R$ 108852.62 (cento e oito mil oitocentos e cinquenta e dois mil reais e sessenta e dois centavos).
 
 <a name="Riscos Iniciais"></a>
 # 9. Riscos Iniciais
