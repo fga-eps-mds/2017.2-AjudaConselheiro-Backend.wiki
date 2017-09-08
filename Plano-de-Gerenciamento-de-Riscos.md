@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor
 24/08/2017|0.2|Estrutura inicial; Metodologia inicial; Definições iniciais|[Matheus Oliveira](https://github.com/MFire30)
 26/08/2017|0.3|EAR e categorias; Atualizações menores|[Matheus Oliveira](https://github.com/MFire30)
 29/08/2017|0.4|Tipos de relatório; Acompanhamento|[Matheus Oliveira](https://github.com/MFire30)
+08/09/2017|0.5|Correções nas tabelas; Atualizações de formato|[Matheus Oliveira](https://github.com/MFire30)
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
@@ -140,7 +141,7 @@ Essas definições podem sofrer alterações de acordo com a mudança na tolerâ
 
 Classificação|Insignificante|Baixo|Médio|Alto|Grande
 -------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:
-Escala numérica|0% - 5%|5% - 10%|10% - 20%|20% - 40%| > 40%|
+Escala numérica|0% - 5%|5% - 10%|10% - 20%|20% - 50%| > 50%|
 Peso|1|2|3|5|8|
 Escopo|Pouca modificação do escopo do projeto|Modificação pequena em áreas não principais do escopo|Modificação em áreas não principais do escopo|Modificações inaceitáveis no escopo|Escopo do projeto com instabilidade|
 Tempo|Pouca modificação no escopo de tempo|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica
@@ -151,7 +152,7 @@ Qualidade|Perda insignificante na qualidade do projeto|Perda pequena em partes d
 
 Classificação|Insignificante|Baixo|Médio|Alto|Grande
 -------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:
-Escala numérica|0% - 5%|5% - 10%|10% - 20%|20% - 40%| > 40%|
+Escala numérica|0% - 5%|5% - 10%|10% - 20%|20% - 50%| > 50%|
 Peso|1|2|3|5|8|
 Escopo|Pouca melhoria do escopo do projeto|Melhoria pequena em áreas não principais do escopo|Melhoria em áreas não principais do escopo|Melhoria no escopo principal do projeto|Escopo do projeto melhorado significativamente
 Tempo|Adição insignificante de tempo ao escopo do projeto|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica
@@ -169,6 +170,7 @@ Probabilidade|< 10%|10% até < 30%|30% até < 50%|50% até < 70%|> 70%
 Peso|1|2|3|5|8
 
 > Importante notar que para a classificação dos pesos, foi utilizado a sequência de Fibonacci para melhor separar as categorias futuramente.
+> Outro ponto a levar em consideração, a definição das porcentagens de impacto e probabilidade foram definidas pela equipe de GPP, após discussão.
 
 <a name="matriz"></a><a name="7."></a>
 # Matriz de probabilidade e impacto
@@ -177,11 +179,12 @@ De acordo com a seção que contém as tabelas de classificação de probabilida
 
 ## Matriz de probabilidade vs. impacto
 
-![](http://imgur.com/TMLXXkG.jpg)
+![](https://imgur.com/9PAP9Xb.png)
 
+<a name="relacao-resposta"></a>
 ## Relação de impacto do projeto e resposta adequada
 
-![](http://imgur.com/6kIPdgd.jpg)
+![](https://imgur.com/yu0vnzJ.png)
 
 <a name="relatorios-acompanhamento"></a><a name="8."></a>
 # Relatórios e acompanhamento
@@ -200,52 +203,39 @@ Na segunda etapa da metodologia, é importante registrar os riscos com a maior q
 
 ### Identificação do risco
 
-Tipo|Valor
-:----------|:----------:
-ID do risco|RX.Y
-Nome|-
-Descrição|-
-Classificação EAR|-
-Fase esperada|-
-Frequência esperada de ocorrência|-
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
+:--------:|:--------:|:--------:|:--------:|:--------:|:--------:
+RNX.Y ou RPX.Y|-|-|Subcategoria da EAR|**Até a R1:** Iniciação; Elaboração; Construção; Transição;|Baixa; Média; Alta
 
 ### Análise qualitativa
 
-Tipo|Valor
-:----------|:----------:
-ID - Nome do risco|RX.Y - Nome
-Probabilidade|-
-Impacto|-
-Matriz de probabilidade vs. impacto|-
-Priorização do risco|-
+ID do risco|Probabilidade|Impacto|Valor na matriz|Descrição do impacto|Priorização
+:--------:|:--------:|:--------:|:--------:|:--------:|:--------:
+RNX.Y ou RPX.Y|Improvável...Provável|Insignificante...Grande|0 a 64|-|Baixa; Média; Alta
 
 ### Planejamento de resposta ao risco
 
-Tipo|Valor
-:----------|:----------:
-ID - Nome do risco|RX.Y - Nome
-Causa|-
-Possível resultado|-
-Responsável|-
-Entidades envolvidas|-
-Tipo de ação de resposta|Preventiva; Contingência; Corretiva.
-Resposta|Evitar/Explorar; Mitigar/Melhorar; Transferir/Compartilhar; Aceitar.
-Planejamento de resposta|-
+ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|Resposta
+:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:
+RNX.Y ou RPX.Y|Possível causa do risco|O que o risco causou|Responsável pelo controle do risco|Envolvidos no risco|Preventiva; Contingência; Corretiva;|Evitar/Explorar; Mitigar/Melhorar; Transferir/Compartilhar; Aceitar.
+
+ID do risco|Planejamento de resposta
+:---------:|:---------:
+RNX.Y ou RPX.Y|O que será feito quando o risco ocorrer
 
 ### Monitoramento e controle dos riscos
 
-Tipo|Valor
-:----------|:----------:
-ID - Nome do risco|RX.Y - Nome
-Status|-
-Descrição|-
-Lições de gerenciamento de risco|-
+ID do risco|Status|Descrição|Lições de gerenciamento de risco
+:--------:|:--------:|:--------:|:--------:
+RNX.Y ou RPX.Y|Monitorando; Breve; Ocorrido|Descrição do atual estado do monitoramento e controle do risco|O que foi aprendido até o momento (Se houver)
 
 ## Acompanhamento
 Como já dito anteriormente, é ideal que todos os membros de ambos os grupos colaborem para o gerenciamento dos riscos do projeto. Porém, devido à experiência dos membros do grupo de GPP, é mais adequado alocar a maior parte do gerenciamento de riscos com o grupo de GPP.
 Para melhor acompanhamento, foi escolhido atribuir membros de GPP para certas categorias de riscos propostas na EAR. Assim, é possível distribuir o gerenciamento de forma que a eficácia do controle seja melhorada.
 
-### Tabela de responsábilidades
+Sobre a periodicidade de monitoramento dos riscos, a tabela [Relação de impacto do projeto e resposta adequada](#relacao-resposta) indica qual será o nível de monitoramento para cada um dos riscos.
+
+### Tabela de responsabilidades
 
 Categoria|Membro
 :---------|:---------:
