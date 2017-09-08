@@ -22,7 +22,7 @@ Data|Versão|Descrição|Autor
 8. [Recursos do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#8-recursos-do-projeto)
     * 8.1 [Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#81-recursos-humanos)
     * 8.2 [Aquisições e serviços](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#82-aquisi%C3%A7%C3%B5es-e-servi%C3%A7os)
-    * 8.3 [Custo Total]()
+    * 8.3 [Custo Total](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Termo-de-Abertura-do-Projeto#83---custo-total)
 9. [Riscos Iniciais](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#9-riscos-iniciais)
 10. [Cronograma e Marcos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto#10-cronograma-e-marcos)
 
