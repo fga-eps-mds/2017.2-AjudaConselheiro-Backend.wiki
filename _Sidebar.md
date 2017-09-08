@@ -39,3 +39,4 @@
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Especifica%C3%A7%C3%A3o-Suplemetar)
 * [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [Relatório de Execução dos Testes](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste)
+* [Protótipos](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Prot%C3%B3tipos)
