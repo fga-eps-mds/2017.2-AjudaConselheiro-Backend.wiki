@@ -154,7 +154,7 @@ Droplet Digital Ocean (mês)|1 por 4 meses|R$ 15.45|1|R$ 61.8
 -|-|-|Total|R$ 39.097.88
 
 <a name="Custo Total"></a>
-8.3 - Custo Total
+## 8.3 - Custo Total
 Considerando os valores orçados para Recursos Humanos, Aquisições e Serviços e considerando uma margem de erro de 20%, temos que o orçamento para a realização de todo o projeto é de  R$ 108852.62 (cento e oito mil oitocentos e cinquenta e dois mil reais e sessenta e dois centavos).
 
 <a name="Riscos Iniciais"></a>
