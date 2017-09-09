@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 06/09/2017|0.1|Criação do documento|[Matheus Oliveira](https://github.com/MFire30)
 08/09/2017|0.2|Introdução; Estratégias para riscos negativos e positivos|[Matheus Oliveira](https://github.com/MFire30)
+09/09/2017|0.3|Planejamento de respostas|[Matheus Oliveira](https://github.com/MFire30)
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
@@ -91,9 +92,61 @@ RN4.5|As equipes não estão se comunicando corretamente|Atrasos; Cronograma nã
 RN4.6|O cliente não está disponível para contato|Atrasos; Queda na qualidade do sistema|-|Cliente; GPP; MDS|Contingência|Mitigar
 
 ## Planejamento de respostas
+### Técnico
 ID do risco|Planejamento de resposta
 :----------|:----------------------:
--|-
+RN1.1|Mitigar - Validar os requisitos com o cliente novamente e levantar novos requisitos
+RN1.2|Mitigar - Refinar e validar os novos requisitos com o cliente
+RN1.3|Mitigar - Verificar o documento que especifica os requisitos e caso necessário, corrigi-lo
+RN1.4|Prevenir - Manter a equipe atualizada com treinamentos e recursos de aprendizagem
+RN1.5|Mitigar - Buscar uma tecnologia mais adequada para resolver o problema e utilizá-la
+RN1.6|Mitigar - Validar novamente o _Docker_ criado e utilizá-lo
+RN1.7|Mitigar - Manter a equipe nivelada em relação aos conhecimentos das tecnologias
+RN1.8|Transferir - A responsabilidade da API não é da equipe
+RN1.9|Transferir - A responsabilidade da API não é da equipe. Em último caso, implementar uma solução local temporária.
+RN1.10|Mitigar - Manter a equipe nivelada em relação aos conhecimentos das tecnologias
+RN1.11|Mitigar - Realizar testes de desempenho e corrigir _gaps_ apresentados
+RN1.12|Mitigar - Realizar testes de desempenho de acesso e otimizar o sistema
+RN1.13|Mitigar - Realizar testes unitários e de integração para garantir o bom funcionamento do sistema. Caso apresente falhas, realizar a correção.
+RN1.14|Mitigar - Validar o sistema com o cliente em busca de melhorias que podem ser aplicadas
+RN1.15|Prevenir - Realizar mais testes unitários e de integração
+
+### Externo
+ID do risco|Planejamento de resposta
+:----------|:----------------------:
+RN2.1|Mitigar - Verificar a estabilidade constantemente ao gerar a _build_ do projeto e caso ocorra, mudar o serviço de hospedagem para o plano gratuito do _Heroku_
+RN2.2|Mitigar - Validar o sistema com o cliente em busca de melhorias
+RN2.3|Mitigar - Tentar manter contato com o cliente por meios que possam ser respondidos posteriormente
+RN2.4|Mitigar - Validar o sistema com o cliente e buscar a maior satisfação possível
+RN2.5|Mitigar - Tentar negociar com o cliente alterações no escopo
+RN2.6|Aceitar - Mudanças na disciplina exigem que a equipe se adaptem rapidamente. Logo, mudanças no escopo e no cronograma e planos devem ser feitas
+RN2.7|Aceitar - A equipe deve verificar se o projeto deve continuar ou parar durante a greve
+RN2.8|Aceitar - Tentar negociar com o cliente a continuação do projeto ou parar
+
+### Gerenciamento do projeto
+ID do risco|Planejamento de resposta
+:----------|:----------------------:
+RN3.1|Mitigar - Tentar corrigir o equipamento o mais rápido possível
+RN3.2|Mitigar - Tentar otimizar os planos para o número de membros das equipes
+RN3.3|Prevenir - Realizar eventos não relacionados ao projeto; Tentar esclarecer dúvidas dos membros
+RN3.4|Prevenir - Garantir que os membros estão seguindo os planos e os cronogramas
+RN3.5|Aceitar - As equipes não podem fazer muita coisa caso um membro desista. É interessante tentar impedir que isso aconteça
+RN3.6|Aceitar - Substituir o serviço de hospedagem para o gratuito da _Heroku_
+RN3.7|Mitigar - Evitar desenvolver o projeto em locais onde a conexão com a Internet é instável
+RN3.8|Mitigar - Verificar se os membros estão seguindo o cronograma e se as tarefas estão bem distribuídas
+RN3.9|Mitigar - Refinar as funcionalidades de forma que não gerem dependências
+RN3.10|Mitigar - Refinar os requisitos de forma que não gerem dependências
+RN3.11|Mitigar - Garantir o bem-estar dos membros da equipe no ambiente de trabalho; Realizar eventos não relacionados ao projeto
+
+### Organizacional
+ID do risco|Planejamento de resposta
+:----------|:----------------------:
+RN4.1|Prevenir - Verificar e validar as estimativas de tempo com os dados obtidos
+RN4.2|Prevenir - Verificar constantemente e obedecer o cronograma, caso ele esteja correto
+RN4.3|Mitigar - Verificar os planos e aplicá-los
+RN4.4|Mitigar - Obedecer os planos e verificá-los se estão adequados para o projeto
+RN4.5|Mitigar - Verificar se os meios de comunicação estão sendo eficazes e buscar formas de comunicação mais eficientes
+RN4.6|Mitigar - Tentar contato com outros que possuem contato com o cliente
 
 # Riscos positivos
 <a name="riscos-positivos"></a><a name="4."></a>
@@ -126,9 +179,32 @@ RP4.2|Os planos de controle e monitoramento estão adequados|Cronograma obedecid
 RP4.3|Os times estão mantendo uma boa comunicação|Cronograma obedecido; Aumento na qualidade do sistema; Aumento na motivação da equipe|-|GPP; MDS|Contingência|Melhorar
 
 ## Planejamento de respostas
+### Técnico
 ID do risco|Planejamento de resposta
 :----------|:----------------------:
--|-
+RP1.1|Melhorar - Buscar melhorar mais ainda o protótipo com o _feedback_ gerado pelo cliente
+
+### Externo
+ID do risco|Planejamento de resposta
+:----------|:----------------------:
+RP2.1|Explorar - Aproveitar ao máximo o contato com o cliente
+RP2.2|Melhorar - Buscar ao máximo a aprovação do cliente e manter o nível de progresso do projeto
+RP2.3|Explorar - Aproveitar a promoção e adquirir um plano com melhor desempenho
+RP2.4|Aceitar - Não há nada que as equipes possam fazer, a não ser manter o nível de qualidade do sistema
+RP2.5|Explorar - Aproveitar dias sem aula para remover atrasos do projeto
+
+### Gerenciamento do projeto
+ID do risco|Planejamento de resposta
+:----------|:----------------------:
+RP3.1|Melhorar - Buscar ao máximo que as equipes estejam dedicadas e aproveitar o melhor desempenho
+RP3.2|Melhorar - Buscar ao máximo que as equipes estejam motivadas e aproveitar o melhor desempenho
+
+### Organizacional
+ID do risco|Planejamento de resposta
+:----------|:----------------------:
+RP4.1|Explorar - Aproveitar as folgas no cronograma para adiantar outras partes do projeto
+RP4.2|Melhorar - Aproveitar que os planos estão corretos e realizar bom controle e monitoramento
+RP4.3|Melhorar - Buscar formas de melhorar ainda mais os meios de comunicação atuais
 
 # Monitoramento e controle
 <a name="monitoramento"></a><a name="5."></a>
