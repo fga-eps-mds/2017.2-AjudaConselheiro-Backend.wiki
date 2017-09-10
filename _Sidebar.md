@@ -7,6 +7,7 @@
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Escopo)
   - [Rastreamento dos Requisitos](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Rastreabilidade-dos-Requisitos)
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo)  
+  - [Cronograma](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Cronograma)
   - [Relatório de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Riscos)
   - [Registro de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Registro-de-riscos)
