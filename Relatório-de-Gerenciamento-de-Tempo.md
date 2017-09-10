@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 29/08/2017|0.1|Criação do documento|Stefania Bezerra|
 07/09/2017|1.0|Preenchimento parcial do documento|Stefania Bezerra|
+07/09/2017|1.1|Adicionando o cronograma|Stefania Bezerra|
 
 ## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo#1-objetivo)
@@ -14,8 +15,6 @@ Data|Versão|Descrição|Autor
     * 2.6 [Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo#26-desenvolvimento-do-cronograma)
         * 2.6.1 [Principais marcos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo#261-principais-marcos)
         * 2.6.2 [Linha de base](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo#262-linha-de-base)
-    * 2.7 [Controlar o Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo#27-controlar-o-cronograma)
-        * 2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo#271-avan%C3%A7o-f%C3%ADsico)
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo#3-cronograma)
 4. [Gráfico de Gantter](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo#4-gr%C3%A1fico-de-gantter)
 
@@ -83,18 +82,12 @@ Data|Iteração|Atividade|
 
 Data|Evento|
 -----|------|
--|Release 1|
+30/09/2017|Release 1|
 -|Release 2|
-
-<a name="Controlar o Cronograma"></a>
-## 2.7 Controlar o Cronograma
-
-
-<a name="Avanço Físico"></a>
-### 2.7.1 Avanço Físico
 
 <a name="Cronograma"></a>
 # 3. Cronograma
+O cronograma pode ser visto no seguinte link: [Cronograma](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Cronograma)
 
 <a name="Gráfico de Gantter"></a>
 # 4. Gráfico de Gantter
