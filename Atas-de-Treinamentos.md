@@ -32,13 +32,13 @@ Data|Versão|Descrição|Autor
 |Faculdade Gama - Sala i6|10/08/2017|Vitor Falcão e Victor Moura|Treinamento básico pelos coaches de MDS para quem nunca usou Git, com os principais pontos necessários para a utilização.|
 |Faculdade Gama - Sala i9|12/08/2017|Matheus Oliveira|Foram apresentados os conceitos e comandos de Git para garantir que todos os membros obtivessem um nível de conhecimento similar.|
 
-|Nome|Situação|
-|---|---|
-|Filipe|Presente|
-|Gabriel Z.|Presente|
-|Gustavo|Presente|
-|João Carlos|Presente|
-|Thiago Ferreira|Presente|
+|Nome|Dia 1|Dia 2|
+|---|---|---|
+|Filipe|Presente|Presente|
+|Gabriel Z.|Ausente|Presente|
+|Gustavo|Presente|Presente|
+|João Carlos|Ausente|Presente|
+|Thiago Ferreira|Ausente|Presente|
 
 <a name="treinamento3"></a>
 # Treinemaneto 3 - Apresento-lhes: Django
