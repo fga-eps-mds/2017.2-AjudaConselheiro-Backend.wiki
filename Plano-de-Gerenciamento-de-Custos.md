@@ -58,4 +58,8 @@ CR|Custo Real|Custos reais para o trabalho já realizado por um recurso ou ativi
  <b>VC = VA – CR</b>
 <p align="justify">A análise dos resultados é feita a partir da tabela abaixo:</p>
 
-
+Resultado|Interpretação do Resultado
+-----|------
+VC > 0|Custo mais baixo que o planejado|
+VC < 0|Custo mais alto que o planejado|
+VC = 0|Custo conforme planejado|
