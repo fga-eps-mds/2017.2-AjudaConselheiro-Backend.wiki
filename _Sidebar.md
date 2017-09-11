@@ -8,6 +8,7 @@
   - [Rastreamento dos Requisitos](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Rastreabilidade-dos-Requisitos)
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Tempo)  
   - [Cronograma](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Cronograma)
+  - [Árvore de dependências de atividades](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/%C3%81rvore-de-depend%C3%AAncias-de-atividades)
   - [Relatório de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Relat%C3%B3rio-de-Gerenciamento-de-Tempo)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Riscos)
   - [Registro de Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Registro-de-riscos)
