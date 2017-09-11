@@ -1,3 +1,31 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-17/08/2017|0.1|Criação do documento|Stefania Bezerra|
+17/08/2017|1.0|Criação do documento|Stefania Bezerra|
+18/08/2017|1.1|Definir a técnica para estimar os custos| Iolane Andrade|
+24/08/2017|1.2|Introdução| Iolane Andrade|
+
+## 1. Introdução
+
+<p align="justify">Esta seção tem como objetivo definir  e planejar as técnicas que serão utilizadas para estimar e controlar os custos relacionados às atividades do projeto em relação ao orçamento definido. 
+Basicamente, este é um processo para desenvolver uma estimativa dos recursos monetários às atividades de projeto, incluindo a identificação e as considerações de alternativas de custo para iniciar e terminar o projeto</p>
+
+<p align="justify"> Tendo como base o escopo do projeto, com todas as suas atividades definidas, o gerenciamento inicial dos custos foi apontado no Termo de Abertura do Projeto(TAP), juntamente com a descrição da estimativa dos custos relacionados aos recursos humanos e as aquisições e serviços.</p>
+
+<p align="justify">Todas as atividades necessárias para a realização do projeto, estão definidas na EAP e no Cronograma, sendo este extremamente importante para o controle do tempo e, por consequência, dos custos do produto final.</p>
+
+## 2. Estimar os custos
+
+<p align="justify">As estimativas de custos normalmente são expressas em unidades de medida como moeda, e em alguns casos,  horas ou dias de pessoal. Estimar com base nas horas ou dias evita os efeitos da flutuação da moeda.</p>
+<p align="justify">Existem diversas formas que são utilizadas para estimar os custos como: Paramétrica, <i>Bottom-up</i>, Estimativa de três pontos, entre outras. Para este projeto, a técnica escolhida é a Estimativa de três pontos, pois é uma técnica que leva em consideração diferentes tipos de cenários para realizar uma aproximação da estimativa.</p> 
+
+### 2.1. Estimativa de três pontos.
+
+<p align="justify">Também conhecida como PERT, do inglês, <i>“Program Evaluation and Review Technique”</i> ou do português, “Técnica de Revisão e Avaliação de Programa”. A estimativa de três pontos leva em conta as falta de certezas nas estimativas e os riscos relacionados, buscando refinar mais a precisão da estimativa de custo da atividade.</p>
+<p align="justify">O PERT utiliza três estimativas para definir uma faixa aproximada para a duração das atividades, que são:</p>
+
+**P =** pessimista;
+**MP =** mais provavel;
+**O =**  Otimista.
+
+<p align="justify">A partir dessas três estimativas a PERT calcula o custo esperado para cada atividade, usando uma média ponderada dessas.</p>
+
