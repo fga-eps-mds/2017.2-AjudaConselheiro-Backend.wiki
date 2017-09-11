@@ -4,6 +4,8 @@ Data|Versão|Descrição|Autor
 18/08/2017|1.1|Definir a técnica para estimar os custos| Iolane Andrade|
 24/08/2017|1.2|Introdução| Iolane Andrade|
 01/09/2017|1.3|iniciando o controle de custos| Iolane Andrade|
+11/09/2017|1.4|definições de valores do GVA| Iolane Andrade|
+
 
 ## 1. Introdução
 
@@ -63,3 +65,30 @@ Resultado|Interpretação do Resultado
 VC > 0|Custo mais baixo que o planejado|
 VC < 0|Custo mais alto que o planejado|
 VC = 0|Custo conforme planejado|
+
+### 3.3. Variação de Prazos
+
+<p align="justify">Indica se o projeto está adiantado ou atrasado em relação ao tempo estimado para a realização do projeto em um determinado momento. Expressa como a diferença entre o valor agregado e o valor planejado, ou seja: </p>
+<b>VPr = VA – VP</b>
+
+<p align="justify">A análise dos resultados é feita a partir da tabela abaixo:</p>
+Resultado|Interpretação do Resultado
+-----|------
+VP > 0|Adiantado|
+VP < 0|Atrasado|
+VP = 0|No prazo|
+
+### 3.4. Índice de Desempenho de Custos
+
+
+<p align="justify">Indica e eficiência dos custos de tudo que foi orçado. É obtido pelo valor agregado pelo custo real. Ou seja:</p> 
+
+<b>IDC = VA/CR</b>
+
+<p align="justify">A análise dos resultados é feita a partir da tabela abaixo:</p>
+Resultado|Interpretação do Resultado
+-----|------
+IDC > 1|Custo mais baixo que o planejado|
+IDC < 1|Custo mais alto que o planejado|
+IDC = 1|Custo conforme planejado|
+
