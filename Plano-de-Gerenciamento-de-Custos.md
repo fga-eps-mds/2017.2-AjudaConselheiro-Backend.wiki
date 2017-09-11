@@ -22,10 +22,10 @@ Basicamente, este é um processo para desenvolver uma estimativa dos recursos mo
 
 <p align="justify">Também conhecida como PERT, do inglês, <i>“Program Evaluation and Review Technique”</i> ou do português, “Técnica de Revisão e Avaliação de Programa”. A estimativa de três pontos leva em conta as falta de certezas nas estimativas e os riscos relacionados, buscando refinar mais a precisão da estimativa de custo da atividade.</p>
 <p align="justify">O PERT utiliza três estimativas para definir uma faixa aproximada para a duração das atividades, que são:</p>
-
-**P =** pessimista;
-**MP =** mais provavel;
-**O =**  Otimista.
-
+<ul>
+<li><b>P =</b> pessimista;</li>
+<li><b>MP =</b> mais provável;</li>
+<li><b>O =</b>  Otimista.</li>
+</ul>
 <p align="justify">A partir dessas três estimativas a PERT calcula o custo esperado para cada atividade, usando uma média ponderada dessas.</p>
 
