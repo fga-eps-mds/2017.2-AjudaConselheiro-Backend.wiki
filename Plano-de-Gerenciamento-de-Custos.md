@@ -39,10 +39,7 @@ Basicamente, este é um processo para desenvolver uma estimativa dos recursos mo
 
 Sigla|Significado|Descrição
 -----|------|---------
-1VP|Valor Planejado|Valor que deveria ser gasto, considerando o custo de linha da base ou seja:
-“Qual o valor planejado para ser gasto até hoje?”|
-VA|Valor Agregado|Valor que deveria ser gasto, considerando o trabalho já realizado Custo, ou seja:
-“Qual o custo orçado para as tarefas que já foram realizadas até hoje?”| 
-CR|Custo Real|Custos reais para o trabalho já realizado por um recurso ou atividade até a data atual, ou seja: 
-“Quanto de fato gastei até hoje?”| 
+1VP|Valor Planejado|Valor que deveria ser gasto, considerando o custo de linha da base ou seja: “Qual o valor planejado para ser gasto até hoje?”|
+VA|Valor Agregado|Valor que deveria ser gasto, considerando o trabalho já realizado Custo, ou seja: “Qual o custo orçado para as tarefas que já foram realizadas até hoje?”| 
+CR|Custo Real|Custos reais para o trabalho já realizado por um recurso ou atividade até a data atual, ou seja: “Quanto de fato gastei até hoje?”| 
 
