@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|1.0|Criação do documento|Stefania Bezerra|
 18/08/2017|1.1|Definir a técnica para estimar os custos| Iolane Andrade|
 24/08/2017|1.2|Introdução| Iolane Andrade|
+01/09/2017|1.3|iniciando o controle de custos| Iolane Andrade|
 
 ## 1. Introdução
 
