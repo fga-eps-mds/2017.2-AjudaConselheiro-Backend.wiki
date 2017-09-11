@@ -28,4 +28,6 @@ Basicamente, este é um processo para desenvolver uma estimativa dos recursos mo
 <li><b>O =</b>  Otimista.</li>
 </ul>
 <p align="justify">A partir dessas três estimativas a PERT calcula o custo esperado para cada atividade, usando uma média ponderada dessas.</p>
+<a href="https://imgur.com/7C0kpEi"><img src="https://i.imgur.com/7C0kpEi.png" title="source: imgur.com" /></a>
+
 
