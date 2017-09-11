@@ -30,4 +30,24 @@ Basicamente, este é um processo para desenvolver uma estimativa dos recursos mo
 <p align="justify">A partir dessas três estimativas a PERT calcula o custo esperado para cada atividade, usando uma média ponderada dessas.</p>
 <a href="https://imgur.com/7C0kpEi"><img src="https://i.imgur.com/7C0kpEi.png" title="source: imgur.com" /></a>
 
+## 3. Controlar Custos
+
+<p align="justify">Para o controle de custos será utilizada o GVA(Gerenciamento de Valor Agregado). O gerenciamento do valor agregado é a ferramenta mais usada para analisar o desempenho do projeto comparando o planejado (linha de base) com o realizado.</p>
+<p align="justify">Para começar a analisar um projeto usando o GVA é preciso ter 3 valores definidos, como mostra a tabela abaixo</p>
+
+### Valores
+
+Sigla|Significado|Descrição
+-----|------|---------
+1VP|Valor Planejado|
+Valor que deveria ser gasto, considerando o custo de linha da base ou seja:
+“Qual o valor planejado para ser gasto até hoje?”
+|
+VA|Valor Agregado|
+Valor que deveria ser gasto, considerando o trabalho já realizado Custo, ou seja:
+“Qual o custo orçado para as tarefas que já foram realizadas até hoje?”
+| 
+CR|Custo Real|Custos reais para o trabalho já realizado por um recurso ou atividade até a data atual, ou seja: 
+“Quanto de fato gastei até hoje?”
+| 
 
