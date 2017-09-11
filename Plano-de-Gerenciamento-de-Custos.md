@@ -72,6 +72,7 @@ VC = 0|Custo conforme planejado|
 <b>VPr = VA – VP</b>
 
 <p align="justify">A análise dos resultados é feita a partir da tabela abaixo:</p>
+
 Resultado|Interpretação do Resultado
 -----|------
 VP > 0|Adiantado|
@@ -86,6 +87,7 @@ VP = 0|No prazo|
 <b>IDC = VA/CR</b>
 
 <p align="justify">A análise dos resultados é feita a partir da tabela abaixo:</p>
+
 Resultado|Interpretação do Resultado
 -----|------
 IDC > 1|Custo mais baixo que o planejado|
