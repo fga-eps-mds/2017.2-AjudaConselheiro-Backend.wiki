@@ -36,7 +36,7 @@ Basicamente, este é um processo para desenvolver uma estimativa dos recursos mo
 <p align="justify">Para o controle de custos será utilizada o GVA(Gerenciamento de Valor Agregado). O gerenciamento do valor agregado é a ferramenta mais usada para analisar o desempenho do projeto comparando o planejado (linha de base) com o realizado.</p>
 <p align="justify">Para começar a analisar um projeto usando o GVA é preciso ter 3 valores definidos, como mostra a tabela abaixo</p>
 
-### Valores
+### 3.1. Valores
 
 Sigla|Significado|Descrição
 -----|------|---------
@@ -51,4 +51,11 @@ CR|Custo Real|Custos reais para o trabalho já realizado por um recurso ou ativi
 <li><b>IDC =</b> Índice de Desempenho de Custos;</li>
 <li><b>IDP =</b> Índice de Desempenho de Prazos.</li>
 </ul>
+
+### 3.2. Variação de Custos
+
+<p align="justify">É o valor que diverge, seja débito ou excedente, do orçamento planejado em um determinado ponto do projeto como a diferença entre o valor agregado e o custo real. Ou seja:</p> 
+ <b>VC = VA – CR</b>
+<p align="justify">A análise dos resultados é feita a partir da tabela abaixo:</p>
+
 
