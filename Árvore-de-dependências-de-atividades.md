@@ -7,3 +7,4 @@ Data|Versão|Descrição|Autor
 
 
 ![](https://i.imgur.com/ntWLj2q.jpg)
+[`Abrir imagem em tela inteira`](https://i.imgur.com/ntWLj2q.jpg)
