@@ -43,3 +43,11 @@ Sigla|Significado|Descrição
 VA|Valor Agregado|Valor que deveria ser gasto, considerando o trabalho já realizado Custo, ou seja: “Qual o custo orçado para as tarefas que já foram realizadas até hoje?”| 
 CR|Custo Real|Custos reais para o trabalho já realizado por um recurso ou atividade até a data atual, ou seja: “Quanto de fato gastei até hoje?”| 
 
+<p align="justify">Com os 3 fatores calculados e bem definidos, serão utilizados indicadores que mostram, em um certo momento, como está a situação do projeto:</P>
+<ul>
+<li><b>VC =</b> Variação de Custos;</li>
+<li><b>VP =</b> Variação de Prazos;</li>
+<li><b>IDC =</b> Índice de Desempenho de Custos;</li>
+<li><b>IDP =</b> Índice de Desempenho de Prazos.</li>
+</ul>
+
