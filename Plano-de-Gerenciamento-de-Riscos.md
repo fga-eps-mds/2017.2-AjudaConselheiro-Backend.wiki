@@ -5,6 +5,7 @@ Data|Versão|Descrição|Autor
 26/08/2017|0.3|EAR e categorias; Atualizações menores|[Matheus Oliveira](https://github.com/MFire30)
 29/08/2017|0.4|Tipos de relatório; Acompanhamento|[Matheus Oliveira](https://github.com/MFire30)
 08/09/2017|0.5|Correções nas tabelas; Atualizações de formato|[Matheus Oliveira](https://github.com/MFire30)
+12/09/2017|0.6|Correções de definição de escopo|[Matheus Oliveira](https://github.com/MFire30)
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
@@ -143,7 +144,7 @@ Classificação|Insignificante|Baixo|Médio|Alto|Grande
 -------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:
 Escala numérica|0% - 5%|5% - 10%|10% - 20%|20% - 50%| > 50%|
 Peso|1|2|3|5|8|
-Escopo|Pouca modificação do escopo do projeto|Modificação pequena em áreas não principais do escopo|Modificação em áreas não principais do escopo|Modificações inaceitáveis no escopo|Escopo do projeto com instabilidade|
+Escopo|Aumento insignificante do escopo do projeto|Pouco aumento do escopo em áreas não principais do projeto|Aumento do escopo em áreas não principais do projeto|Aumento inicialmente inaceitável no escopo do projeto|Escopo do projeto com instabilidade devido ao aumento|
 Tempo|Pouca modificação no escopo de tempo|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica
 Custo|Pouca modificação no orçamento do projeto|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica|Modificação de acordo com a escala numérica
 Qualidade|Perda insignificante na qualidade do projeto|Perda pequena em partes do projeto que são sensíveis a qualidade|Perda de qualidade nas áreas principais do projeto, necessário autorização dos stakeholders|Perda de qualidade significativa,inaceitável para os stakeholders|Perda total da qualidade do projeto, inutilizando o projeto
@@ -154,13 +155,11 @@ Classificação|Insignificante|Baixo|Médio|Alto|Grande
 -------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:
 Escala numérica|0% - 5%|5% - 10%|10% - 20%|20% - 50%| > 50%|
 Peso|1|2|3|5|8|
-Escopo|Pouca melhoria do escopo do projeto|Melhoria pequena em áreas não principais do escopo|Melhoria em áreas não principais do escopo|Melhoria no escopo principal do projeto|Escopo do projeto melhorado significativamente
+Escopo|Redução insignificante no escopo do projeto|Redução pequena do escopo em áreas não principais do projeto|Redução do escopo em áreas não principais projeto|Boa redução no escopo principal do projeto|Escopo do projeto reduzido significativamente
 Tempo|Adição insignificante de tempo ao escopo do projeto|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica
 Custo|Adição insignificante de fundos ao orçamento do projeto|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica|Adição de acordo com a escala numérica
 
 > Não houve definição de "qualidade" para impacto positivo
-
-> Vale notar que “melhoria” na tabela de escalas positivas, na categoria de escopo, é relativo para o momento em que o projeto se encontra. Por exemplo, caso o tempo planejado seja curto e o projeto sofre reduções no escopo de forma que não afete outras áreas do projeto, como a retirada de itens desnecessários do escopo, pode-se considerar uma melhoria do escopo.
 
 ## Escala de probabilidade usada no projeto
 
