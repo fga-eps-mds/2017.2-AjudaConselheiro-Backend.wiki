@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor
 26/08/2017|0.2|Preenchimento parcial do documento|Stefania Bezerra|
 28/08/2017|0.3|Introdução, Justificativa e Partes Interessadas|Thiago Felix|
 31/08/2017|0.4|Descrição,Escopo, Custo, Riscos, Cronograma|Stefania Bezerra|
-08/09/2017|0.5|Recursos humanos, Aquisições|Stefania Bezerra|
+08/09/2017|0.5|Recursos humanos, Aquisições|Stefania Bezerra Iolane Andrade|
 08/09/2017|1.0|Estratégia de comunicação|Thiago Felix|
 
 # Sumário
@@ -109,11 +109,11 @@ O projeto tem como finalidade criar um website que tenha como funcionalidades pr
 
 <a name="Recursos Humanos"></a>
 ## 8.1 Recursos Humanos
-O custo custo relativo aos recursos humanos está ligado ao número de membros envolvidos na gerência e desenvolvimento e consultoria do produto.
+<p align="justify">O custo custo relativo aos recursos humanos está ligado ao número de membros envolvidos na gerência e desenvolvimento e consultoria do produto.</p>
 
-O salário de cada membro será calculado com base no custo de um discente para a Universidade de Brasília (UnB), campus Gama. Segundo estudo realizado pela Fernanda Silva de Araújo, graduada em Ciências Contábeis na Universidade de Brasília no ano de 2016 referente aos valores de 2011 à 2014, um aluno da Faculdade Gama (FGA) custa cerca de R$ 7.642,00 por ano à UnB. Com base nesse valor, temos que cada aluno custa R$ 636,83 ao mês. Está previsto que cada membro trabalhe 12 horas por semana ou 48 horas ao mês, sendo assim, o custo por hora trabalhada equivale à R$ 13,27
+<p align="justify">O salário de cada membro será calculado com base no custo de um discente para a Universidade de Brasília (UnB), campus Gama. Segundo estudo realizado pela Fernanda Silva de Araújo, graduada em Ciências Contábeis na Universidade de Brasília no ano de 2016 referente aos valores de 2011 à 2014, um aluno da Faculdade Gama (FGA) custa cerca de R$ 7.642,00 por ano à UnB. Com base nesse valor, temos que cada aluno custa R$ 636,83 ao mês. Está previsto que cada membro trabalhe 12 horas por semana ou 48 horas ao mês, sendo assim, o custo por hora trabalhada equivale à R$ 13,27.</p>
 
-O Custo estimado do projeto será orçado em cima de 19 semanas de trabalho que equivale à duração da disciplina.
+<p align="justify">O Custo estimado do projeto será orçado em cima de 19 semanas de trabalho que equivale à duração da disciplina.</p>
 
 -|Número de membros|Horas por semana|Semanas|Custo por hora|Custo final|
 ---------|------|---------|--------|---------|---------
@@ -124,21 +124,21 @@ Coach|1|2|19|R$ 15.92|R$ 604.96
 
 <a name="Aquisições e serviços"></a>
 ## 8.2 Aquisições e serviços
-Esta seção referem-se a todos os custos relacionados as aquisições e serviços necessários para o projeto.
+<p align="justify">Esta seção referem-se a todos os custos relacionados as aquisições e serviços necessários para o projeto.</p>
 
-Os cálculo dos valores referentes aos notebooks e desktops da equipe se basearam no somatório de cada item que cada membro possui. Cada máquina possui requisitos mínimos para elaboração do projeto e ambiente configurado para o desenvolvimento pleno do produto.
+<p align="justify">Os cálculo dos valores referentes aos notebooks e desktops da equipe se basearam no somatório de cada item que cada membro possui. Cada máquina possui requisitos mínimos para elaboração do projeto e ambiente configurado para o desenvolvimento pleno do produto.</p>
 
-Itens como canetas hidrográficas, pincel para quadro branco, cartolinas, post-it, entre outros, são necessários para o gerenciamento do projeto e visibilidade do status do projeto durante a fase de desenvolvimento.
+<p align="justify">Itens como canetas hidrográficas, pincel para quadro branco, cartolinas, post-it, entre outros, são necessários para o gerenciamento do projeto e visibilidade do status do projeto durante a fase de desenvolvimento.</p>
 
-Os serviços de banda larga e servidor são extremamente importantes para o desenvolvimento e disponibilidade do projeto. Para o cálculo da banda larga foi considerado uma banda larga de 35 megas, fornecida pela OI pelo valor unitário de R$ 84.90 ao mês, multiplicando esse valor por membro e por duração do projeto. Já o servidor foi considerado o valor de do plano escolhido no Droplet Digital Ocean que custa US$ 5.00, convertido para o valor do real na cotação do início de setembro onde o dólar custava R$ 3.09. Desta forma o servidor custa R$ 15.45 ao mês, e este valor foi multiplicado pelo tempo restante do projeto a partir de setembro, onde ele começa a ser necessário.
+<p align="justify">Os serviços de banda larga e servidor são extremamente importantes para o desenvolvimento e disponibilidade do projeto. Para o cálculo da banda larga foi considerado uma banda larga de 35 megas, fornecida pela OI pelo valor unitário de R$ 84.90 ao mês, multiplicando esse valor por membro e por duração do projeto. Já o servidor foi considerado o valor de do plano escolhido no Droplet Digital Ocean que custa US$ 5.00, convertido para o valor do real na cotação do início de setembro onde o dólar custava R$ 3.09. Desta forma o servidor custa R$ 15.45 ao mês, e este valor foi multiplicado pelo tempo restante do projeto a partir de setembro, onde ele começa a ser necessário.</p>
 
-Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0.608. 
+<p align="justify">Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0.608.</p> 
 
-Considerando o consumo energético de uma pequena empresa semelhante ao de uma residência temos que o consumo de uma casa com 12 pessoas (número de membros do projeto) seja de aproximadamente 600 kWh e a duração do projeto é de 5 meses. temos que:
+<p align="justify">Considerando o consumo energético de uma pequena empresa semelhante ao de uma residência temos que o consumo de uma casa com 12 pessoas (número de membros do projeto) seja de aproximadamente 600 kWh e a duração do projeto é de 5 meses. temos que:</p>
 
     600kWh * R$ 0.608 * 5 meses = R$ 1824.00
 
-Levando em consideração todos esses itens, temos a tabela abaixo onde está mais detalhado os valores de cada tópico e o valor final correspondendo à R$ 39097.88.
+<p align="justify">Levando em consideração todos esses itens, temos a tabela abaixo onde está mais detalhado os valores de cada tópico e o valor final correspondendo à R$ 39097.88.</p>
 
 Item|Descrição|Preço|Quantidade|Total/item (R$)
 ---------|------|---------|--------|---------
@@ -165,7 +165,7 @@ Droplet Digital Ocean (mês)|1 por 4 meses|R$ 15.45|1|R$ 61.8
 
 <a name="Custo Total"></a>
 ## 8.3 - Custo Total
-Considerando os valores orçados para Recursos Humanos, Aquisições e Serviços e considerando uma margem de erro de 20%, temos que o orçamento para a realização de todo o projeto é de  R$ 108852.62 (cento e oito mil oitocentos e cinquenta e dois mil reais e sessenta e dois centavos).
+<p align="justify">Considerando os valores orçados para Recursos Humanos, Aquisições e Serviços e considerando uma margem de erro de 20%, temos que o orçamento para a realização de todo o projeto é de  R$ 108852.62 (cento e oito mil oitocentos e cinquenta e dois mil reais e sessenta e dois centavos).</p>
 
 <a name="Riscos Iniciais"></a>
 # 9. Riscos Iniciais
