@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 14/08/2017|0.2|Introdução, origem dos recursos|Stefania Bezerra; Iolane Andrade|
 14/08/2017|0.3|ciclo de vida |Stefania Bezerra; Iolane Andrade|
+22/08/2017|0.4|equipe e responsabilidade |Iolane Andrade |
 
 ##  1. Introdução
 
@@ -34,3 +35,15 @@ Iolane Andrade|Gerente de projeto | Planejar, monitorar e controlar o desenvolvi
 Matheus Oliveira| Gerente de projeto | Planejar, monitorar e controlar o desenvolvimento do projeto.|
 Thiago Felix|Gerente de projeto | Planejar, monitorar e controlar o desenvolvimento do projeto.|
 Stefania Bezerra|Gerente de projeto | Planejar, monitorar e controlar o desenvolvimento do projeto.|
+
+###  4.2. Equipe de Desenvolvimento
+
+Nome|Papel|Responsabilidade
+-----|------|---------
+Amanda Pires|Desenvolvedor | Implementar e documentar o projeto.|
+Caio Almeida|Desenvolvedor | Implementar e documentar o projeto.|
+Filipe Lima|Desenvolvedor | Implementar e documentar o projeto.|
+Gabriel Ziegler|Desenvolvedor | Implementar e documentar o projeto.|
+Gustavo Carvalho|Desenvolvedor | Implementar e documentar o projeto.|
+João Reis|Desenvolvedor | Implementar e documentar o projeto.|
+Thiago Ferreira |Desenvolvedor | Implementar e documentar o projeto.|
