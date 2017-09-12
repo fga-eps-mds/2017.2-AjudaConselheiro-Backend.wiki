@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor
 26/08/2017|0.2|Preenchimento parcial do documento|Stefania Bezerra|
 28/08/2017|0.3|Introdução, Justificativa e Partes Interessadas|Thiago Felix|
 31/08/2017|0.4|Descrição,Escopo, Custo, Riscos, Cronograma|Stefania Bezerra|
-08/09/2017|0.5|Recursos humanos, Aquisições|Stefania Bezerra Iolane Andrade|
+08/09/2017|0.5|Recursos humanos, Aquisições|Stefania Bezerra; Iolane Andrade|
 08/09/2017|1.0|Estratégia de comunicação|Thiago Felix|
 
 # Sumário
