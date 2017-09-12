@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 06/09/2017|0.1|Criação do documento|[Matheus Oliveira](https://github.com/MFire30)
 08/09/2017|0.2|Introdução; Estratégias para riscos negativos e positivos|[Matheus Oliveira](https://github.com/MFire30)
 09/09/2017|0.3|Planejamento de respostas|[Matheus Oliveira](https://github.com/MFire30)
+12/09/2017|0.4|Registro de risco que ocorreu|[Matheus Oliveira](https://github.com/MFire30)
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
@@ -209,6 +210,9 @@ RP4.3|Melhorar - Buscar formas de melhorar ainda mais os meios de comunicação 
 # Monitoramento e controle
 <a name="monitoramento"></a><a name="5."></a>
 
+## 11/09/2017
 ID do risco|Status|Descrição|Lições de gerenciamento de risco
 :----------|:----------:|:----------:|:----------:
--|-|-|-
+RN1.15|Ocorreu|Após reunião com os responsáveis da API da nuvem cívica, a dúvida de postagem de dados genéricos foi sanada. Assim, foi descoberto que algumas das tecnologias foram escolhidas de forma errada.|A definição das tecnologias deve ser feita com uma boa análise dos recursos tecnológicos já disponíveis. No caso, a dúvida não foi sanada na reunião inicial com o cliente, já que os responsáveis pela API tiveram que se retirar.
+
+* Correção - RN1.15: No mesmo dia, foi feita uma reunião entre MDS e GPP via Discord, onde todos estavam presentes. Nessa reunião, foram apresentados as desvantagens e vantagens de se trocar a tecnologia usada. No final, foi decidido realizar a alteração. As tecnologias envolvidas foram de Django, Python e Angular 4 para apenas Angular 4. Como consequência, os documentos já feitos até agora, principalmente o de arquitetura, deverão ser revisados.
