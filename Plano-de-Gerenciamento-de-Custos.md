@@ -94,3 +94,19 @@ IDC > 1|Custo mais baixo que o planejado|
 IDC < 1|Custo mais alto que o planejado|
 IDC = 1|Custo conforme planejado|
 
+### 3.5. Índice de Desempenho de Prazos
+
+
+
+<p align="justify">Indica se o cronograma é eficiente. Obtido pelo valor agregado pelo valor planejado. Ou seja:</p>
+
+<b>IDP= VA/VP</b>
+
+<p align="justify">A análise dos resultados é feita a partir da tabela abaixo:</p>
+
+Resultado|Interpretação do Resultado
+-----|------
+IDP > 1|Adiantado|
+IDP < 1|Atrasado|
+IDp = 1|No prazo|
+
