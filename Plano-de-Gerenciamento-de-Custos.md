@@ -115,3 +115,10 @@ IDP = 1|No prazo|
 <p align="justify">A partir dos resultados obtidos no Índice de Desempenho de Custos(IDC) e no Índice de Desempenho de Prazos(IDP) é pode-se realizar uma relação entre eles, dessa forma, avaliar o projeto.</p>
 
 <a href="https://imgur.com/0cQ02W9"><img src="https://i.imgur.com/0cQ02W9.png" title="source: imgur.com" /></a>
+
+## REFERENCIAS
+
+MONTES, E. Gerenciamento do valor agregado. Escritório de Projetos.
+Disponivel em: <https://escritoriodeprojetos.com.br/gerenciamento-do-valor-agregado> acesso em setembro de 2017
+
+CRUZ, Fábio. Scrum e PMBOK: unidos no gerenciamento de projetos. 1a. Ed. Rio de Janeiro: Brasport, 2013.
