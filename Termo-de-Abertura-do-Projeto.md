@@ -188,3 +188,5 @@ Segunda entrega|13/12/2017|Entrega de todas as funcionalidades proposta no proje
 
 <a name="Referências"></a>
 # Referências
+ARAÚJO, F.S.Análise da variação do custo aluno da Universidade de Brasília nos anos de 2011 a 2014. Brasília: Universidade de Brasília – UnB, Faculdade de Economia, Administração e Contabilidade – FACE. Departamento de Ciências Contábeis e Atuariais - CCA. 2016
+Disponível em: <http://bdm.unb.br/bitstream/10483/14169/1/2016_FernandaSilvadeAraujo_tcc.pdf> acesso em agosto de 2017.
