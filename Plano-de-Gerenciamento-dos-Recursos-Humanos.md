@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 14/08/2017|0.1|Introdução, origem dos recursos|Stefania Bezerra; Iolane Andrade|
+14/08/2017|0.1|ciclo de vida |Stefania Bezerra; Iolane Andrade|
 
 ##  1. Introdução
 
