@@ -1,10 +1,11 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
-26/08/2017|0.2|Preenchimento parcial do documento|Stefania Bezerra|
-28/08/2017|0.3|Introdução, Justificativa e Partes Interessadas|Thiago Felix|
-31/08/2017|0.4|Descrição,Escopo, Custo, Riscos, Cronograma|Stefania Bezerra|
-08/09/2017|0.5|Recursos humanos, Aquisições|Stefania Bezerra; Iolane Andrade|
+20/08/2017|0.2|Recursos humanos|Iolane Andrade|
+26/08/2017|0.3|Preenchimento parcial do documento|Stefania Bezerra|
+28/08/2017|0.4|Introdução, Justificativa e Partes Interessadas|Thiago Felix|
+31/08/2017|0.5|Descrição,Escopo, Custo, Riscos, Cronograma|Stefania Bezerra|
+08/09/2017|0.6| Aquisições e serviços|Stefania Bezerra; Iolane Andrade|
 08/09/2017|1.0|Estratégia de comunicação|Thiago Felix|
 
 # Sumário
