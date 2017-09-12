@@ -23,3 +23,14 @@ Data|Versão|Descrição|Autor
 	<p align="justify">A primeira fase será desenvolvida pelo método tradicional, o RUP, que contará com 7 membros de desenvolvimento do código e 5 membros na gerência.</p>
 	<p align="justify">Na segunda fase, estará presente a metodologia Ágil, nos quais todos os membros serão desenvolvedores/testadores.</p>
 
+## 4. Equipe e Responsabilidades
+
+### 4.1. Equipe de Gerenciamento
+
+Nome|Papel|Responsabilidade
+-----|------|---------
+Gabriel Viana|Gerente de projeto | Planejar, monitorar e controlar o desenvolvimento do projeto.|
+Iolane Andrade|Gerente de projeto | Planejar, monitorar e controlar o desenvolvimento do projeto.|
+Matheus Oliveira| Gerente de projeto | Planejar, monitorar e controlar o desenvolvimento do projeto.|
+Thiago Felix|Gerente de projeto | Planejar, monitorar e controlar o desenvolvimento do projeto.|
+Stefania Bezerra|Gerente de projeto | Planejar, monitorar e controlar o desenvolvimento do projeto.|
