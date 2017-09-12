@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor
 14/08/2017|0.2|Introdução, origem dos recursos|Stefania Bezerra; Iolane Andrade|
 14/08/2017|0.3|ciclo de vida |Stefania Bezerra; Iolane Andrade|
 22/08/2017|0.4|equipe e responsabilidade |Iolane Andrade |
-22/08/2017|0.4|treinamentos, reconhecimentos e recompensas |Iolane Andrade; Stefania Bezerra; |
+22/08/2017|0.5|treinamentos, reconhecimentos e recompensas |Iolane Andrade; Stefania Bezerra; |
 
 ##  1. Introdução
 
