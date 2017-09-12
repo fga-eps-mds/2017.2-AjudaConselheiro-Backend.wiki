@@ -13,7 +13,7 @@ Data|Versão|Descrição|Autor
 
 ## 3. Ciclo de vida
 
-	<p align="justify">O desenvolvimento do projeto será composto por duas fases:</p>
+<p align="justify">O desenvolvimento do projeto será composto por duas fases:</p>
 
 <ul>
 <li>RUP</li>
