@@ -108,5 +108,5 @@ Resultado|Interpretação do Resultado
 -----|------
 IDP > 1|Adiantado|
 IDP < 1|Atrasado|
-IDp = 1|No prazo|
+IDP = 1|No prazo|
 
