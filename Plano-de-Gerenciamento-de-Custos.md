@@ -110,3 +110,8 @@ IDP > 1|Adiantado|
 IDP < 1|Atrasado|
 IDP = 1|No prazo|
 
+## 4. Análise Tempo vs. Orçamento
+
+<p align="justify">A partir dos resultados obtidos no Índice de Desempenho de Custos(IDC) e no Índice de Desempenho de Prazos(IDP) é pode-se realizar uma relação entre eles, dessa forma, avaliar o projeto.</p>
+
+<a href="https://imgur.com/0cQ02W9"><img src="https://i.imgur.com/0cQ02W9.png" title="source: imgur.com" /></a>
