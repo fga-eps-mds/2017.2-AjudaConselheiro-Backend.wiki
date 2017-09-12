@@ -33,11 +33,11 @@ Data|Versão|Descrição|Autor
 <a name="Introdução"></a>
 # 1. Introdução
 
-O Programa Nacional de Educação Alimentar (PNAE) é responsável por oferecer merenda e educação alimentar a todas as escolas estaduais e municipais. O governo repassa recursos financeiros às escolas de acordo com sua necessidade, durante dez meses ao ano. 
+<p align="justify">O Programa Nacional de Educação Alimentar (PNAE) é responsável por oferecer merenda e educação alimentar a todas as escolas estaduais e municipais. O governo repassa recursos financeiros às escolas de acordo com sua necessidade, durante dez meses ao ano. </p>
 
-Para o acompanhamento e monitoramento do uso dos recursos repassados às escolas, foi criado o Conselho de 
+<p align="justify">Para o acompanhamento e monitoramento do uso dos recursos repassados às escolas, foi criado o Conselho de 
 Alimentação Escolar (CAE). Este conselho é formado por pessoas voluntárias, as quais fazem visitas em escolas para avaliar as condições das instalações e merenda das mesmas.
-Atualmente, as anotações das visitas são feitas no papel, utilizando checklists. Estas checklists não são padronizadas para todo o Brasil, cada conselho tem sua própria checklist. As marcações de visitas são feitas presencialmente.
+Atualmente, as anotações das visitas são feitas no papel, utilizando checklists. Estas checklists não são padronizadas para todo o Brasil, cada conselho tem sua própria checklist. As marcações de visitas são feitas presencialmente.</p>
 
 <a name="Justificativa do Projeto"></a>
 # 2. Propósito ou justificativa do Projeto
