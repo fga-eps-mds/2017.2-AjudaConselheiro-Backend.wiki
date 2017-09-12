@@ -42,9 +42,9 @@ Atualmente, as anotações das visitas são feitas no papel, utilizando checklis
 <a name="Justificativa do Projeto"></a>
 # 2. Propósito ou justificativa do Projeto
 
-A Secretaria de Controle Externo da Educação busca pela padronização das checklists por todo o Brasil, pela informatização dos dados gerados para que fiquem mais acessíveis quando solicitado. Também é do interesse deles saber dados estatísticos sobre o que é colhido dos conselheiro e também da utilização da própria aplicação, a qual será implantada gradativamente.
+<p align="justify">A Secretaria de Controle Externo da Educação busca pela padronização das checklists por todo o Brasil, pela informatização dos dados gerados para que fiquem mais acessíveis quando solicitado. Também é do interesse deles saber dados estatísticos sobre o que é colhido dos conselheiro e também da utilização da própria aplicação, a qual será implantada gradativamente.</p>
 
-Assim sendo, é necessário o desenvolvimento de uma aplicação web que funcionará integralmente com a aplicação mobile, a ser desenvolvida por terceiros. Deseja-se que todas as atividades possam ser realizadas nessa aplicação web, desde o agendamento de uma visita à geração de relatórios pelos conselheiros.
+<p align="justify">Assim sendo, é necessário o desenvolvimento de uma aplicação web que funcionará integralmente com a aplicação mobile, a ser desenvolvida por terceiros. Deseja-se que todas as atividades possam ser realizadas nessa aplicação web, desde o agendamento de uma visita à geração de relatórios pelos conselheiros.</p>
 
 <a name="Objetivos do Projeto"></a>
 # 3. Objetivos do Projeto
