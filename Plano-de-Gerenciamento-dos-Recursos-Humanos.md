@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 
 ##  1. Introdução
 
-<p align="justify">Esta seção tem como objetivo definir os recursos disponíveis para a realização do projeto e atribuir papéis e responsabilidades a cada membro a fim de atingir o objetivo final com sucesso.</p>
+<p align="justify"> Esta seção tem como objetivo definir os recursos disponíveis para a realização do projeto e atribuir papéis e responsabilidades a cada membro a fim de atingir o objetivo final com sucesso.</p>
 
 ##  2. Origem dos recursos
 
