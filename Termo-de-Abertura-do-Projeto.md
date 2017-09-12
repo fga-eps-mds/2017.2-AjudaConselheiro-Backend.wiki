@@ -119,7 +119,7 @@ O projeto tem como finalidade criar um website que tenha como funcionalidades pr
 -|Número de membros|Horas por semana|Semanas|Custo por hora|Custo final|
 ---------|------|---------|--------|---------|---------
 Membro(Metodologia tradicional)|12|12|6|R$ 15.92|R$ 13754.88
-Membro(Metodologia ágil)|12|12|13|R$ 15.92|R$ 37252.8
+Membro(Metodologia ágil)|12|15|13|R$ 15.92|R$ 37252.8
 Coach|1|2|19|R$ 15.92|R$ 604.96
 -|-|-|-|Total|R$ 51612.64
 
