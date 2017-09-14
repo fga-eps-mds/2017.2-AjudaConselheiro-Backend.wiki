@@ -51,6 +51,46 @@ Para a documentação do engajamento das partes interessadas serão geradas tabe
 |Carla Rocha|Professora|Positivo|Alta|Alto|Orientar no planejamento e desenvolvimento do projeto, trazendo intra e extraclasse informações relevantes para que o sucesso seja alcançado.|
 |Monitores|Avaliadores|Positivo|Média|Médio|Orientar no planejamento e desenvolvimento do projeto, trazendo informações relevantes para que o sucesso seja alcançado.|
 
+### Controlar informações para partes interessadas
+
+O gerenciamento das partes interessadas está altamente ligada ao [gerenciamento de comunicações](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o), onde as partes interessadas devem estar informadas acerca do progresso do projeto. Abaixo será mostrado as principais informações que devem ser distribuídas às partes interessadas, tomando como centro do projeto a equipe de gerenciamento.
+
+**Equipe de desenvolvimento**
+
+|Tipo|Informações|Formato|Frequência|
+|---|---|---|---|
+|Saída|Documentação|Wiki do repositório|Diariamente|
+|Saída|Código|Repositório|Diariamente|
+|Entrada|Cronograma|Drive do time|Semanalmente|
+|Entrada|Requisitos do sistema|Reuniões|Semanalmente|
+
+**Secretaria de Controle Externo da Educação**
+
+|Tipo|Informações|Formato|Frequência|
+|---|---|---|---|
+|Entrada|Documentação|Wiki do repositório|Quando solicitado|
+|Saída|Requisitos|Reuniões|Quando necessário|
+
+**Conselho de Alimentação Escolar (CAE)**
+
+|Tipo|Informações|Formato|Frequência|
+|---|---|---|---|
+|Saída|Requisitos|Reunião Presencial (Visitação)|Quando necessário|
+
+**Carla Rocha**
+
+Tipo|Informações|Formato|Frequência|
+|---|---|---|---|
+|Entrada|Documentação|Wiki do repositório|Quando solicitado|
+|Saída|Andamento do projeto/disciplina|Reuniões|Semanalmente|
+
+**Monitores**
+
+Tipo|Informações|Formato|Frequência|
+|---|---|---|---|
+|Entrada|Documentação|Wiki do repositório|Quando solicitado|
+|Saída|Andamento do projeto/disciplina e feedbacks|Reuniões|Quando solicitado|
+
 <a name="tres"></a>
 # 3. Engajamento atual das partes interessadas
 
@@ -77,3 +117,4 @@ Para a documentação do engajamento das partes interessadas serão geradas tabe
 ![](http://imgur.com/RIImsB4.jpeg) Professora Carla Rocha
 
 ![](http://imgur.com/ENufh9K.jpeg) Monitores e outro(s) avaliador(es)
+
