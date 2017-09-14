@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo, Amanda Pires e Gabriel Ziegler|
 02/09/2017|1.1|Criação tópico 6|Gustavo Carvalho|
 04/09/2017|1.2|Revisão|Filipe Dias, Caio Azevedo, Gabriel Ziegler|
-14/09/2017|1.3|Revisão|Caio Azevedo|
+14/09/2017|1.3|Revisão|Caio Azevedo, João Carlos Porto|
 
 
 1. [Introdução](#1-introdução)
@@ -77,15 +77,12 @@ Data|Versão|Descrição|Autor
 
 # 3. Metas e Restrições de Arquitetura
 
-<p align = "justify">A aplicação do modelo MTV arquitetural no projeto terá como metas e restrições as seguintes:  
-
-* Modularidade: o sistema deve seguir o padrão de arquitetura MTV (model, template, view), em que as interações internas são bem definidas pelos módulos.
-* Reusabilidade: o modelo deve possibilitar o reuso de código, o que favorece diretamente na qualidade do software
-* Manutenibilidade: a decisão arquitetural em módulos traz maior facilidade na manutenção do software. 
-* Utilização do framework Django, versão 1.11.4, associado com python3.
-* Utilização do banco de dados MongoDB 3.4.
-* Interação entre front e back-end através de AngularJS e Django REST
-</p>
+<p align = "justify">O sistema deve suportar os navegadores mais populares pelos usuários como, Mozilla Firefox, Safari, Opera, Microsoft Edge, Internet Explorer(Por ser pré instalado nas versões mais antigas como o windows 8 e anteriores) e por último e o mais desejável ao uso, o Google Chrome por ser desenvolvido pela mesma empresa que fornece o Angular, assim trazendo uma maior eficiência e garantindo total suporte para as aplicações.</p>
+<p align = "justify">O sistema deve suportar os navegadores mais populares pelos usuários como, Mozilla Firefox, Safari, Opera, Microsoft Edge, Internet Explorer(Por ser pré instalado nas versões mais antigas como o windows 8 e anteriores) e por último e o mais desejável ao uso, o Google Chrome por ser desenvolvido pela mesma empresa que fornece o Angular, assim trazendo uma maior eficiência e garantindo total suporte para as aplicações.</p>
+<p align = "justify">Os poderosos recursos e capacidades do Angular permite criar aplicativos web complexos, personalizáveis, modernos, sensíveis e amigáveis. </p>
+<p align = "justify">Angular 4 simplesmente é a versão mais recente do framework Angular e simplesmente uma atualização para Angular 2.</p>
+<p align = "justify">Angular oferece uma abordagem de desenvolvimento muito mais flexível e modular, garantindo assim uma boa manutenção de um código de fácil entendimento.
+Para o funcionamento da aplicação web, é necessário conexão com a internet e garantindo o total funcionamento para 80 mil usuários usufruindo do sistema instantaneamente.</p>
 
 # 4. Visão de Casos de Uso
 
