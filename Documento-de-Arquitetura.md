@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo, Amanda Pires e Gabriel Ziegler|
 02/09/2017|1.1|Criação tópico 6|Gustavo Carvalho|
 04/09/2017|1.2|Revisão|Filipe Dias, Caio Azevedo, Gabriel Ziegler|
-14/09/2017|1.3|Revisão|Caio Azevedo, João Carlos Porto|
+14/09/2017|1.3|Revisão|Caio Azevedo, João Carlos Porto, Gabriel Ziegler|
 
 
 1. [Introdução](#1-introdução)
@@ -63,24 +63,73 @@ Data|Versão|Descrição|Autor
 
 <p align = "justify">O documento visa aprofundar e clarificar os escopos do projeto, trazendo maior detalhes a respeito dos requisitos do mesmo e sua arquitetura. Este abordará na respectiva sequência, a arquitetura do projeto, as metas estabelecidas para o mesmo assim como as restrições para a arquitetura, os casos de uso, a visão lógica geral e de design, de processos, de implementação, essa abordando as camadas e a visão geral do projeto, o tamanho e desempenho do software e sua qualidade.</p>
 
-# 2. Representação da Arquitetura
+#  2. Representação da Arquitetura
+	
+<p align = "justify">O framework utilizado para a implementação do front-end do website é o Angular que possui sua própria arquitetura composta por 9 entidades. Antes de entender como a arquitetura foi aplicada, é preciso comentar alguns conceitos abordados no Angular:  
+</p>    
 
-
+* Module:
+<p align = "justify">No angular, o módulo é um mecanismo para agrupar componentes, diretivas, pipes e serviços que são relacionados de tal forma que podem ser combinados para criar uma aplicação.
+</p>
+  
 * Component:
-<p align = "justify">Esses Components são uma parte crucial na construção da aplicação, tendo em vista que o Angular é “orientado a Componets”, o programa é subdividido nessas estruturas, cada bloco de funcionalidade será um Component diferente. O Component Raíz (Root) que terá tudo o que contém na aplicação. Uma vantagem nessa divisão da aplicação em pequenas partes, se dá na execução de testes, pois fica mais fácil para testar um pequeno agrupamento do que um maior e mais complexo. Encapsula o Template, data e o comportamento de uma view.</p>
+<p align = "justify">Esses Components são uma parte crucial na construção da aplicação, tendo em vista que o Angular é “orientado a Componets”, o programa é subdividido nessas estruturas, cada bloco de funcionalidade será um Component diferente. O Component Raíz (Root) que terá tudo o que contém na aplicação. Uma vantagem nessa divisão da aplicação em pequenas partes, se dá na execução de testes, pois fica mais fácil para testar um pequeno agrupamento do que um maior e mais complexo. Encapsula o Template, data e o comportamento de uma view.
+</p>
+  
+* Template:
+<p align = "justify">Templates são definidos para gerar uma view que possibilita o usuário visualizar dados dos components. O template é composto por HTML que diz ao Angular como renderizar os components.
+</p>  
+
+* Metadata:
+<p align = "justify">Metadados dizem ao Angular como processar a classe. Por criarmos uma classe em Typescript, precisamos usar metadados através de decorators para que o Angular receba a funcionalidade da classe.
+</p>  
 
 * Data Binding:
-<p align = "justify">O Data Binding torna possível a comunicação dos Components com os Tamplates através da associação dos dados provenientes dos Components com os componentes em HTML vindo dos Templates para indicar a Angular como conectar ambos os lados.</p>
+<p align = "justify">O Data Binding torna possível a comunicação dos Components com os Tamplates através da associação dos dados provenientes dos Components com os componentes em HTML vindo dos Templates para indicar a Angular como conectar ambos os lados.
+</p>  
+
+* Directives: 
+<p align = "justify">Os templates do angular são dinâmicos, quando o angular os renderiza, transforma o DOM de acordo com as instruções dadas pelos diretivos  
+</p>  
+
+* Services:
+<p align = "justify">Service  é uma classe que encapsula algum tipo de funcionalidade e a fornece para o restante da aplicação.
+</p>  
+
+* Dependency Injection:
+<p align = "justify">Dependency injection é uma forma de suprir uma instância de uma classe com as dependências formadas que ela precisa. A maior parte das dependências são serviços.  O angular usa Dependecy Injection para prover novos Components com os serviços que eles necessitam.
+</p>  
 
 * Router:
-<p align = "justify">O Angular é caracterizado como um SPA, uma aplicação de uma página, porém isso não impede a aplicação de possuir várias telas, por meio de um processo de roteamento denominado Router torna-se possível a navegação nessas páginas possibilitando a troca de páginas sem ferir a essência SPA.</p>
+<p align = "justify">O Angular é caracterizado como um SPA, uma aplicação de uma página, porém isso não impede a aplicação de possuir várias telas, por meio de um processo de roteamento denominado Router torna-se possível a navegação nessas páginas possibilitando a troca de páginas sem ferir a essência SPA.
+</p>  
 
+
+
+<p align = "justify">O Angular será responsável pelo front-end, que é a camada que conversa com o usuário, por onde há entrada e saída de informação.  
+	<p align = "justify">Para o armazenamento, consulta e alteração de dados da aplicação, será usada uma API que disponibiliza uma conjunto de serviços REST para servir qualquer aplicativo de cunho social, a Nuvem Cívica, uma API desenvolvida pelo TCU para facilitar o acesso à dados abertos do governo.  
+Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de um conselheiro. O front-end receberá os dados básicos do usuário para cadastro, os modelara para formato JSON e os enviará para a Nuvem Cívica pela API. Para receber dados, o Angular se comunicará com a API da Nuvem Cívica por meio de endpoints para receber objetos no formato JSON e os apresentar na tela para o usuário de forma clara e coesa nas Templates.  
+
+
+![](https://conselhotcu.files.wordpress.com/2017/09/angular.png)
+  
+<p align = "justify">O Angular será responsável pelo front-end, que é a camada que conversa com o usuário, por onde há entrada e saída de informação.  
+	<p align = "justify">Para o armazenamento, consulta e alteração de dados da aplicação, será usada uma API que disponibiliza uma conjunto de serviços REST para servir qualquer aplicativo de cunho social, a Nuvem Cívica, uma API desenvolvida pelo TCU para facilitar o acesso à dados abertos do governo.  
+Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de um conselheiro. O front-end receberá os dados básicos do usuário para cadastro, os modelara para formato JSON e os enviará para a Nuvem Cívica pela API. Para receber dados, o Angular se comunicará com a API da Nuvem Cívica por meio de endpoints para receber objetos no formato JSON e os apresentar na tela para o usuário de forma clara e coesa nas Templates.  
+</p>
+
+![](https://conselhotcu.files.wordpress.com/2017/09/yyygt.png)
+
+<p align = "justify">A Nuvem Cívica funciona como na imagem, em que o cliente (aplicação) envia uma URL (endpoint) para acessar os serviços da API (nuvem cívica), e tem como retorno um objeto na forma e um JSON.
+
+</p>  
+  
 # 3. Metas e Restrições de Arquitetura
 
 <p align = "justify">O sistema deve suportar os navegadores mais populares pelos usuários como, Mozilla Firefox, Safari, Opera, Microsoft Edge, Internet Explorer(Por ser pré instalado nas versões mais antigas como o windows 8 e anteriores) e por último e o mais desejável ao uso, o Google Chrome por ser desenvolvido pela mesma empresa que fornece o Angular, assim trazendo uma maior eficiência e garantindo total suporte para as aplicações.</p>
 <p align = "justify">O sistema deve suportar os navegadores mais populares pelos usuários como, Mozilla Firefox, Safari, Opera, Microsoft Edge, Internet Explorer(Por ser pré instalado nas versões mais antigas como o windows 8 e anteriores) e por último e o mais desejável ao uso, o Google Chrome por ser desenvolvido pela mesma empresa que fornece o Angular, assim trazendo uma maior eficiência e garantindo total suporte para as aplicações.</p>
 <p align = "justify">Os poderosos recursos e capacidades do Angular permite criar aplicativos web complexos, personalizáveis, modernos, sensíveis e amigáveis. </p>
-<p align = "justify">Angular 4 simplesmente é a versão mais recente do framework Angular e simplesmente uma atualização para Angular 2.</p>
+<p align = "justify">Angular 4 é a versão mais recente do framework Angular e uma atualização direta do Angular 2.</p>
 <p align = "justify">Angular oferece uma abordagem de desenvolvimento muito mais flexível e modular, garantindo assim uma boa manutenção de um código de fácil entendimento.
 Para o funcionamento da aplicação web, é necessário conexão com a internet e garantindo o total funcionamento para 80 mil usuários usufruindo do sistema instantaneamente.</p>
 
@@ -102,9 +151,6 @@ Para o funcionamento da aplicação web, é necessário conexão com a internet 
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/2017-09-01-15-03-59.jpg?w=840)
 
-* 5.1.2 Pastas
-
-![](https://conselhotcu.files.wordpress.com/2017/09/2017-09-01-15-37-00.jpg?w=768)
 
 # 6. Visão de Processos
 
@@ -117,10 +163,6 @@ Para o funcionamento da aplicação web, é necessário conexão com a internet 
 <p align="justify">Com relação ao pacote de Models, este faz a comunicação entre os objetos e o banco de dados, sendo responsável pela manipulação e o comportamento das informações que circulam dentro do software.</p>
 
 ## 7.1 Visão Geral
-
-<p align="justify">Neste projeto será adotado um sistema de arquitetura em camadas, especificamente o MTV (Model, Template, View), própria do framework Django, que é, basicamente, uma variação do sistema MVC (Model, View, Controller). De acordo como o Django Book, o Django segue o padrão MVC suficientemente para ser considerado um framework MVC. Essa separação por camadas tem por objetivo tornar cada camada independente logicamente uma das outras, tendo em vista que cada uma possa ser modificada sem proporcionar uma alteração no funcionamento da outra. O framework adotada oferece uma interface com o banco de dados que permite uma comunicação entre suas classes e o banco. Além disso, a própria estrutura faz resoluções de urls.</p>
-
-![](https://conselhotcu.files.wordpress.com/2017/09/screenshot-from-2017-09-03-13-04-48.png?w=557&h=377)
 
 # 8. Tamanho e Desempenho
 
