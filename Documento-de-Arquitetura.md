@@ -127,7 +127,6 @@ Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de 
 # 3. Metas e Restrições de Arquitetura
 
 <p align = "justify">O sistema deve suportar os navegadores mais populares pelos usuários como, Mozilla Firefox, Safari, Opera, Microsoft Edge, Internet Explorer(Por ser pré instalado nas versões mais antigas como o windows 8 e anteriores) e por último e o mais desejável ao uso, o Google Chrome por ser desenvolvido pela mesma empresa que fornece o Angular, assim trazendo uma maior eficiência e garantindo total suporte para as aplicações.</p>
-<p align = "justify">O sistema deve suportar os navegadores mais populares pelos usuários como, Mozilla Firefox, Safari, Opera, Microsoft Edge, Internet Explorer(Por ser pré instalado nas versões mais antigas como o windows 8 e anteriores) e por último e o mais desejável ao uso, o Google Chrome por ser desenvolvido pela mesma empresa que fornece o Angular, assim trazendo uma maior eficiência e garantindo total suporte para as aplicações.</p>
 <p align = "justify">Os poderosos recursos e capacidades do Angular permite criar aplicativos web complexos, personalizáveis, modernos, sensíveis e amigáveis. </p>
 <p align = "justify">Angular 4 é a versão mais recente do framework Angular e uma atualização direta do Angular 2.</p>
 <p align = "justify">Angular oferece uma abordagem de desenvolvimento muito mais flexível e modular, garantindo assim uma boa manutenção de um código de fácil entendimento.
