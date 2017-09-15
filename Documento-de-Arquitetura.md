@@ -133,7 +133,7 @@ Para o funcionamento da aplicação web, é necessário conexão com a internet 
 
 # 4. Visão de Casos de Uso
 
-![](https://conselhotcu.files.wordpress.com/2017/09/usecase.png?w=1024)
+![](https://conselhotcu.files.wordpress.com/2017/09/usecase1.png)
 
 ## 4.1 Atores de Casos de Uso
 
