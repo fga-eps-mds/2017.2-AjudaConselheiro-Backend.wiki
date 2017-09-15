@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 01/09/2017|1.0|Criação tópico 7.1; Desenvolvimento do tópico 2|Caio Azevedo, Amanda Pires e Gabriel Ziegler|
 02/09/2017|1.1|Criação tópico 6|Gustavo Carvalho|
 04/09/2017|1.2|Revisão|Filipe Dias, Caio Azevedo, Gabriel Ziegler|
-14/09/2017|1.3|Revisão|Caio Azevedo, João Carlos Porto, Gabriel Ziegler|
+14/09/2017|1.3|Revisão|Caio Azevedo, João Carlos Porto, Gabriel Ziegler, Amanda Pires|
 
 
 1. [Introdução](#1-introdução)
@@ -156,12 +156,23 @@ Para o funcionamento da aplicação web, é necessário conexão com a internet 
 ![](https://conselhotcu.files.wordpress.com/2017/09/processo.png)
 
 # 7. Visão de Implementação
-<p align = "justify>Neste projeto será adotado um sistema de arquitetura em camadas, especificamente o MTV (Model, Template, View), própria do framework Django, que é, basicamente, uma variação do sistema MVC (Model, View, Controller). De acordo como o Django Book, o Django segue o padrão MVC suficientemente para ser considerado um framework MVC. Essa separação por camadas tem por objetivo tornar cada camada independente logicamente uma das outras, tendo em vista que cada uma possa ser modificada sem proporcionar uma alteração no funcionamento da outra.</p>
-<p align="justify">No pacote de Templates, serão armazenados todos os arquivos que correspondem a parte visual, sendo estes representados por arquivos de HTML, CSS e Javascript. Neste pacote também será feita a integração do Back-End com o Front-End do projeto, que será feito com a plataforma Angular4.</p>
-<p align="justify">Nas pacote das Views,  acontecerá a administração de requisições dentro do software, manipulando informações e arquivos, enviando-os para os locais adequados para o processamento da informação e  redirecionando-o de acordo com a informação ou função solicitada dentro do site.</p>
-<p align="justify">Com relação ao pacote de Models, este faz a comunicação entre os objetos e o banco de dados, sendo responsável pela manipulação e o comportamento das informações que circulam dentro do software.</p>
+<p align="justify">O Angular usa o conceito de Single Pages Applications (SPA) o qual, diferente das aplicações antigas que uma nova requisição ao servidor era feita sempre que uma página era solicitada, no SPA as aplicações ficam inteiramente contidas no browser que não precisam fazer requisições de novas páginas no servidor.</p>
+<p align="justify">Aplicações feitas com esse framework são estruturadas em quatro subsistemas gerais, são eles: componentes, diretivas, serviços e rotas. Cada subsistema possui uma característica diferente que, integrando-se, formam o Software final.</p>
 
 ## 7.1 Visão Geral
+<p align="justify">A estrutura geral do software terá as seguintes camadas:</p>
+<ul>
+    <li>Componentes: um componente é formado, basicamente, por uma classe em Typescript e um template escrito em HTML que são responsáveis por uma parte da tela. </li>
+   <p align="justify">A funcionalidade cadastrar funcionário terá uma classe em Typescript, e terá a injeção de serviços para que os dados do usuário sejam mandados por meio de um método POST para a Nuvem Cívica. Cada funcionalidade pode ter vários serviços. Esta funcionalidade terá também um template por onde o usuário se comunicará com a aplicação.</p>
+  <li>Diretivas: são usadas para alterar o DOM, estendendo as funcionalidades de um elemento. É uma classe e é aplicada a um elemento informando o nome da diretiva no HTML do elemento que vai contê-la.</li>
+   <p align="justify"> Na prática, podemos ter como exemplo o agendamento de uma visita. No    campo para preencher a escola, antes de clicar em cima do mesmo, tem apenas um input de texto. Após clicar, esse input poderá aumentar de tamanho e mostrar uma lupa para buscar escolas. Essa alteração no estado do input é uma diretiva.</p>
+ <li>Diretivas Estruturais: alteram o layout através da adição, remoção ou substituição de elementos na tela.</li>
+ <li>Diretivas de Atributo: alteram o comportamento ou aparência apenas do elemento no qual ela foi declarada.</li>
+ <li>Serviços: encapsula toda a lógica que pode não estar diretamente envolvida com a parte visual das telas. Por exemplo, o acesso a API Nuvem cívica. </li>
+ <p align="justify">Para armazenamento, alteração, busca e exclusão de informações referentes a usuário, agendamento e check list serão usados serviços (métodos anotados)  para a comunicação com a nuvem cívica.</p>
+ <li>Rotas: responsável pela navegação entre views de uma aplicação. Quando o usuário digitar o endereço do site no navegador, são as rotas que definirão quais views serão exibidas. São basicamente os caminhos de acessos às páginas, onde o nome da página pode estar o não (camuflada) na URL de acesso.</li>
+</ul>
+
 
 # 8. Tamanho e Desempenho
 
