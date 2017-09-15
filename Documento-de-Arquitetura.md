@@ -130,7 +130,7 @@ Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de 
 <p align = "justify">Os poderosos recursos e capacidades do Angular permite criar aplicativos web complexos, personalizáveis, modernos, sensíveis e amigáveis. </p>
 <p align = "justify">Angular 4 é a versão mais recente do framework Angular e uma atualização direta do Angular 2.</p>
 <p align = "justify">Angular oferece uma abordagem de desenvolvimento muito mais flexível e modular, garantindo assim uma boa manutenção de um código de fácil entendimento.
-Para o funcionamento da aplicação web, é necessário conexão com a internet e garantindo o total funcionamento para 80 mil usuários usufruindo do sistema instantaneamente.</p>
+Para o funcionamento da aplicação web, é necessário conexão com a internet e garantindo o total funcionamento para 40 mil acessos diários.</p>
 
 # 4. Visão de Casos de Uso
 
