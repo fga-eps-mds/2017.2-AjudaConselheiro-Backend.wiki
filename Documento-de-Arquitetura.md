@@ -53,11 +53,10 @@ Data|Versão|Descrição|Autor
 ## 1.4 Referências
 
 *  [Template do Documento](https://github.com/DroidFoundry/DroidMetronome/wiki/Documento-de-Arquitetura-de-Software-(DAS))
-*  [Arquitetura do Django](https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padr%C3%B5es-Arquiteturais---MVC-X-Arquitetura-do-Django)
-*  [General](https://docs.djangoproject.com/en/1.11/faq/general/)
-*  [Models](https://docs.djangoproject.com/en/1.11/topics/db/models/)
-*  [Templates](https://docs.djangoproject.com/en/1.11/topics/templates/)
-
+*  [Documentação Angular](https://angular.io/guide/architecture)
+*  [Single Page Applications](https://imasters.com.br/desenvolvimento/single-page-applications-e-outras-maravilhas-da-web-moderna/?trace=1519021197)
+*  [Arquitetura Angular](http://kazale.com/curso-angular-2-aula-2-arquitetura/)
+*  [Repositório da API Nuvem Cívica](https://github.com/AppCivicoPlataforma/AppCivico)
 
 ## 1.5 Visão Geral
 
