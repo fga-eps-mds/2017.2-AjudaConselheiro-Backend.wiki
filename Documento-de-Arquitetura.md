@@ -12,6 +12,8 @@ Data|Versão|Descrição|Autor
 02/09/2017|1.1|Criação tópico 6|Gustavo Carvalho|
 04/09/2017|1.2|Revisão|Filipe Dias, Caio Azevedo, Gabriel Ziegler|
 14/09/2017|1.3|Revisão|Caio Azevedo, João Carlos Porto, Gabriel Ziegler, Amanda Pires|
+15/09/2017|1.3|Revisão|João Carlos Porto|
+
 
 
 1. [Introdução](#1-introdução)
@@ -147,7 +149,7 @@ Para o funcionamento da aplicação web, é necessário conexão com a internet 
 ## 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 * 5.1.1 Classe
 
-![](https://conselhotcu.files.wordpress.com/2017/09/2017-09-01-15-03-59.jpg?w=840)
+![](https://conselhotcu.files.wordpress.com/2017/09/diagramaclasse2.png)
 
 
 # 6. Visão de Processos
