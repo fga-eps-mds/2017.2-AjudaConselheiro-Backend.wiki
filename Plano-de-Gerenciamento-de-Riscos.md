@@ -80,11 +80,11 @@ Caso algum dos riscos identificados ocorra de forma inesperada, o controle de ri
 Atividade|Responsável
 ----------|:-----------:
 Planejamento do gerenciamento dos riscos|Matheus de Oliveira
-Identificar os riscos| - 
-Análise qualitativa dos riscos| - 
-Análise quantitativa dos riscos|- 
-Planejamento de respostas aos riscos| - 
-Controle/Monitoramento de riscos| Todos os membros de GPP
+Identificar os riscos|Matheus de Oliveira
+Análise qualitativa dos riscos|Matheus de Oliveira 
+Análise quantitativa dos riscos|Matheus de Oliveira
+Planejamento de respostas aos riscos|Matheus de Oliveira
+Controle/Monitoramento de riscos|Todos os membros de GPP
 
 
 <a name="categoria-riscos"></a><a name="5."></a>
@@ -238,10 +238,10 @@ Sobre a periodicidade de monitoramento dos riscos, a tabela [Relação de impact
 
 Categoria|Membro
 :---------|:---------:
-Técnico|- 
-Externo|-
-Gerenciamento do projeto|-
-Organizacional|-
+Técnico|Gabriel Viana
+Externo|Stefânia Bezerra
+Gerenciamento do projeto|Iolane Andrade
+Organizacional|Thiago Félix
 
 ### Formas/Técnicas de acompanhamento
 Descrito na metodologia, foram escolhidas algumas técnicas e ferramentas de controle dos riscos.São elas:
