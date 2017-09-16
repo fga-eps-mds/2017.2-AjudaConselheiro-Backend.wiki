@@ -3,7 +3,8 @@ Data|Versão|Descrição|Autor
 06/09/2017|0.1|Criação do documento|[Matheus Oliveira](https://github.com/MFire30)
 08/09/2017|0.2|Introdução; Estratégias para riscos negativos e positivos|[Matheus Oliveira](https://github.com/MFire30)
 09/09/2017|0.3|Planejamento de respostas|[Matheus Oliveira](https://github.com/MFire30)
-12/09/2017|0.4|Registro de risco que ocorreu|[Matheus Oliveira](https://github.com/MFire30)
+12/09/2017|0.4.0|Atualização de registro de riscos|[Matheus Oliveira](https://github.com/MFire30)
+12/09/2017|0.4.1|Atualização de registro de riscos|[Matheus Oliveira](https://github.com/MFire30)
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
@@ -216,3 +217,12 @@ ID do risco|Status|Descrição|Lições de gerenciamento de risco
 RN1.15|Ocorreu|Após reunião com os responsáveis da API da nuvem cívica, a dúvida de postagem de dados genéricos foi sanada. Assim, foi descoberto que algumas das tecnologias foram escolhidas de forma errada.|A definição das tecnologias deve ser feita com uma boa análise dos recursos tecnológicos já disponíveis. No caso, a dúvida não foi sanada na reunião inicial com o cliente, já que os responsáveis pela API tiveram que se retirar.
 
 * Correção - RN1.15: No mesmo dia, foi feita uma reunião entre MDS e GPP via Discord, onde todos estavam presentes. Nessa reunião, foram apresentados as desvantagens e vantagens de se trocar a tecnologia usada. No final, foi decidido realizar a alteração. As tecnologias envolvidas foram de Django, Python e Angular 4 para apenas Angular 4. Como consequência, os documentos já feitos até agora, principalmente o de arquitetura, deverão ser revisados.
+
+## 15/09/2017
+ID do risco|Status|Descrição|Lições de gerenciamento de risco
+:----------|:----------:|:----------:|:----------:
+RN1.9|Ocorreu|Ao iniciar a configuração inicial com a API da Nuvem Cívica,os membros de MDS encontraram problemas para criar a conta de desenvolvedor para gerar uma chave para utilizar a Nuvem. Ao tentar enviar as informações de cadastro, o servidor respondia com o status 400 (_Bad Request_).|A criação da chave deveria ter sido feita mais cedo, para que o erro fosse descoberto mais cedo.
+RN3.1|Ocorreu|Um dos membros teve problema com um dos equipamentos e teve que ficar 1 dia sem produzir conteúdo.|O problema foi uma surpresa, porém o projeto não teve maiores impactos de atrasos.
+
+* Transferir - RN1.9: A equipe técnica da Nuvem Cívica foi informada e uma resposta está sendo esperada. Para não atrasar mais ainda o desenvolvimento do sistema, os membros de MDS foram instruídos a buscar realizar ao máximo as partes que não necessitam da API. No momento, estamos esperando a correção da API.
+* Correção - RN3.1: O membro conseguiu corrigir o equipamento e continuou a desenvolver artefatos do projeto.
