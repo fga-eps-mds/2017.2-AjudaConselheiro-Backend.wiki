@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor
 08/09/2017|0.2|Introdução; Estratégias para riscos negativos e positivos|[Matheus Oliveira](https://github.com/MFire30)
 09/09/2017|0.3|Planejamento de respostas|[Matheus Oliveira](https://github.com/MFire30)
 12/09/2017|0.4.0|Atualização de registro de riscos|[Matheus Oliveira](https://github.com/MFire30)
-12/09/2017|0.4.1|Atualização de registro de riscos|[Matheus Oliveira](https://github.com/MFire30)
+16/09/2017|0.4.1|Atualização de registro de riscos|[Matheus Oliveira](https://github.com/MFire30)
 
 # Sumário
 <a name="sumario"></a><a name="1."></a>
