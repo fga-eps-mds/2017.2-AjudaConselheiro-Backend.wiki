@@ -18,3 +18,22 @@ Este documento tem como objetivo planejar os treinamentos que serão concedidos 
 | Ágil | Com uma mudança de metodologia prevista para acontecer durante o projeto, é necessário que a equipe tenha conhecimento acerca da nova metodologia, que afeta diretamente o andamento do desenvolvimento. |
 | Testes | Com o objetivo de obter uma grande cobertura de teste, é bastante importante que a equipe tenha domínio sobre as tecnologias utilizadas. |
 | Planos | A equipe de gerenciamento possui baixo conhecimento em relação aos planos que serão gerados para o gerenciamento do projeto. |
+
+# Cronograma
+
+| Treinamento | Data | Responsável | Local | Status |
+| --- | --- | --- | --- | --- |
+| Git | 10/08/2017 | Vitor Falcão e Victor Moura | FGA - i6 |Feito|
+| Docker | 10/08/2017 | Ygor Galeno e Marcelo Cristiano | FGA - MOCAP |Feito|
+| POO | 12/08/2017 | Matheus Oliveira | FGA - i9 |Feito|
+| Git | 12/08/2017 | Gabriel Viana | FGA - i9 |Feito|
+| UML | 12/08/2017 | GPP | FGA - i9|Feito|
+| Documentação | 12/08/2017 | Stefânia Bezerra | FGA - i9|Feito|
+| Django | 19/08/2017 | Gabriel Viana | FGA - i1|Feito|
+| Angular | 26/08/2017 | João Henrique | FGA - i4|Parcial*|
+| Planos | 31/08/2017 | Naiara Andrade e Matheus Figueiredo | FGA - MOCAP |Feito|
+| Planos (Custo) | 06/09/2017 | Sabryna Sousa | FGA - MOCAP |Feito|
+| Ágil | 23/09/2017 | - | - | Pendente |
+| Testes | 30/09/2017 | - | - | Pendente |
+
+* A equipe acompanhou apenas parte do treinamento
