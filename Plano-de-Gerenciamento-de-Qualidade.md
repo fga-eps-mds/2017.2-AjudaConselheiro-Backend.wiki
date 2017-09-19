@@ -29,10 +29,10 @@ Esse ciclo será utilizado durante todo o processo de execução do projeto e o 
 
 
 <a name="Qualidade dos artefatos"></a>
-   * 1.1 Qualidade dos artefatos
+## 1.1 Qualidade dos artefatos
 
 <a name="Qualidade do código"></a>
-   * 1.2. Qualidade do código
+## 1.2. Qualidade do código
 
 <a name="Custo da Qualidade"></a>
 # 2. Custo da Qualidade
@@ -44,13 +44,13 @@ Esse ciclo será utilizado durante todo o processo de execução do projeto e o 
 # 4. GQM
 
 <a name="Objetivos"></a>
-   * 4.1 Objetivos
+## 4.1 Objetivos
 
 <a name="Questões"></a>
-   * 4.2 Questões
+## 4.2 Questões
 
 <a name="Métricas"></a>
-   * 4.3 Métricas
+## 4.3 Métricas
 
 <a name="Ferramentas"></a>
 # 5. Ferramentas
