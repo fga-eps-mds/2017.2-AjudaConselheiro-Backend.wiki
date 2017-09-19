@@ -65,7 +65,7 @@ Para a tramitação de assuntos internos, no nível de gerenciamento ou de desen
 
 Urgência das informações: As reuniões presenciais poderão gerar informações que impactem no desenvolvimento do projeto a curto ou médio prazo. Já nas reuniões online, é mais provável que sejam tratados assuntos de maior urgência.
 
-Disponibilidade: As reuniões presenciais serão, caso nada impossibilite sua realização, na FGA. Local de fácil acesso a todos os integrantes, uma vez que todos ali estudam. No âmbito das reuniões online é necessário um computador/smartphone/tablet que possua câmera e microfone, uma conta da Google e conexão com a internet.
+Disponibilidade: As reuniões presenciais serão, caso nada impossibilite sua realização, na FGA. Local de fácil acesso a todos os integrantes, uma vez que todos ali estudam. No âmbito das reuniões online é necessário um computador/smartphone/tablet que possua câmera e microfone, uma conta da Google e conexão com a internet. Devido ao tamanho do grupo (12 membros), as reuniões online que demandam a presença de todos serão realizadas através do Discord, que suporta mais pessoas em uma chamda que o Google Hangouts.
 
 ## Telegram
 
