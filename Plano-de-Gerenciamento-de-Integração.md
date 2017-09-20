@@ -18,6 +18,7 @@ Data|Versão|Descrição|Autor
 
 <a name="Processo"></a>
 # 2. Processo
+![](https://image.ibb.co/mCovYk/Gerenciamento_de_Integra_o_v3.png)
 
 <a name="Objetivo"></a>
 # 2. Objetivo
