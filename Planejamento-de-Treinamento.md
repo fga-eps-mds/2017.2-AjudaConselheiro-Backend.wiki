@@ -33,6 +33,7 @@ Este documento tem como objetivo planejar os treinamentos que serão concedidos 
 | Angular | 26/08/2017 | João Henrique | FGA - i4|Parcial*|
 | Planos | 31/08/2017 | Naiara Andrade e Matheus Figueiredo | FGA - MOCAP |Feito|
 | Planos (Custo) | 06/09/2017 | Sabryna Sousa | FGA - MOCAP |Feito|
+| Angular | 21/09/2017 | João Henrique | FGA - i5 | Feito |
 | Ágil | 23/09/2017 | - | - | Pendente |
 | Testes | 30/09/2017 | - | - | Pendente |
 
