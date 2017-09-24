@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor
 10/09/2017|0.2|Treinamentos 1, 2 e 3|Thiago Felix|
 24/09/2017|1.0|Outros treinamentos|Thiago Felix|
 
-#Sumário
+# Sumário
 
 1. [Treinamento 1 - Git Init](#treinamento1)
 2. [Treinamento 2 - Isolamento de ambiente](#treinamento2)
