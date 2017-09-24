@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 4. [Treinamento 7 - Planejando o planejamento](#treinamento7)
 
 <a name="treinamento1"></a>
-# Treinamaneto 1 - Git Init
+# Treinamento 1 - Git Init
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
@@ -31,7 +31,7 @@ Data|Versão|Descrição|Autor
 |Thiago Ferreira|Ausente|Presente|
 
 <a name="treinamento2"></a>
-# Treinamaneto 2 - Isolamento de ambiente
+# Treinamento 2 - Isolamento de ambiente
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
@@ -46,7 +46,7 @@ Data|Versão|Descrição|Autor
 |Thiago Felix|Presente|
 
 <a name="treinamento3"></a>
-# Treinamaneto 3 - Revisão de Conceitos
+# Treinamento 3 - Revisão de Conceitos
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
@@ -61,7 +61,7 @@ Data|Versão|Descrição|Autor
 |Thiago Ferreira|Presente|
 
 <a name="treinamento4"></a>
-# Treinamaneto 4 - Aprendendo a documentar
+# Treinamento 4 - Aprendendo a documentar
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
@@ -76,7 +76,7 @@ Data|Versão|Descrição|Autor
 |Thiago Ferreira|Presente|
 
 <a name="treinamento5"></a>
-# Treinamaneto 5 - Apresento-lhes: Django
+# Treinamento 5 - Apresento-lhes: Django
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
@@ -93,7 +93,7 @@ Data|Versão|Descrição|Autor
 |Thiago Ferreira|Presente|
 
 <a name="treinamento6"></a>
-# Treinamaneto 6 - Mergulhando em Angular
+# Treinamento 6 - Mergulhando em Angular
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
@@ -111,7 +111,7 @@ Data|Versão|Descrição|Autor
 |Thiago Ferreira|Presente|Presente|
 
 <a name="treinamento7"></a>
-# Treinamaneto 7 - Planejando o planejamento
+# Treinamento 7 - Planejando o planejamento
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
