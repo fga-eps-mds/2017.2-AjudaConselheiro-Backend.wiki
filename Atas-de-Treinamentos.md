@@ -122,6 +122,6 @@ Data|Versão|Descrição|Autor
 |---|---|---|
 |Gabriel Viana|Presente|-|
 |Iolane Andrade|Ausente|-|
-|Matheus Oliveira|Ausente|-|
+|Matheus Oliveira|Ausente|Ausente|
 |Stefânia Bezerra|Presente|Presente|
 |Thiago Felix|Presente|Presente|
