@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 2. [Treinamento 3 - Apresento-lhes: Django](#treinamento3)
 
 <a name="treinamento1"></a>
-# Treinemaneto 1 - Revisão de Conceitos
+# Treinamaneto 1 - Revisão de Conceitos
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
@@ -25,7 +25,7 @@ Data|Versão|Descrição|Autor
 |Thiago Ferreira|Presente|
 
 <a name="treinamento2"></a>
-# Treinemaneto 2 - Git Init
+# Treinamaneto 2 - Git Init
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
@@ -41,7 +41,7 @@ Data|Versão|Descrição|Autor
 |Thiago Ferreira|Ausente|Presente|
 
 <a name="treinamento3"></a>
-# Treinemaneto 3 - Apresento-lhes: Django
+# Treinamaneto 3 - Apresento-lhes: Django
 
 |Local|Data|Responsável|Descrição|
 |---|---|---|---|
