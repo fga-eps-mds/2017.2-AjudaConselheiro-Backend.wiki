@@ -44,9 +44,9 @@ Assim que a aquisição for considerada essencial e for aceita, será feita uma 
 
 
 
-Solicitante|Tipo|Problema|Grau de Impacto|Fornecedor|Categoria|
------|------|---------|-------|-------|-------|
-Membro que está precisando do serviço/produto|Serviço ou produto?|Quais os motivos levam a solicitar este serviço/produto?|Quanto este serviço/produto irá impactar no andamento do projeto? (Alto, médio ou baixo)|Nome do fornecedor|Categoria de serviço oferecido ou especificações de produto a ser adquirido|
+Solicitante|Tipo|Problema|Grau de Impacto|Fornecedor|Categoria|Quantidade|Preço unitário|Preço Total|
+-----|------|---------|-------|-------|-------|-------|-------|-------|
+Membro que está precisando do serviço/produto|Serviço ou produto?|Quais os motivos levam a solicitar este serviço/produto?|Quanto este serviço/produto irá impactar no andamento do projeto? (Alto, médio ou baixo)|Nome do fornecedor|Categoria de serviço oferecido ou especificações de produto a ser adquirido|Quantos produtos serão necessários?|Preço unitário do serviço/produto|Preço total do serviço/produto|
 
 ### 2.4 Realizar a aquisição
 
