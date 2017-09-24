@@ -21,7 +21,7 @@
   - [Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-de-Qualidade)
   - [Acompanhamento das métricas](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Acompanhamento-das-m%C3%A9tricas)
 * [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
-  - [Planejamento de Treinamento](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Planejamento-des-Treinamento)
+  - [Planejamento de Treinamento](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Planejamento-de-Treinamento)
 * [Planos das Iterações](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Planos-das-Itera%C3%A7%C3%B5es)
   - [Relatório das Iterações](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-das-Itera%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
