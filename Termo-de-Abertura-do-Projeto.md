@@ -110,10 +110,11 @@ O projeto tem como finalidade criar um website que tenha como funcionalidades pr
 
 <a name="Recursos Humanos"></a>
 ## 8.1 Recursos Humanos
-<p align="justify">O custo custo relativo aos recursos humanos está ligado ao número de membros envolvidos na gerência e desenvolvimento e consultoria do produto.</p>
+<p align="justify">O custo relativo aos recursos humanos está ligado ao número de membros envolvidos na gerência e desenvolvimento e consultoria do produto.</p>
 
-<p align="justify">O salário de cada membro será calculado com base no custo de um discente para a Universidade de Brasília (UnB), campus Gama. Segundo estudo realizado pela Fernanda Silva de Araújo, graduada em Ciências Contábeis na Universidade de Brasília no ano de 2016 referente aos valores de 2011 à 2014, um aluno da Faculdade Gama (FGA) custa cerca de R$ 7.642,00 por ano à UnB. Com base nesse valor, temos que cada aluno custa R$ 636,83 ao mês. Está previsto que cada membro trabalhe 12 horas por semana ou 48 horas ao mês, sendo assim, o custo por hora trabalhada equivale à R$ 13,27.</p>
+<p align="justify">O salário de cada membro será calculado com base no custo de um discente para a Universidade de Brasília (UnB), campus Gama. Segundo estudo realizado pela Fernanda Silva de Araújo, graduada em Ciências Contábeis na Universidade de Brasília no ano de 2016 referente aos valores de 2011 à 2014, um aluno da Faculdade Gama (FGA) custa cerca de R$ 7.642,00 por ano à UnB. Com base nesse valor, temos que cada aluno custa R$ 636,83 ao mês.</p>
 
+<p align="justify">As disciplinas de Método de Desenvolvimento de Software(MDS) e de Gestão de Portfólio de Projetos de Software(GPP) prevê cerca de 10 horas semanais de trabalho extraclasse para que cada membro obtenha sucesso ou seja, 40 horas mensais. Com base nas horas previstas de trabalho pela disciplina e o custo mensal de um discente para a FGA, obtemos o valor de R$ 15.92 hora.</p>
 <p align="justify">O Custo estimado do projeto será orçado em cima de 19 semanas de trabalho que equivale à duração da disciplina.</p>
 
 -|Número de membros|Horas por semana|Semanas|Custo por hora|Custo final|
