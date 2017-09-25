@@ -119,10 +119,10 @@ O projeto tem como finalidade criar um website que tenha como funcionalidades pr
 
 -|Número de membros|Horas por semana|Semanas|Custo por hora|Custo final|
 ---------|------|---------|--------|---------|---------
-Membro(Metodologia tradicional)|12|12|6|R$ 15.92|R$ 13754.88
-Membro(Metodologia ágil)|12|15|13|R$ 15.92|R$ 37252.8
+Membro(Metodologia tradicional)|12|12|8|R$ 15.92|R$ 18339.84
+Membro(Metodologia ágil)|12|15|13|R$ 15.92|R$ 31521.60
 Coach|1|2|19|R$ 15.92|R$ 604.96
--|-|-|-|Total|R$ 51612.64
+-|-|-|-|Total|R$ 50,466.4
 
 <a name="Aquisições e serviços"></a>
 ## 8.2 Aquisições e serviços
@@ -167,7 +167,7 @@ Droplet Digital Ocean (mês)|1 por 4 meses|R$ 15.45|1|R$ 61.8
 
 <a name="Custo Total"></a>
 ## 8.3 - Custo Total
-<p align="justify">Considerando os valores orçados para Recursos Humanos, Aquisições e Serviços e considerando uma margem de erro de 20%, temos que o orçamento para a realização de todo o projeto é de  R$ 108852.62 (cento e oito mil oitocentos e cinquenta e dois mil reais e sessenta e dois centavos).</p>
+<p align="justify">Considerando os valores orçados para Recursos Humanos, Aquisições e Serviços e considerando uma margem de erro de 20%, temos que o orçamento para a realização de todo o projeto é de  R$ 107477.13 (cento e sete mil quatrocentos e setenta e sete reais e treze centavos).</p>
 
 <a name="Riscos Iniciais"></a>
 # 9. Riscos Iniciais
