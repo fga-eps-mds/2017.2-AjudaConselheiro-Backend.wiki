@@ -13,6 +13,7 @@ Data|Versão|Descrição|Autor
 04/09/2017|1.2|Revisão|Filipe Dias, Caio Azevedo, Gabriel Ziegler|
 14/09/2017|1.3|Revisão|Caio Azevedo, João Carlos Porto, Gabriel Ziegler, Amanda Pires|
 15/09/2017|1.3|Revisão|João Carlos Porto|
+26/09/2017|1.4|Refatoração do Diagrama de Classes|Filipe Dias|
 
 
 
@@ -149,7 +150,7 @@ Para o funcionamento da aplicação web, é necessário conexão com a internet 
 ## 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 * 5.1.1 Classe
 
-![](https://conselhotcu.files.wordpress.com/2017/09/diagramaclasse2.png)
+![](https://conselhotcu.files.wordpress.com/2017/09/class.png?w=840)
 
 
 # 6. Visão de Processos
