@@ -15,6 +15,7 @@ Data|Versão|Descrição|Autor
 15/09/2017|1.3|Revisão|João Carlos Porto|
 26/09/2017|1.4|Refatoração do Diagrama de Classes|Filipe Dias|
 26/09/2017|1.5|Refatoração da Visão de processos|Amanda Pires|
+27/09/2017|1.6|Criação Diagrama de Pastas no Tópico 5.1.2|Thiago Ferreira|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -150,6 +151,10 @@ Para o funcionamento da aplicação web, é necessário conexão com a internet 
 * 5.1.1 Classe
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/class.png?w=840)
+
+* 5.1.2 Diagrama de Pastas
+
+![](https://i.imgur.com/UfxPGhq.png) 
 
 
 # 6. Visão de Processos
