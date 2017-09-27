@@ -11,6 +11,8 @@ Data|Versão|Descrição|Autor
 
 # 1. Objetivo do relatório de iterações
 
+O relatório de iteração do projeto AjudaConselheiro tem como objetivo apresentar quais foram as atividades realizadas em cada iteração. Todas essas atividades ocorreram tendo como metodologia o RUP.
+
 # 2. Plano das iterações
 
 ## 2.1 Iteração 1
