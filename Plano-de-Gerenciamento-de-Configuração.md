@@ -1,3 +1,69 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
+26/08/2017|1.0|Versão Inicial do Google Drive|Gabriel Viana|
+
+# Sumário
+
+1. [Introdução](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Configuração#1-introdução)
+2. [Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Configuração#2-gerenciamento-de-configuração-de-software)
+   * 2.1 [Organização e Responsabilidades]() 
+   * 2.2 [Ferramentas]()
+     * 2.2.1 [Travis CI]()
+     * 2.2.2 [Cobertura]()
+   * 2.3 [Ambiente]()
+     * 2.3.1 [Docker]()
+     * 2.3.2 [Atom]()
+
+3. [GitHub]()
+   * 3.1 [Branches]()
+   * 3.2 [Política de Commits]()
+   * 3.3 [Revisões e Pull Requests]()
+
+<a name="Introdução"></a>
+# 1. Introdução
+
+Este documento tem como objetivo específicar a gerencia de configuração do desenvolvimento da aplicação AjudaConselheiro. Serão documentados aqui as ferramentas, ambiente de desenvolvimento e políticas do repositório. 
+
+<a name="Gerenciamento de Configuração de Software"></a>
+# 2. Gerenciamento de Configuração de Software
+
+<a name="Organização e Responsabilidades"></a>
+## 2.1. Organização, Responsabilidades 
+A equipe de gerenciamento estará responsável por garantir que as ferramentas de gerenciamento de configuração serão aplicadas e que estão funcionando corretamente.
+<a name="Ferramentas"></a>
+## 2.2 Ferramentas
+
+<a name="Travis CI"></a>
+### 2.2.1 Travis CI
+
+Com o objetivo de assegurar que a construção do aplicativo está se dando de forma correta, optamos pela integração contínua do Travis, que analisa, após cada submissão ao repositório, a situação da aplicação como se a mesma estivesse em produção, indicando que a aplicação está sendo construída corretamente ou não.
+Travis é a integração contínua ideal à nossa aplicação, pois tem suporte ao Angular 4, está integrado ao Git e manda e-mails automáticos caso a construção do aplicativo sofra alguma alteração.
+
+
+<a name=""></a>
+### 2.2.2 Cobertura
+
+<a name="Ambiente"></a>
+## 2.3 Ambiente 
+
+<a name="Docker"></a>
+### 2.3.1 Docker
+
+Para que todos os membros da equipe de desenvolvimento possuíssem as mesmas configurações e versões de tecnologias, foi configurado o Docker para o Angular 4, onde ele instala previamente todas as versões indicadas, cria um container e roda esse container com as configurações indicadas.
+Foram utilizadas as seguintes configurações:
+
+<a name="Atom"></a>
+### 2.3.2 Atom
+
+Para manter um padrão no que diz respeito ao desenvolvimento de código, a opção escolhida foi o Atom, pois este possui integração com o Git no sentido de indicar o que foi adicionado, removido ou alterado do código, dando uma noção ao desenvolvedor o status do seu trabalho.
+Além disso, o Atom possui integração com o TSLint e ESLint, que auxiliam durante a produção do código em TypeScript, indicando possíveis funções e classes a serem utilizadas.
+Das configurações: 
+
+<a name="GitHub"></a>
+# 3. GitHub
+
+<a name="Branches"></a>
+##3.1 Branches
+Cada caso de uso será dividido em suas branches subsequêntes, tendo cada parte da equipe trabalhando em um desses subprodutos, cada branch será nomeada de acordo com o nome da funcionalidade principal que está sendo trabalhada.  
+
