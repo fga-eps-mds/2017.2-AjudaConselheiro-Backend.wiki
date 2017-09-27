@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 
 1. [Atividade de gerenciamento de partes interessadas](#um)
 2. [Registro das partes interessadas](#dois)
-3. [Engajamento atual das partes interessadas](#tres)
+3. [Engajamento das partes interessadas](#tres)
 4. [Grau influência-impacto](#quatro)
 
 <a name="um"></a>
