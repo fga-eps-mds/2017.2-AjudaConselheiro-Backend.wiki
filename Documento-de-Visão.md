@@ -10,7 +10,8 @@ Data|Versão|Descrição|Autor(es)
 23/08/2017|1.0|Correção do sumário e da seção 1.4. Elaboração da seção 1.5, 3.5.1, 3.5.2, 3.5.3|Filipe Dias, Caio Azevedo|
 24/08/2017|1.1|Ajustes na seção 3.1 e Desenvolvimento 2.2; Alteração 2.2 e Desenvolvimento 2.3; Desenvolvimento 3.6,3.7,3.8 e 4.2|João Carlos Porto; Amanda Pires; Gustavo Barbosa|
 24/08/2017|1.2|Edições|Filipe Dias|
-02/08/2017|1.3|Edições 2.0|Filipe Dias|
+02/09/2017|1.3|Edições 2.0|Filipe Dias|
+27/09/2017|1.4|Edições dos tópicos 3.1 e 8|Caio Azevdo|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Documento-de-Vis%C3%A3o#-1-introdu%C3%A7%C3%A3o-)
@@ -130,7 +131,7 @@ O primeiro tópico é a introdução, onde a finalidade do documento é descrita
 <h2> 3.1 Demográficos de Mercado </h2>
 <p align="justify">Segundo a Resolução/CD/FNDE no 38, de 16 de julho de 2009, a alimentação escolar é direito de todos os alunos da educação básica de escolas públicas brasileiras. Essa resolução está de acordo com a Constituição Federal, em seu art. 208, incisos IV e VII, que determina que ser dever do Estado promover recursos para também cumprir com esta finalidade e  atualmente os conselheiros não tem um método sofisticado para a correta realização desta resolução. </p>
 <p align="justify">Atualmente os CAE desempenham papéis de monitoramento e fiscalização da aplicação dos recursos, analisam relatórios de acompanhamento do PNAE e  prestações de contas, além de  comunicar possíveis irregularidades observadas. Tudo isso sem auxílio de tecnologias para desempenhar tais ações ou tirar quaisquer dúvidas durante suas atividades. </p>
-<p align="justify">Existem no mínimo cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil em todo o Brasil, que poderão usar nosso produto e por meio deste conseguir uma maior agilidade, suporte e organização no desempenho de suas atividades, tendo em vista que atualmente são utilizados de checklists em papel e muitas vezes não tem à mão toda a legislação e roteiros necessários para a executar seus trabalhos.</p>
+<p align="justify">Existe cerca de 7 conselheiros por município, totalizando aproximadamente 80 mil em todo o Brasil, que poderão usar nosso produto e por meio deste conseguir uma maior agilidade, suporte e organização no desempenho de suas atividades, tendo em vista que atualmente são utilizados de checklists em papel e muitas vezes não tem à mão toda a legislação e roteiros necessários para a executar seus trabalhos.</p>
 
 <h2> 3.2 Resumo da Parte Interessada: </h2>
 
@@ -286,9 +287,9 @@ As restrições encontradas são:
 <h2>8.1    Requisitos de Usabilidade</h2>
 <p align="justify">A interface do sistema deve ser organizada de forma que qualquer usuário, que tenha acesso a ele, possa usufruir facilmente de todas as suas funcionalidades, levando em consideração que esse contato com o sistema se dê de forma intuitiva, agradável e funcional.</p>
  
-<h2>8.2    Requisitos do Sistema</h2>
+<h2>8.2    Requisitos de Navegação</h2>
 <p align="justify">O usuário deverá, em seu ambiente de trabalho, ter um sistema operacional que possua suporte a um navegador. Para que dessa forma, juntamente com uma conexão à internet, o mesmo possa acessar o navegador e utilizar o software.</p>
  
 <h2>8.3    Requisitos de Desempenho</h2> 
-<p align="justify">O servidor deve ser capaz de operar mesmo com um tráfego intenso, tendo em vista que a quantidade contabilizada de possíveis usuários é cerca de 80 mil em todo o Brasil a utilizar o sistema.</p>
+<p align="justify">O software deve ser capaz de operar mesmo com um tráfego intenso e trabalhar com a otimização do tempo de execução de suas ações, como por exemplo o carregamento de páginas e funcionalidade de salvar informações, tendo em vista que a quantidade contabilizada de possíveis usuários é cerca de 80 mil em todo o Brasil.</p>
  
