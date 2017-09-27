@@ -19,9 +19,12 @@ Data|Versão|Descrição|Autor
 7. [Manter Controle Integrado de Mudanças](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#10-manter-controle-integrado-de-mudanças)
 
 <a name="Processo"></a>
-# 2. Processo
-![](https://image.ibb.co/bS6K15/Gerenciamento_de_Integra_o_v4.png)
-[Ampliar](https://image.ibb.co/bS6K15/Gerenciamento_de_Integra_o_v4.png)
+# 1. Processo
+![](https://image.ibb.co/fCVqPQ/Gerenciamento_de_Integra_o_v5.png)
+[Ampliar](https://image.ibb.co/fCVqPQ/Gerenciamento_de_Integra_o_v5.png)
+## 1.1 Sub-processo
+![](https://image.ibb.co/iFgrW5/Gerenciamento_de_Integra_o_sub.png)
+[Ampliar](https://image.ibb.co/iFgrW5/Gerenciamento_de_Integra_o_sub.png)
 <a name="Objetivo"></a>
 # 2. Objetivo
 Este documento tem como objetivo descrever alguns dos processos e interações do PMBOK, tais quais desenvolver o Termo de Abertura do Projeto, o Plano de Gerenciamento do Projeto e o Escopo Preliminar, orientando e gerenciando os mesmos.
