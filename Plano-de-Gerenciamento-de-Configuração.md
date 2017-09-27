@@ -30,7 +30,9 @@ Este documento tem como objetivo específicar a gerencia de configuração do de
 
 <a name="Organização e Responsabilidades"></a>
 ## 2.1. Organização, Responsabilidades 
+
 A equipe de gerenciamento estará responsável por garantir que as ferramentas de gerenciamento de configuração serão aplicadas e que estão funcionando corretamente.
+
 <a name="Ferramentas"></a>
 ## 2.2 Ferramentas
 
@@ -41,10 +43,6 @@ A equipe de gerenciamento estará responsável por garantir que as ferramentas d
 
 Com o objetivo de assegurar que a construção do aplicativo está se dando de forma correta, optamos pela integração contínua do Travis, que analisa, após cada submissão ao repositório, a situação da aplicação como se a mesma estivesse em produção, indicando que a aplicação está sendo construída corretamente ou não.
 Travis é a integração contínua ideal à nossa aplicação, pois tem suporte ao Angular 4, está integrado ao Git e manda e-mails automáticos caso a construção do aplicativo sofra alguma alteração.
-
-
-<a name=""></a>
-### 2.2.2 Cobertura
 
 <a name="Ambiente"></a>
 ## 2.3 Ambiente 
@@ -64,12 +62,30 @@ Foram utilizadas as seguintes configurações:
 
 Para manter um padrão no que diz respeito ao desenvolvimento de código, a opção escolhida foi o Atom, pois este possui integração com o Git no sentido de indicar o que foi adicionado, removido ou alterado do código, dando uma noção ao desenvolvedor o status do seu trabalho.
 Além disso, o Atom possui integração com o TSLint e ESLint, que auxiliam durante a produção do código em TypeScript, indicando possíveis funções e classes a serem utilizadas.
-Das configurações: 
 
 <a name="GitHub"></a>
 # 3. GitHub
 
-<a name="Branches"></a>
-##3.1 Branches
-Cada caso de uso será dividido em suas branches subsequêntes, tendo cada parte da equipe trabalhando em um desses subprodutos, cada branch será nomeada de acordo com o nome da funcionalidade principal que está sendo trabalhada.  
+<a name="Política de Branches"></a>
+## 3.1. Política de Branches
+A branch principal, onde o trabalho será direcionado à ela através de _Pull Requests_, será a _development_.
+Cada caso de uso será dividido em suas branches subsequêntes, tendo cada parte da equipe trabalhando em um desses subprodutos, cada branch será nomeada de acordo com o nome da funcionalidade principal que está sendo trabalhada. Os nomes das branches devem ser na lingua inglesa.
 
+Exemplo: A branch _**Schedule**_ irá trabalhar com tudo relacionado ao **_agendamento_**
+
+<a name="Política de Commits"></a>
+## 3.2. Política de Commits
+Os commits deveram possuir mensagem em língua inglesa, devendo informar a grandeza do trabalho executado antes do nome do commit.
+
+Exemplo. **Minor: Validating user entrys.**
+
+<a name="Pull Requests"></a>
+## 3.2. Pull Requests
+A cada funcionalidade finalizada pela equipe de desenvolvimento, será executado um _Pull Request_. Para a revisão técnica, será utilizada a metodologia do CSI- Colaborative Software Inspection (Inspeção Colaborativa de Software em tradução livre), desenvolvida por Mashayekhi, na Universidade de Minessota em 1993. Por se tratar de uma metodologia antiga, porém muito adaptável ao Pull Request do GitHub, ela será utilizada para formalizar nossas revisões sobre do código.
+O CSI define quatro etapas principais:
+* Iniciar inspeção: Onde o Pull Request será solicitado
+* Preparar a inspeção: Aqui, alguém da gerência definirá os papeis dos revisores e responsáveis pelo trabalho a ser inspecionado
+* Conduzir a inspeção: O código será analisado
+* Pós inspeção: O resultado será informado no Pull Request, sendo este aprovado ou não. Caso não aprovado, serão comentadas as solicitações de mudança no código.
+
+Também como critério de aprovação, o Travis CI irá informar se a construção do aplicativo está normal, ou se existe algum problema. Apenas construções bem sucedidas serão aprovadas e então diluídas à branch _development_
