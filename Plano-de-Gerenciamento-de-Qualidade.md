@@ -204,6 +204,9 @@ Utilização do PDCA para melhoria de processos
 <a name="Responsáveis"></a>
 # 8. Responsáveis
 
+![](https://imgur.com/JYiaQMI.png)
+
+![](https://imgur.com/Kx09Qh7.png)
 
 <a name="referencias"></a>
 # 9. Referências Bibliográficas
