@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 27/09/2017|0.2|Preenchimento do documento|Stefania Bezerra|
 
-Sumário
+## Sumário
 1. [Objetivo do plano das iterações](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Planos-das-Itera%C3%A7%C3%B5es#1-objetivo-do-plano-das-itera%C3%A7%C3%B5es)
 2. [Plano das iterações](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Planos-das-Itera%C3%A7%C3%B5es#2-plano-das-itera%C3%A7%C3%B5es)
     * 2.1 [Iterações](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Planos-das-Itera%C3%A7%C3%B5es#21-itera%C3%A7%C3%B5es)
