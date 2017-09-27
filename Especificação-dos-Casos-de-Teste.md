@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 19/09/2017|0.2|Inserção dos primeiros casos de teste|Filipe Dias|
 19/09/2017|1.0|Finalização dos casos de teste|Filipe Dias|
+27/09/2017|1.1|Edição dos casos de teste de Manter Agendamento|Caio Azevedo|
 
 ## Sumário
 * [UC 01 - Manter Conselheiro](#uc-01---manter-conselheiro)
@@ -99,10 +100,10 @@ Nome.
 Esse caso de teste tem o objetivo de verificar se a marcação de um agendamento foi realizado com sucesso no sistema.
 
 * Pré-Condições:
-O usuário deve ter conexão à internet e acesso ao site. Tal deve clicar na opção de Agendamento e preencher os campos requeridos de forma válida.
+O usuário deve ter conexão à internet e acesso ao site, além de ter efetuado o login no sistema. Para realizar um agendamento deve-se clicar na opção de Criar Agendamento e preencher os campos requeridos de forma válida.
 
 * Pós-Condições:
-O usuário terá acesso aos botões de editar o agendamento marcado, deletá-lo e consultá-lo.
+O usuário terá acesso a uma tabela do agendamento criado anteriormente, juntamente com os botões de editar e deletar.
 
 * Dados Necessários:
 Data, hora, participantes, local.
@@ -112,64 +113,65 @@ Data, hora, participantes, local.
 Esse caso de teste tem como objetivo averiguar se houve falha na marcação de um agendamento no sistema.
 
 * Pré-Condições:
-O usuário deve ter conexão à internet e acesso ao site. Tal deve clicar na opção de Agendamento e preencher os campos requeridos de forma inválida ou deixar de preencher algum dos campos.
+O usuário deve ter conexão à internet e acesso ao site, além de ter efetuado o login no sistema. Ele deve clicar na opção de Agendamento e preencher os campos requeridos de forma inválida ou deixar de preencher algum dos campos.
 
 * Pós-Condições:
-O sistema indicará qual(is) campo(s) inválido(s) devem ser corrigidos, mantendo o usuário na mesma página.
+O sistema indicará qual(is) campo(s) inválido(s) devem ser corrigidos, mantendo o usuário na mesma página até que a correção do erro seja efetuada.
 
 * Dados Necessários:
 Data, hora, participantes, local.
 
 ## TC 03 - Alterar o agendamento
 * Descrição:
-Esse caso de teste tem como objetivo averiguar se a alteração dos dados de um agendamento foi realizada com sucesso.
+Esse caso de teste tem como objetivo verificar se a alteração dos dados de um agendamento foi realizada com sucesso.
 
 * Pré-Condições:
-O usuário deve ter conexão à internet, acesso ao site e estar logado em sua conta. Tal deve clicar na opção de editar agendamento e preencher os campos requeridos de forma válida.
+O usuário deve ter conexão à internet, acesso ao site, além de ter efetuado o login no sistema. O mesmo deve clicar na opção de editar agendamento e preencher os campos requeridos de forma válida.
 
 * Pós-Condições:
-Os dados de um agendamento são atualizados e o usuário será redirecionado para o seu perfil.
+Os dados de um agendamento são atualizados e o usuário será redirecionado para a página de consulta de agendamentos.
 
 * Dados Necessários:
 Data, hora, participantes, local.
 
 ## TC 04 - Falha na alteração do agendamento
 Descrição:
-Esse caso de teste tem como objetivo averiguar se houve falha na alteração de dados de um agendamento no sistema.
+Esse caso de teste tem como objetivo verificar se ocorreu alguma falha na alteração de dados de um agendamento no sistema.
 
 * Pré-Condições:
-O usuário deve ter conexão à internet, acesso ao site e estar logado em sua conta. Tal deve clicar na opção de editar agendamento e preencher os campos requeridos de forma inválida ou deixar de preencher algum dos campos.
+O usuário deve ter conexão à internet, acesso ao site e estar logado em sua conta. Feito isto ele deve clicar na opção de editar agendamento e preencher os campos requeridos de forma inválida ou deixar de preencher algum dos campos.
+
 * Pós-Condições:
-O sistema indicará qual(is) campo(s) inválido(s) devem ser corrigidos, mantendo o usuário na mesma página.
+O sistema indicará qual(is) campo(s) inválido(s) devem ser corrigidos, mantendo o usuário na mesma página até que a correção do erro seja efetuada.
 
 * Dados Necessários:
 Data, hora, participantes, local.
 
 ## TC 05 - Deletar agendamento
 * Descrição:
-Esse caso de teste tem como objetivo averiguar se a exclusão de um agendamento foi feita com sucesso.
+Esse caso de teste tem como objetivo verificar se a exclusão de um agendamento foi efetuada com sucesso.
 
 * Pré-Condições:
-O usuário deve ter conexão à internet, acesso ao site e estar logado em sua conta.  Tal deve clicar na opção de editar agendamento e em seguida na opção de excluí-lo. 
+O usuário deve ter conexão à internet, acesso ao site e estar logado em sua conta. O mesmo deve clicar na opção de excluí-lo na página de conulta de agendamento. 
 
 * Pós-Condições:
-O sistema informará que o agendamento foi deletado com sucesso e redirecionará o usuário para a página inicial.
+O sistema informará que o agendamento foi deletado com sucesso e redirecionará o usuário para a página de consulta de agendamentos.
 
 * Dados Necessários:
-Data,local.
+Nenhum dado é necessário para a exclusão do agendamento.
 
 ## TC 06 - Falha ao deletar agendamento
 Descrição:
-Esse caso de teste tem como objetivo averiguar se houve falha na exclusão de um agendamento.
+Esse caso de teste tem como objetivo fazer a verificação de possível falha na exclusão de um agendamento.
 
 * Pré-Condições:
-O usuário deve ter conexão à internet, acesso ao site e estar logado em sua conta.  Tal clicará na opção de editar agendamento e em seguida na opção de excluí-lo e haverá uma falha no processo de exclusão.
+O usuário deve ter conexão à internet, acesso ao site e estar logado em sua conta. Ele deve clicar na opção de excluí-lo na página de conulta de agendamento e haverá uma falha no processo de exclusão.
 
 * Pós-Condições:
 O sistema informará que não foi possível deletar o agendamento redirecionará o usuário para a página de dados do agendamento.
 
 * Dados Necessários:
-Data, local.
+Nenhum dado é necessário para a exclusão do agendamento.
 
 # UC 03 - Manter Checklist
 ## TC 01 - Preencher Checklist
