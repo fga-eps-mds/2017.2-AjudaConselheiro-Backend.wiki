@@ -73,6 +73,10 @@ De acordo com o PMBok 5ª Edição (Página 252), foram escolhidas algumas ferra
 
 O processo de qualidade escolhido pelo grupo será o PDCA - Plan, Do, Check, Act. 
 
+![](https://imgur.com/14f1hBI.png)
+
+![](https://imgur.com/2Iig6Bw.png)
+
 Esse ciclo será utilizado durante todo o processo de execução do projeto e o seu principal objetivo é a melhoria contínua do processo de desenvolvimento. Os resultados serão comparados frequentemente com as baselines de artefatos e as métricas definidas para se obter um código de qualidade.
 
 <a name="Qualidade dos artefatos"></a>
@@ -174,6 +178,8 @@ e) Introduzir um padrão de primitivas de medição
 f) Normalizar os requisitos de qualidade
 
 g) Apresentar um guia prático de uso de normas com exemplos
+
+![](https://imgur.com/Ea2axs3.png)
 
 ## Benchmarking
 Benchmarking é uma técnica que envolve a comparação de práticas e foram executadas ou planejadas em outros projetos com o projeto atual. Com isso, são identificadas ideias e melhorias que poderiam ser aplicadas no projeto, fornecendo uma base ao planejamento do projeto.
