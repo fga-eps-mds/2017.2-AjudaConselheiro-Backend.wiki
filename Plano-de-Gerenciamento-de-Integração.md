@@ -19,8 +19,8 @@ Data|Versão|Descrição|Autor
 
 <a name="Processo"></a>
 # 2. Processo
-![](https://image.ibb.co/mCovYk/Gerenciamento_de_Integra_o_v3.png)
-[Ampliar](https://image.ibb.co/mCovYk/Gerenciamento_de_Integra_o_v3.png)
+![](https://image.ibb.co/bS6K15/Gerenciamento_de_Integra_o_v4.png)
+[Ampliar](https://image.ibb.co/bS6K15/Gerenciamento_de_Integra_o_v4.png)
 <a name="Objetivo"></a>
 # 2. Objetivo
 Este documento tem como objetivo descrever alguns dos processos e interações do PMBOK, tais quais desenvolver o Termo de Abertura do Projeto, o Plano de Gerenciamento do Projeto e o Escopo Preliminar, orientando e gerenciando os mesmos.
