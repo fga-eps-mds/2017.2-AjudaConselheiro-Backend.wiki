@@ -4,4 +4,4 @@ Data|Versão|Descrição|Autor
 
 (Em construção ...)
 
-As tabelas podem ser acessadas (AQUI)[https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing] .
+As tabelas podem ser acessadas [AQUI](https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing) .
