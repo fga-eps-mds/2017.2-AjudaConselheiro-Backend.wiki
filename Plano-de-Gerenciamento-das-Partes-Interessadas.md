@@ -92,14 +92,38 @@ Tipo|Informações|Formato|Frequência|
 |Saída|Andamento do projeto/disciplina e feedbacks|Reuniões|Quando solicitado|
 
 <a name="tres"></a>
-# 3. Engajamento atual das partes interessadas
+# 3. Engajamento das partes interessadas
+
+## 3.1 Engajamento (21/08)
+
+|Parte Interessada|Não Informado|Resistente|Neutro|Dá apoio|Lidera|
+|---|---|---|---|---|---|
+|Equipe de gerência de projeto|||||A-D|
+|Equipe de desenvolvimento de software|||||A-D|
+|Secretaria de Controle Externo da Educação (TCU)|||||A-D|
+|Conselho de Alimentação Escolar (CAE)|A|||D||
+|Carla Rocha||||A-D||
+|Monitores e outros avaliadores||||A-D||
+
+## 3.2 Engajamento (11/09)
+
+|Parte Interessada|Não Informado|Resistente|Neutro|Dá apoio|Lidera|
+|---|---|---|---|---|---|
+|Equipe de gerência de projeto|||||A-D|
+|Equipe de desenvolvimento de software|||||A-D|
+|Secretaria de Controle Externo da Educação (TCU)|||||A-D|
+|Conselho de Alimentação Escolar (CAE)|||A|D||
+|Carla Rocha||||A-D||
+|Monitores e outros avaliadores||||A-D||
+
+## 3.2 Engajamento (27/09)
 
 |Parte Interessada|Não Informado|Resistente|Neutro|Dá apoio|Lidera|
 |---|---|---|---|---|---|
 |Equipe de gerência de projeto|||||A-D|
 |Equipe de desenvolvimento de software|||||A-D|
 |Secretaria de Controle Externo da Educação (TCU)||||A|D|
-|Conselho de Alimentação Escolar (CAE)|A|||D||
+|Conselho de Alimentação Escolar (CAE)||||A-D||
 |Carla Rocha||||A-D||
 |Monitores e outros avaliadores||||A-D||
 
