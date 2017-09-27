@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefânia Bezerra|
 19/09/2017|0.2|Estrutura do documento, Processo de qualidade|Stefânia Bezerra|
 20/09/2017|0.3|Estrutura; Metodologia; Outras ferramentas|Matheus Oliveira|
-27/09/2017|0.4|Finalilzação do documento|Matheus Oliveira, Stefânia Bezerra|
+27/09/2017|0.4|Finalização do documento|Matheus Oliveira, Stefânia Bezerra|
 
 # Sumário
 1. [Introdução](#intro)
@@ -148,19 +148,65 @@ Importante notar que a equipe de desenvolvimento varia de acordo com a metodolog
 <a name="iso25000"></a>
 ## 5.2 Série ISO 25000 - SQuaRE
 
+A definição da arquitetura de normas SQuaRE teve início em 1999 e vem orientando a revisão das normas já publicadas pela ISO, bem como a criação de novas normas que atendem aos requisitos do mercado e a evolução da Engenharia de Software, é umas das normas mais importantes a respeito de caracterização e medição de qualidade de produto de software.
+
+Ela é a reformulação das normas ISO/IEC 9126 (Características de qualidade de software)
+
+O objetivo geral é melhorar e unificar os três principais processos pertinentes a qualidade de software:
+- especificação de requisitos
+- medições de qualidade
+- avaliação
+
+### A norma SQuaRE
+
+A  norma SQuaRE foi construída com base nas seguintes premissas:
+
+a) Unir as normas ISO/IEC 9126 e ISO/IEC 1498 em uma única estrutura de normas
+
+b) Introduzir uma nova organização de normas
+
+c) Apresentar um novo modelo de referência geral e qualidade
+
+d) Padronizar guias de qualidade detalhados 
+
+e) Introduzir um padrão de primitivas de medição
+
+f) Normalizar os requisitos de qualidade
+
+g) Apresentar um guia prático de uso de normas com exemplos
+
+## Benchmarking
+Benchmarking é uma técnica que envolve a comparação de práticas e foram executadas ou planejadas em outros projetos com o projeto atual. Com isso, são identificadas ideias e melhorias que poderiam ser aplicadas no projeto, fornecendo uma base ao planejamento do projeto.
+
+Para este projeto, foram analisados dois grupos de GPP do semestre 1/2017, EscolaX e PlataformaJogosUnB. Por meio da análise da equipe de GPP nas práticas realizadas pelo grupo, foi possível estimar quais dessas seriam adequadas à realidade do projeto atual.
+
+Dessas práticas, algumas se mostraram úteis em serem aplicadas:
+Utilização do paradigma GQM para a atividade de medição e análise
+Utilização do PDCA para melhoria de processos
+
+
 <a name="Monitoramento e Controle"></a>
 # 6. Monitoramento e Controle
 
 <a name="Periodicidade"></a>
 # 7. Periodicidade
+É possível dividir a periodicidade do monitoramento e controle do gerenciamento de qualidade em duas grandes fases, que caracterizam a matéria. São elas:
+
+  - Até Release 1: Durante essa fase do projeto, no qual é utilizada a metodologia RUP, as atividades de monitoramento e controle irão ser realizadas uma vez caso não exista necessidade de correção (Fluxos alternativos).
+  - Após Release 1: Durante essa fase do projeto, onde será utilizada metodologias ágeis, as atividades de monitoramento e controle irão ocorrer várias vezes durante essa fase. No caso, uma vez por semana, ao final de cada sprint.
 
 <a name="Responsáveis"></a>
 # 8. Responsáveis
 
-<a name="Release 1"></a>
-# 9. Release 1
 
 <a name="referencias"></a>
 # 9. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 * BASILI, ROMBACH. Goal Question Metric Paradigm. Encyclopedia of Software Engineering - 2 Volume Set, 1994.
+* http://www.venki.com.br/blog/o-que-e-ciclo-pdca/
+* http://www.blogdaqualidade.com.br/o-que-e-pdca/
+* https://maisqual.squoring.com/wiki/index.php/ISO/IEC_SQuaRE 
+* Software engineering — Software product Quality Requirements and Evaluation (SQuaRE) — Guide to SQuaRE, ISO/IEC, 2005
+* https://angular.io/guide/testing
+* https://docs.codeclimate.com/docs/eslint
+* https://docs.codeclimate.com/docs/tslint
