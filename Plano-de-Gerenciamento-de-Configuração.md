@@ -37,6 +37,8 @@ A equipe de gerenciamento estará responsável por garantir que as ferramentas d
 <a name="Travis CI"></a>
 ### 2.2.1 Travis CI
 
+<div align="center"><img src ="https://travis-ci.org/images/logos/TravisCI-Mascot-1.png" /></div>
+
 Com o objetivo de assegurar que a construção do aplicativo está se dando de forma correta, optamos pela integração contínua do Travis, que analisa, após cada submissão ao repositório, a situação da aplicação como se a mesma estivesse em produção, indicando que a aplicação está sendo construída corretamente ou não.
 Travis é a integração contínua ideal à nossa aplicação, pois tem suporte ao Angular 4, está integrado ao Git e manda e-mails automáticos caso a construção do aplicativo sofra alguma alteração.
 
@@ -50,11 +52,15 @@ Travis é a integração contínua ideal à nossa aplicação, pois tem suporte 
 <a name="Docker"></a>
 ### 2.3.1 Docker
 
+<p align="center"><img src ="https://www.docker.com/sites/default/files/horizontal_large.png" /></p>
+
 Para que todos os membros da equipe de desenvolvimento possuíssem as mesmas configurações e versões de tecnologias, foi configurado o Docker para o Angular 4, onde ele instala previamente todas as versões indicadas, cria um container e roda esse container com as configurações indicadas.
 Foram utilizadas as seguintes configurações:
 
 <a name="Atom"></a>
 ### 2.3.2 Atom
+
+<p align="center"><img src ="http://nextflow.in.th/wp-content/uploads/Atom-Editor-IO-Banner.png" /></p>
 
 Para manter um padrão no que diz respeito ao desenvolvimento de código, a opção escolhida foi o Atom, pois este possui integração com o Git no sentido de indicar o que foi adicionado, removido ou alterado do código, dando uma noção ao desenvolvedor o status do seu trabalho.
 Além disso, o Atom possui integração com o TSLint e ESLint, que auxiliam durante a produção do código em TypeScript, indicando possíveis funções e classes a serem utilizadas.
