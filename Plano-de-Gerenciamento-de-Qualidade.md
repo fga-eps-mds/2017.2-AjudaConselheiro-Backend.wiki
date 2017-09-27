@@ -3,22 +3,33 @@ Data|Versão|Descrição|Autor
 17/08/2017|0.1|Criação do documento|Stefânia Bezerra|
 19/09/2017|0.2|Estrutura do documento, Processo de qualidade|Stefânia Bezerra|
 20/09/2017|0.3|Estrutura; Metodologia; Outras ferramentas|Matheus Oliveira|
-
+27/09/2017|0.4|Finalilzação do documento|Matheus Oliveira, Stefânia Bezerra|
 
 # Sumário
 1. [Introdução](#intro)
 2. [Metodologia](#metodologia)
+    - 2.1 [Planejar o gerenciamento da qualidade]()
+    - 2.2 [Realizar a garantia da qualidade]()
+    - 2.3 [Realizar o controle da qualidade]()
+
 3. [Processos de Qualidade]()
    * 3.1 [Qualidade dos artefatos]()
    * 3.2 [Qualidade do código]()
-4. [Custo da Qualidade]()
-5. [Outras Ferramentas]()
+4. [Ferramentas Técnicas]()
+   - Visão geral
+
+5. [Ferramentas da metodologia]()
    * 5.1 [GQM](#GQM)
+      - 5.1.1 [Objetivos]()	
+      - 5.1.2 [Questões]()
+      - 5.1.3 [Métricas]()
+
    * 5.2 [Série ISO 25000 - SQuaRE]()
+   * 5.3 [Benchmarking]()
 6. [Monitoramento e Controle]()
-7. [Periodicidade]()
-8. [Responsáveis]()
-9. [Release 1]()
+   * 6.1 [Periodicidade]()
+   * 6.2 [Responsáveis]()
+
 10. [Referências Bibliográficas]()
 
 <a name="intro"></a>
@@ -67,14 +78,18 @@ Esse ciclo será utilizado durante todo o processo de execução do projeto e o 
 <a name="Qualidade dos artefatos"></a>
 ## 3.1 Qualidade dos artefatos
 
+![](https://imgur.com/ilotMMt.png)
+
 <a name="Qualidade do código"></a>
 ## 3.2. Qualidade do código
 
-<a name="Custo da Qualidade"></a>
-# 4. Custo da Qualidade
+![](https://imgur.com/Q7HEpTd.png)
 
-<a name="outras-ferramentas"></a>
-# 5. Outras ferramentas
+4. Ferramentas Técnicas
+   - Visão geral
+
+<a name="Ferramentas da metodologia "></a>
+# 5. Ferramentas da metodologia 
 
 <a name="GQM"></a>
 ## 5.1 GQM
@@ -88,6 +103,46 @@ Definindo o paradigma, é possível separar em três níveis, cada um relacionad
 * **Nível Conceitual (Objetivo):** Um objetivo pode ser definido a um objeto, por diversos motivos e diferentes pontos de vista. Esses objetos podem ser produtos, processos e recursos.
 * **Nível Operacional (Questão):** Esse nível utiliza um conjunto de questões para caracterizar uma conquista ou um objetivo em específico. As questões tentam caracterizar o objeto de medição definido no nível anterior, com respeito à questão de qualidade.
 * **Nível Quantitativo (Métrica):** Um conjunto de dados é associado com cada questão, de forma a responder a questão de forma quantitativa. Esses dados podem ser objetivos ou subjetivos.
+
+![](https://imgur.com/a8Nt8nZ.png)
+
+- 5.1.1 Objetivos
+   - Template Objetivo
+	
+|Analisar|Objetivo da medição
+|----|----------
+|Com o propósito de|Conhecer, entender, melhorar ou controlar o objeto
+|Com respeito a|Foco da qualidade do objeto que será medido
+|Do ponto de vista de|Pessoa que deseja a avaliação
+|No contexto de|Ambiente no qual se deseja realizar a medição
+
+   - Objetivo 1
+
+|Analisar|Qualidade do código
+|----|----------
+|Com o propósito de|Melhorar
+|Com respeito a|Qualidade interna do software
+|Do ponto de vista de|Equipe de GPP
+|No contexto de|Projeto “Ajuda Conselheiro”
+
+   - Objetivo 2
+
+|Analisar|Equipe de desenvolvimento
+|----|----------
+|Com o propósito de|Conhecer
+|Com respeito a|Dedicação, produtividade e conhecimento da equipe
+|Do ponto de vista de|Equipe de GPP
+|No contexto de|Projeto “Ajuda Conselheiro”
+
+Importante notar que a equipe de desenvolvimento varia de acordo com a metodologia que está sendo usada. Até a R1, utilizando a metodologia RUP, a equipe de desenvolvimento é a equipe de MDS. A partir da R2, a equipe de desenvolvimento serão as equipes de GPP e MDS.
+
+- 5.1.2 Questões
+  - Quais questões se deseja responder?
+  - Derivar de cada objetivo as perguntas que devem ser respondidas para determinar se os objetivos foram atingidos.
+
+- Abstraction Sheets
+
+- 5.1.3 Métricas
 
 
 <a name="iso25000"></a>
