@@ -18,7 +18,6 @@
   - [Relatório dos Custos](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos)
   - [Relatório de Desempenho](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-de-Desempenho)
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-de-Qualidade)
-  - [Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-de-Qualidade)
   - [Acompanhamento das métricas](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Acompanhamento-das-m%C3%A9tricas)
 * [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
   - [Planejamento de Treinamento](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Planejamento-de-Treinamento)
