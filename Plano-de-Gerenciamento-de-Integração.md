@@ -9,9 +9,9 @@ Data|Versão|Descrição|Autor
 3. [Referências](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#3-referências)
 4. [Inicialização](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#4-inicialização)
 
-	4.1. [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#4.1-termo-de-abertura)
+	* 4.1. [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#4.1-termo-de-abertura)
 
-	4.2. [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#4.2-plano-de-gerenciamento-de-projeto)
+	* 4.2. [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#4.2-plano-de-gerenciamento-de-projeto)
 
 5. [Orientar e Gerenciar](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#8-orientar-e-gerenciar)
 6. [Monitorar](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#9-monitorar)
@@ -52,8 +52,22 @@ O Plano de Gerenciamento de Projeto irá documentar os ciclos de vida do projeto
 <a name="Orientar e Gerenciar"></a>
 # 5. Orientar e Gerenciar
 
+A equipe de gerenciamento ficou responsável por orientar e gerenciar todo o trabalho, a partir disso, os trabalhos executados por toda a equipe seriam iniciados. A orientação e gerenciamento engloba toda a questão de fornecer conhecimento à equipe, prover integração entre os membros, e traçar o caminho a ser seguido.
+A partir disso, os trabalhos começaram a ser executados.
+
 <a name="Monitorar"></a>
 # 6. Monitorar
 
+A partir dos planos de gerenciamento o trabalho da equipe será monitorado para garantir que está de acordo com o previsto. Dentro do monitoramento devem ser plotadas as necessidades de mudança, para que se mantenha posteriormente o controle, seguindo a modelagem.
+
 <a name="Manter Controle Integrado de Mudanças"></a>
 # 7. Manter Controle Integrado de Mudanças
+As mudanças necessárias que forem notadas durante o monitoramento, deveram ser informadas à todos os envolvidos, o que traz as ramificações mostradas na modelagem de processo para que ações sejam tomadas.
+
+Existem mudanças?
+* Sim.
+
+    Então a equipe deve ser comunicada e aplicar as mudanças levantadas pelo monitoramento.
+* Não.
+
+    Então o processo segue para a próxima etapa.
