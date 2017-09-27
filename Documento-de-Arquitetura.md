@@ -14,8 +14,7 @@ Data|Versão|Descrição|Autor
 14/09/2017|1.3|Revisão|Caio Azevedo, João Carlos Porto, Gabriel Ziegler, Amanda Pires|
 15/09/2017|1.3|Revisão|João Carlos Porto|
 26/09/2017|1.4|Refatoração do Diagrama de Classes|Filipe Dias|
-
-
+26/09/2017|1.5|Refatoração da Visão de processos|Amanda Pires|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -155,7 +154,7 @@ Para o funcionamento da aplicação web, é necessário conexão com a internet 
 
 # 6. Visão de Processos
 
-![](https://conselhotcu.files.wordpress.com/2017/09/processo.png)
+![](https://conselhotcu.files.wordpress.com/2017/09/untitled-diagram.png)
 
 # 7. Visão de Implementação
 <p align="justify">O Angular usa o conceito de Single Pages Applications (SPA) o qual, diferente das aplicações antigas que uma nova requisição ao servidor era feita sempre que uma página era solicitada, no SPA as aplicações ficam inteiramente contidas no browser que não precisam fazer requisições de novas páginas no servidor.</p>
