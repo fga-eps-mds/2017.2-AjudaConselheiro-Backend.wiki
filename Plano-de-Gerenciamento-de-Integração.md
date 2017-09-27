@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 17/08/2017|0.1|Criação do documento|Stefania Bezerra|
 19/08/2017|1.0|Versão Inicial do Google Drive|Gabriel Viana|
+27/08/2017|1.1|Finalização|Gabriel Viana|
 
 # Sumário
 1. [Processo](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#1-Processo)
