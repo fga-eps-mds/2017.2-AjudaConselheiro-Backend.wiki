@@ -32,6 +32,11 @@ Os indicadores referentes a iteração 1 encontram-se na linha amarela em destaq
 
 ## 3. Iteração 2
 ### 3.1. Descrição
+**Inicio: 28/08/2017**
+**Termino: 10/09/2017**
+
+<p align="justify">A iteração 2 teve como objetivo a elaboração de planos que auxiliassem no bom desenvolvimento do projeto, a prototipação, a configuração de ambiente e ao refinamento de atividades realizadas nas iterações anteriores</p>
+
 ### 3.2.Indicadores de Custo
 
 Os indicadores referentes a iteração 2 encontram-se na linha amarela em destaque na tabela abaixo.
