@@ -34,8 +34,19 @@ Para interpretarmos o gráfico abaixo devemos levar em consideração as seguint
 
 <p align="justify">A Variação de Prazo (vermelho) leva em consideração o Valor Agregado e o Custo Real. Logo, com esses dados é possível abstrair que a partir da Interação 1 as atividades começaram a sofrer atrasos cada vez maiores. Entretanto, esse indicativo pode não está refletindo corretamente os atrasos nas interações, pois o valor agregado é ligado diretamente ao Custo Planejado onde foi verificado uma estimativa de horas por atividade muito excedente em relação ao real para a conclusão das atividades.</p>
 
-<a href="https://imgur.com/iFGA5Py"><img src="https://i.imgur.com/iFGA5Py.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/iFGA5Py"><img src="https://i.imgur.com/iFGA5Py.png" title="VC vs. VP" /></a>
 
 ## Indice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)
+
+Para interpretarmos o gráfico abaixo devemos levar em consideração as seguintes informações:
+<ul>
+<li>IDC > 1	Custo mais baixo que o planejado</li>
+<li>IDC < 1	Custo mais alto que o planejado</li>
+<li>IDC = 1	Custo conforme planejado</li>
+<li>IDP > 1	Adiantado</li>
+<li>IDP < 1	Atrasado</li>
+<li>IDP = 1	No prazo</li>
+</ul>
+
 
 <a href="https://imgur.com/sTT22qH"><img src="https://i.imgur.com/sTT22qH.png" title="source: imgur.com" /></a>
