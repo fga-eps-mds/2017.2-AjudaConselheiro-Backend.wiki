@@ -2,6 +2,8 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 08/09/2017|0.1|Criação do documento|Stefania Bezerra|
 27/08/2017| 0.2| Iniciando transferência dos dados do Drive para a wiki- tabelas e gráficos| Iolane Andrade|
+
+
 (Em construção ...)
 
 As tabelas podem ser acessadas [AQUI](https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing) .
