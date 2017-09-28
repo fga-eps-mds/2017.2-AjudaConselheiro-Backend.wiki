@@ -9,6 +9,8 @@ Data|Versão|Descrição|Autor
 As tabelas podem ser acessadas [AQUI](https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing) .
 ## Valor Agregado 
 
+O Valor Agregado leva em consideração o tempo e o custo planejado e o tempo e custo do que realmente foi realizado e a porcentagem de completude das atividades. Na tabelas abaixo estão os valores referentes ao projeto Ajuda Conselheiro, no período de 07/08/2017 à 27/09/2017. As tabelas também podem ser acessadas via [Google Drive.]((https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing)
+
 <a href="https://imgur.com/6zUpLyG"><img src="https://i.imgur.com/6zUpLyG.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/DktBzNm"><img src="https://i.imgur.com/DktBzNm.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/TejDVbd"><img src="https://i.imgur.com/TejDVbd.png" title="source: imgur.com" /></a>
