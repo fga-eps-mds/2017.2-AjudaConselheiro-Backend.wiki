@@ -3,14 +3,14 @@ Data|Versão|Descrição|Autor
 08/09/2017|0.1|Criação do documento|Stefania Bezerra|
 27/08/2017| 0.2| Iniciando transferência dos dados do Drive para a wiki- tabelas e gráficos| Iolane Andrade|
 
-[Valor Agregado](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#valor-agregado)
+##Sumário
 
-[Variação de Custos(VC) vs. Variação de Prazo(VPr)](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#2-varia%C3%A7%C3%A3o-de-custosvc-vs-varia%C3%A7%C3%A3o-de-prazovpr)
+[1. Valor Agregado](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#valor-agregado)
 
-[Indice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)]()
-(Em construção ...)
+[2. Variação de Custos(VC) vs. Variação de Prazo(VPr)](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#2-varia%C3%A7%C3%A3o-de-custosvc-vs-varia%C3%A7%C3%A3o-de-prazovpr)
 
-As tabelas podem ser acessadas [AQUI](https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing) .
+[3. Indice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#3-%C3%8Dndice-de-desempenho-de-custo-idc-vs-indice-de-desempenho-de-prazosidp)
+
 ## 1. Valor Agregado 
 
 <p align="justify">O Valor Agregado leva em consideração o tempo e o custo planejado, o tempo e custo do que realmente foi realizado e a porcentagem de completude das atividades. Na tabelas abaixo estão os valores referentes ao projeto Ajuda Conselheiro, no período de 07/08/2017 à 27/09/2017. As tabelas também podem ser acessadas via <a href="https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing">Google Drive.</a> </p>
