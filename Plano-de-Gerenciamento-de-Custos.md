@@ -75,9 +75,9 @@ VC = 0|Custo conforme planejado|
 
 Resultado|Interpretação do Resultado
 -----|------
-VP > 0|Adiantado|
-VP < 0|Atrasado|
-VP = 0|No prazo|
+VPr > 0|Adiantado|
+VPr < 0|Atrasado|
+VPr = 0|No prazo|
 
 ### 3.4. Índice de Desempenho de Custos
 
