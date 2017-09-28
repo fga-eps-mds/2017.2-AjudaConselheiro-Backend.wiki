@@ -6,6 +6,10 @@ As tabelas de indicadores de custo podem ser acessadas em tamanho maior [AQUI](h
 
 ## 1. Iteração 0
 ### 1.1. Descrição
+**Inicio: 07/08/2017**
+**Termino: 12/08/2017**
+
+<p align="justify">A iteração 0 teve como objetivo apresentar a equipe, iniciar o plano de treinamentos, o orçamento e um versão inicial do cronograma.</p>
 ### 1.2. Indicadores de Custo
 
 <a href="https://imgur.com/oBeHdST"><img src="https://i.imgur.com/oBeHdST.png" title="source: imgur.com" /></a>
