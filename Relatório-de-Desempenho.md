@@ -6,7 +6,9 @@ As tabelas de indicadores de custo podem ser acessadas em tamanho maior [AQUI](h
 
 ## 1. Iteração 0
 ### 1.1. Descrição
+
 **Inicio: 07/08/2017**
+
 **Termino: 12/08/2017**
 
 <p align="justify">A iteração 0 teve como objetivo apresentar a equipe, iniciar o plano de treinamentos, o orçamento e um versão inicial do cronograma.</p>
@@ -19,7 +21,9 @@ Os indicadores referentes a iteração 0 encontram-se na linha amarela em destaq
 
 ## 2. Iteração 1
 ### 2.1. Descrição
+
 **Inicio: 14/08/2017**
+
 **Termino: 26/08/2017**
 
 <p align="justify">A iteração 1 teve como objetivo iniciar os treinamentos necessários para a realização do projeto, a elicitação de requisitos, o Termo de Abertura do Projeto e inicio do Documento de Visão do projeto.</p>
@@ -32,7 +36,9 @@ Os indicadores referentes a iteração 1 encontram-se na linha amarela em destaq
 
 ## 3. Iteração 2
 ### 3.1. Descrição
+
 **Inicio: 28/08/2017**
+
 **Termino: 10/09/2017**
 
 <p align="justify">A iteração 2 teve como objetivo a elaboração de planos que auxiliassem no bom desenvolvimento do projeto, a prototipação, a configuração de ambiente e ao refinamento de atividades realizadas nas iterações anteriores</p>
