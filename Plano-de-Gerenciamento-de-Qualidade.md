@@ -110,7 +110,7 @@ Definindo o paradigma, é possível separar em três níveis, cada um relacionad
 
 ![](https://imgur.com/a8Nt8nZ.png)
 
-- 5.1.1 Objetivos
+### 5.1.1 Objetivos
    - Template Objetivo
 	
 |Analisar|Objetivo da medição
@@ -140,14 +140,525 @@ Definindo o paradigma, é possível separar em três níveis, cada um relacionad
 
 Importante notar que a equipe de desenvolvimento varia de acordo com a metodologia que está sendo usada. Até a R1, utilizando a metodologia RUP, a equipe de desenvolvimento é a equipe de MDS. A partir da R2, a equipe de desenvolvimento serão as equipes de GPP e MDS.
 
-- 5.1.2 Questões
-  - Quais questões se deseja responder?
-  - Derivar de cada objetivo as perguntas que devem ser respondidas para determinar se os objetivos foram atingidos.
-
+### 5.1.2 Questões
 - Abstraction Sheets
 
-- 5.1.3 Métricas
+#### AB.1
+<table>
+  <tr>
+    <th>Foco na Qualidade</th>
+    <th>Fatores de Variação</th>
+  </tr>
+  <tr>
+    <td>
+		<p align="center">Q.1.1 - Qual a cobertura de teste do código? </p>
+		<p align="center">Q.1.2 - Qual a complexidade do código?</p>
+		<p align="center">Q.1.3 - Qual o nível de adequação do código às boas práticas?</p>
+    </td>
+    <td>
+	<p align="center">Falta de conhecimento das equipes em relação às boas práticas das tecnologias utilizadas;</p>
+	<p align="center">Falta de conhecimento técnico das equipes em relação às tecnologias utilizadas;</p>
+	<p align="center">Falta de motivação para superar as dificuldades técnicas que o projeto apresenta.</p>
+    </td>
+  </tr>
+  <tr>
+    <td><p align="center"><b>Hipóteses de <i>baseline</i></b></p></td>
+    <td><p align="center"><b>Impacto nas hipóteses de <i>baseline</i></b></p></td>
+  </tr>
+  <tr>
+    <td>
+		<p align="center">Q.1.1 - 30% de cobertura de código, até a primeira entrega.</p>
+		<p align="center">Q.1.2 - O pior arquivo no momento, “user.service..ts”, está com o índice igual a 20. </p>
+		<p align="center">Q.1.3 - O pior arquivo no momento, “user-edit.component.ts”, está com o índice igual a 0,06. </p>
+	</td>
+    <td>
+		<p align="center">Código com ausência de testes;</p>
+		<p align="center">Código complexo e de difícil manutenção ou entendimento;</p>
+		<p align="center">A falta de conhecimento técnico e boas práticas podem afetar todas as questões Q1.* levantadas.</p>
+	</td>
+  </tr>
+</table>
 
+#### AB.2
+
+<table>
+  <tr>
+    <th>Foco na Qualidade</th>
+    <th>Fatores de Variação</th>
+  </tr>
+  <tr>
+    <td>
+		<p align="center">Q.2.1 - Qual o tempo médio dedicado por semana ao projeto?</p>
+		<p align="center">Q.2.2 - Qual é o nível de conhecimento da equipe?</p>
+		<p align="center">Q.2.3 - Qual é o nível de motivação médio da equipe por semana?</p>
+    </td>
+    <td>
+		<p align="center">Falta de conhecimento das tecnologias utilizadas no projeto;</p>
+		<p align="center">Problemas pessoais;</p>
+		<p align="center">Problemas internos ao grupo, como organização pessoal ou organização do grupo;</p>
+		<p align="center">Dedicação de membros à outras matérias sendo cursadas no semestre;</p>
+		<p align="center">Redução da frequência de aprendizado das tecnologias e técnicas necessárias.</p>
+	</td>
+  </tr>
+  <tr>
+    <td><p align="center"><b>Hipóteses de <i>baseline</i></b></p></td>
+    <td><p align="center"><b>Impacto nas hipóteses de <i>baseline</i></b></p></td>
+  </tr>
+  <tr>
+    <td>
+		<p align="center">Q.2.1 - 12 horas trabalhadas semanalmente</p>
+		<p align="center">Q.2.2 - 2, em uma escala de 1 a 5, por tecnologia, sendo:
+			<ul>
+				<li>1  - Muito Pouco</li>
+				<li>2 - Pouco</li>
+				<li>3 - Conhece</li>
+				<li>4 - Conhece Bem</li>
+				<li>5 - Domina a tecnologia</li>
+			</ul>
+		</p>
+		<p align="center">Q.2.3 - 2, em uma escala de 1 a 5</p>
+	</td>
+    <td>
+		<p align="center">Redução no aprendizado dos conhecimentos necessários;</p>
+		<p align="center">A dedicação à outras matérias pode acabar levando a não priorização do projeto pelos membros da equipe;</p>
+	</td>
+  </tr>
+</table>
+
+### 5.1.3 Métricas
+
+#### _Template_ de rastreabilidade das métricas
+* Objetivo OX - Onde X é o número do objetivo
+* Questão Q.X.Y - Onde X é o número do objetivo e Y é o número da questão relacionada com esse objetivo X.
+* Métrica M.X.Y.Z - Onde X é o número do objetivo, Y é o número da questão e Z é o número da métrica relacionada com a questão Y.
+
+#### Objetivo O1 - Questão Q.1.1 - Métrica M.1.1.1
+
+<table>
+  <tr>
+    <th><b>Objetivo da medição</b></th>
+    <th>Garantir que o software tenha a menor quantidade possível de erros e que ele esteja adequado aos critérios da matéria.</th>
+  </tr>
+  <tr>
+    <td><b>Fórmula de obtenção</b></td>
+    <td>
+		<p align="justify">CT = QCT / QCTE, onde:
+			<ul>
+				<li>CT é a Cobertura de testes.</li>
+				<li>QCT é a quantidade de casos de testes.</li>
+				<li>QCTE é a quantidade de casos de teste executáveis.</li>
+			</ul>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Escala da medição</b></td>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <td><b>Coleta</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Periodicidade ou Evento:</b><br>
+			<ul>
+				<li>Até R1: No final da interação</li>
+				<li>Até R2: A cada Sprint Review</li>
+			</ul>
+			<b>Procedimentos:</b> Avaliação é calculada pela ferramenta e então apresentada<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Análise</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Procedimentos:</b> O dado retornado pela ferramenta é uma porcentagem dos testes realizados no projeto.<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Meta</b></td>
+    <td>A meta para o projeto é o máximo de cobertura possível, no caso, 100% de cobertura de testes.</td>
+  </tr>
+  <tr>
+    <td><b>Tolerância</b></td>
+    <td>
+	Até a Release 1: >= 30%<br>
+	Até a Relase 2: >= 90%<br>
+</td>
+  </tr>
+  <tr>
+    <td><b>Classificação ISO Série 25000</b></td>
+    <td>
+		Dimensão: Qualidade do Produto<br>
+		Característica : Testabilidade<br>
+	</td>
+  </tr>
+</table>
+
+#### Objetivo O1 - Questão Q.1.2 - Métrica M.1.2.1
+
+<table>
+  <tr>
+    <th><b>Objetivo da medição</b></th>
+    <th>Identificar regiões de elevada complexidade no código a fim de corrigi-las e tratá-las.
+</th>
+  </tr>
+  <tr>
+    <td><b>Fórmula de obtenção</b></td>
+    <td>
+		<p align="justify">A ferramenta CODEBEAT fornece o resultado ao utilizar sua própria lógica de cálculo.<br>
+			<br>C = NCB <br><br>
+			Onde:<br>
+			<ul>
+				<li>C = Complexidade do arquivo</li>
+				<li>NCB = Número inteiro dado pelo CODEBEAT</li>
+			</ul>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Escala da medição</b></td>
+    <td>Absoluta</td>
+  </tr>
+  <tr>
+    <td><b>Coleta</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Periodicidade ou Evento:</b><br>
+			<ul>
+				<li>Até R1: No final da interação</li>
+				<li>Até R2: A cada Sprint Review</li>
+			</ul>
+			<b>Procedimentos:</b> Avaliação é calculada pela ferramenta e então apresentada<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Análise</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Procedimentos:</b>  O dado retornado pela ferramenta é verificado com os índices da seção de tolerância.<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Meta</b></td>
+    <td>Manter o nível da complexidade do código < 60</td>
+  </tr>
+  <tr>
+    <td><b>Tolerância</b></td>
+    <td>
+		<p align="justify">
+			Na documentação do CODEBEAT, a métrica possui certos limites que ativam as categorias de erro para o arquivo. Os limites foram adaptados para o projeto.
+		</p>
+		<ul>
+			<li>De 0 a 60: Dentro da tolerância. O Código está provavelmente bom.</li>
+			<li>Entre 61 e 150 (INFO): Tolerável. O código pode ser simplificado utilizando técnicas de programação e refatoração.</li>
+			<li>Entre 150 e 250 (WARNING): Pouco tolerável. O código deve passar por técnicas de refatoração para redução da complexidade.</li>
+			<li>Maior que 250 (ERROR - CRITICAL): Intolerável. O código deve passar por técnicas de refatoração para redução da complexidade.</li>
+		</ul>
+		<a href="https://hub.codebeat.co/docs/namespace-level-metrics">Mais informações - CODEBEAT</a>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Classificação ISO Série 25000</b></td>
+    <td>
+		Dimensão: Qualidade do Produto<br>
+		Característica : Manutenibilidade.<br>
+	</td>
+  </tr>
+</table>
+
+#### Objetivo O1 - Questão Q.1.3 - Métrica M.1.3.1
+
+<table>
+  <tr>
+    <th><b>Objetivo da medição</b></th>
+    <th>Verificar se o código produzido está de acordo com as boas práticas propostas pela comunidade da tecnologia.
+</th>
+  </tr>
+  <tr>
+    <td><b>Fórmula de obtenção</b></td>
+    <td>
+		<p align="justify">
+			<br>I = NI / LC<br><br>
+			Onde:<br>
+			<ul>
+				<li>I = Índice obtido pelo cálculo</li>
+				<li>NI = Número de issues apresentadas pela ferramenta CODEBEAT</li>
+				<li>LC = Linhas de código, apresentadas pela ferramenta</li>
+			</ul>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Escala da medição</b></td>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <td><b>Coleta</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Periodicidade ou Evento:</b><br>
+			<ul>
+				<li>Até R1: No final da interação</li>
+				<li>Até R2: A cada Sprint Review</li>
+			</ul>
+			<b>Procedimentos:</b> Avaliação das variávels é calculada pela ferramenta, o cálculo é feito manualmente e então apresentada<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Análise</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Procedimentos:</b>  O dado retornado pela verificado com os índices da seção de tolerância.<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Meta</b></td>
+    <td>O índice igual a 0, seria o ideal.</td>
+  </tr>
+  <tr>
+    <td><b>Tolerância</b></td>
+    <td>
+		<ul>
+			<li>>= 0,3: Intolerável. O código precisa ser corrigido aplicando-se boas práticas.</li>
+			<li>< 0,3: Tolerável.</li></ul>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Classificação ISO Série 25000</b></td>
+    <td>
+		Dimensão: Qualidade do Produto<br>
+		Característica : Manutenibilidade.<br>
+	</td>
+  </tr>
+</table>
+
+#### Objetivo O2 - Questão Q.2.1 - Métrica M.2.1.1
+
+<table>
+  <tr>
+    <th><b>Objetivo da medição</b></th>
+    <th>Identificar se a equipe, de forma geral, está se dedicando ao projeto em relação às horas trabalhadas.
+</th>
+  </tr>
+  <tr>
+    <td><b>Fórmula de obtenção</b></td>
+    <td>
+		<p align="justify">
+			<br>T = (THT / NM)<br><br>
+			Onde:<br>
+			<ul>
+				<li>T = Tempo médio de dedicação (h)</li>
+				<li>THT = Total de horas trabalhadas; no caso, referente a um período selecionado pela equipe que está fazendo a medição (h)</li>
+				<li>NM = Número de membros; que contribuíram para o THT (Inteiro)</li>
+			</ul>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Escala da medição</b></td>
+    <td>Absoluta</td>
+  </tr>
+  <tr>
+    <td><b>Coleta</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Periodicidade ou Evento:</b><br>
+			<ul>
+				<li>Até R1: No final da interação</li>
+				<li>Até R2: A cada Sprint Review</li>
+			</ul>
+			<b>Procedimentos:</b> As variáveis são coletadas da “Tabela de horas trabalhadas”<br>
+			<b>Armazenamento:</b> Tabela de horas trabalhadas<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Análise</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Procedimentos:</b>  As variáveis são colocadas na fórmula de obtenção e a análise é feita.<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Meta</b></td>
+    <td>> 12 horas trabalhadas, por período de medição.</td>
+  </tr>
+  <tr>
+    <td><b>Tolerância</b></td>
+    <td>
+		<ul>
+			<li>< 6 horas: Intolerável. Necessário tomar atitudes urgentemente para melhorar a produtividade da equipe.</li>
+			<li>Entre 6 e 10: Pouco tolerável. Necessário atitudes para melhorar o índice de produtividade.</li></ul>
+			<li>Entre 10 e 12: Tolerável. Se possível ou necessário, tomar atitudes para melhorar a produtividade.</li></ul>
+			<li>> 12: Tolerável. O projeto, provavelmente, está progredindo corretamente.</li></ul>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Classificação ISO Série 25000</b></td>
+    <td>
+		Não se aplica
+	</td>
+  </tr>
+</table>
+
+#### Objetivo O2 - Questão Q.2.2 - Métrica M.2.2.1
+
+<table>
+  <tr>
+    <th><b>Objetivo da medição</b></th>
+    <th>Conhecer o nível de alinhamento, das tecnologias utilizadas, entre os membros da equipe.
+</th>
+  </tr>
+  <tr>
+    <td><b>Fórmula de obtenção</b></td>
+    <td>
+		<p align="justify">
+			<br>C = SC / NM<br><br>
+			Onde:<br>
+			<ul>
+				<li>C = Nível de alinhamento de conhecimento. É indicado pelo valor inteiro de SC/NM e então aplicado na escala de conhecimento utilizada.</li>
+				<li>SC = Soma dos níveis de conhecimento da tecnologia.</li>
+				<li>NM = Número de membros</li>
+			</ul>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Escala da medição</b></td>
+    <td>Ordinal</td>
+  </tr>
+  <tr>
+    <td><b>Coleta</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Periodicidade ou Evento:</b><br>
+			<ul>
+				<li>Até R1: No final da interação</li>
+				<li>Até R2: A cada Sprint Review</li>
+			</ul>
+			<b>Procedimentos:</b> Os dados são coletados a partir de uma tabela de conhecimentos.<br>
+			<b>Armazenamento:</b> Quadro de conhecimentos.<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Análise</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Procedimentos:</b>Os dados são calculados e comparados com a seção de tolerância definida abaixo.<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Meta</b></td>
+    <td>Nível >= 4, da tecnologia analisada</td>
+  </tr>
+  <tr>
+    <td><b>Tolerância</b></td>
+    <td>
+		<ul>
+			<li><= 2: Intolerável. Necessário aplicar mais estudos.</li>
+			<li>3: Tolerável. Mesmo assim, necessário aplicar mais estudos.</li>
+			<li>>= 4: Tolerável. Os conhecimentos estão, provavelmente, alinhados com as necessidades do projeto.</li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Classificação ISO Série 25000</b></td>
+    <td>
+		Não se aplica
+	</td>
+  </tr>
+</table>
+
+#### Objetivo O2 - Questão Q.2.3 - Métrica M.2.3.1
+
+<table>
+  <tr>
+    <th><b>Objetivo da medição</b></th>
+    <th>Conhecer a motivação de cada um dos membros da equipe.
+</th>
+  </tr>
+  <tr>
+    <td><b>Fórmula de obtenção</b></td>
+    <td>
+		<p align="justify">
+			<br>M = SM / NDbr><br>
+			Onde:<br>
+			<ul>
+				<li>M = Motivação, valor inteiro da divisão, seguindo a escala definida no quadro.</li>
+				<li>SM = Soma dos valores de motivação</li>
+				<li>ND = Número de dados, para cada membro, no intervalo definido.</li>
+			</ul>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Escala da medição</b></td>
+    <td>Ordinal</td>
+  </tr>
+  <tr>
+    <td><b>Coleta</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Periodicidade ou Evento:</b><br>
+			<ul>
+				<li>Até R1: No final da interação</li>
+				<li>Até R2: A cada Sprint Review</li>
+			</ul>
+			<b>Procedimentos:</b> Definido um intervalo de tempo, os dados de cada membro entre esse intervalo são coletados para análise, dado uma tabela.<br>
+			<b>Armazenamento:</b> Quadro de sentimentos.<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Análise</b></td>
+    <td>
+		<p align="justify">
+			<b>Responsável:</b> Equipe de GPP.<br>
+			<b>Procedimentos:</b>Os dados são calculados e comparados com a seção de tolerância definida abaixo.<br>
+		</p>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Meta</b></td>
+    <td>Nível >= 4, para cada membro</td>
+  </tr>
+  <tr>
+    <td><b>Tolerância</b></td>
+    <td>
+		<ul>
+			<li><= 2: Intolerável. Necessário buscar formas de melhorar a motivação do membro em questão.</li>
+			<li>3: Tolerável. Mesmo assim, se possível, buscar formas de melhorar a motivação do membro.</li>
+			<li>>= 4: Tolerável. O membro está, provavelmente, motivado com o projeto.</li>
+			</ul>
+	</td>
+  </tr>
+  <tr>
+    <td><b>Classificação ISO Série 25000</b></td>
+    <td>
+		Não se aplica
+	</td>
+  </tr>
+</table>
 
 <a name="iso25000"></a>
 ## 5.2 Série ISO 25000 - SQuaRE
