@@ -723,9 +723,85 @@ Utilização do PDCA para melhoria de processos
 <a name="Responsáveis"></a>
 # 8. Responsáveis
 
-![](https://imgur.com/JYiaQMI.png)
+## Qualidade dos Documentos
 
-![](https://imgur.com/Kx09Qh7.png)
+<table>
+  <tr>
+    <th>Atividade</th>
+    <th>Responsável</th>
+  </tr>
+  <tr>
+    <td>Produção da documentação</td>
+    <td>Todos os membros do grupo</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Revisão da documentação</td>
+    <td>GPP</td>
+  </tr>
+  <tr>
+    <td>Coaches</td>
+  </tr>
+  <tr>
+    <td>Correção da documentação</td>
+    <td>Membros responsáveis pelo documento produzido</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Propor melhorias</td>
+    <td>Todos os membros do grupo</td>
+  </tr>
+  <tr>
+    <td>Coaches</td>
+  </tr>
+  <tr>
+    <td>Professora</td>
+  </tr>
+</table>
+
+## Qualidade do Código
+
+<table>
+  <tr>
+    <th>Atividade</th>
+    <th>Responsável</th>
+  </tr>
+  <tr>
+    <td rowspan="2">Coletar dados</td>
+    <td>Matheus de Oliveira</td>
+  </tr>
+  <tr>
+    <td>Stefânia Bezerra</td>
+  </tr>
+  <tr>
+    <td>Interpretação dos dados coletados</td>
+    <td>Matheus de Oliveira</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Stefânia Bezerra</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Analisar resultados das medições</td>
+    <td>Iolane Andrade</td>
+  </tr>
+  <tr>
+    <td>Thiago Félix</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Revisão de código</td>
+    <td>Thiago Félix</td>
+  </tr>
+  <tr>
+    <td>Gabriel Viana</td>
+  </tr>
+  <tr>
+    <td>Refatoração do código</td>
+    <td>Membros que desenvolveram</td>
+  </tr>
+  <tr>
+    <td>Propor melhorias</td>
+    <td>Todos os membros da equipe</td>
+  </tr>
+</table>
 
 <a name="referencias"></a>
 # 9. Referências Bibliográficas
