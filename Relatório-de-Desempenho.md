@@ -17,6 +17,11 @@ As tabelas de indicadores de custo podem ser acessadas em tamanho maior [AQUI](h
 
 ## 2. Iteração 1
 ### 2.1. Descrição
+**Inicio: 14/08/2017**
+**Termino: 26/08/2017**
+
+<p align="justify">A iteração 1 teve como objetivo iniciar os treinamentos necessários para a realização do projeto, a elicitação de requisitos, o Termo de Abertura do Projeto e inicio do Documento de Visão do projeto.</p>
+
 ### 2.2.Indicadores de Custo
 <a href="https://imgur.com/ayqjUoW"><img src="https://i.imgur.com/ayqjUoW.png" title="source: imgur.com" /></a>
 
