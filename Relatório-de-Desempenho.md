@@ -13,6 +13,8 @@ As tabelas de indicadores de custo podem ser acessadas em tamanho maior [AQUI](h
 
 ### 1.2. Indicadores de Custo
 
+Os indicadores referentes a iteração 0 encontram-se na linha amarela em destaque na tabela abaixo.
+
 <a href="https://imgur.com/oBeHdST"><img src="https://i.imgur.com/oBeHdST.png" title="source: imgur.com" /></a>
 
 ## 2. Iteração 1
@@ -23,14 +25,23 @@ As tabelas de indicadores de custo podem ser acessadas em tamanho maior [AQUI](h
 <p align="justify">A iteração 1 teve como objetivo iniciar os treinamentos necessários para a realização do projeto, a elicitação de requisitos, o Termo de Abertura do Projeto e inicio do Documento de Visão do projeto.</p>
 
 ### 2.2.Indicadores de Custo
+
+Os indicadores referentes a iteração 1 encontram-se na linha amarela em destaque na tabela abaixo.
+
 <a href="https://imgur.com/ayqjUoW"><img src="https://i.imgur.com/ayqjUoW.png" title="source: imgur.com" /></a>
 
 ## 3. Iteração 2
 ### 3.1. Descrição
 ### 3.2.Indicadores de Custo
+
+Os indicadores referentes a iteração 2 encontram-se na linha amarela em destaque na tabela abaixo.
+
 <a href="https://imgur.com/SlAp7rj"><img src="https://i.imgur.com/SlAp7rj.png" title="source: imgur.com" /></a>
 
 ## 4. Iteração 3
 ### 4.1. Descrição
 ### 4.2.Indicadores de Custo
+
+Os indicadores referentes a iteração 3 encontram-se na linha amarela em destaque na tabela abaixo.
+
 <a href="https://imgur.com/C4zw801"><img src="https://i.imgur.com/C4zw801.png" title="source: imgur.com" /></a>
