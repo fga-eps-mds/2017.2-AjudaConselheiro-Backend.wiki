@@ -3,11 +3,13 @@ Data|Versão|Descrição|Autor
 08/09/2017|0.1|Criação do documento|Stefania Bezerra|
 27/08/2017| 0.2| Iniciando transferência dos dados do Drive para a wiki- tabelas e gráficos| Iolane Andrade|
 
-
+[Valor Agregado](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#valor-agregado)
+[Variação de Custos(VC) vs. Variação de Prazo(VPr)]()
+[Indice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)]()
 (Em construção ...)
 
 As tabelas podem ser acessadas [AQUI](https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing) .
-## Valor Agregado 
+## 1. Valor Agregado 
 
 <p align="justify">O Valor Agregado leva em consideração o tempo e o custo planejado, o tempo e custo do que realmente foi realizado e a porcentagem de completude das atividades. Na tabelas abaixo estão os valores referentes ao projeto Ajuda Conselheiro, no período de 07/08/2017 à 27/09/2017. As tabelas também podem ser acessadas via <a href="https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing">Google Drive.</a> </p>
 
@@ -20,7 +22,7 @@ As tabelas podem ser acessadas [AQUI](https://docs.google.com/spreadsheets/d/1Of
 
 <a href="https://imgur.com/BLzJX9E"><img src="https://i.imgur.com/BLzJX9E.png" title="source: imgur.com" /></a>
 
-## Variação de Custos(VC) vs. Variação de Prazo(VPr)
+## 2. Variação de Custos(VC) vs. Variação de Prazo(VPr)
 
 Para interpretarmos o gráfico abaixo devemos levar em consideração as seguintes informações:
 <ul>
@@ -36,7 +38,7 @@ Para interpretarmos o gráfico abaixo devemos levar em consideração as seguint
 
 <a href="https://imgur.com/iFGA5Py"><img src="https://i.imgur.com/iFGA5Py.png" title="VC vs. VP" /></a>
 
-## Indice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)
+## 3. Índice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)
 
 Para interpretarmos o gráfico abaixo devemos levar em consideração as seguintes informações:
 <ul>
