@@ -89,8 +89,16 @@ Esse ciclo será utilizado durante todo o processo de execução do projeto e o 
 
 ![](https://imgur.com/Q7HEpTd.png)
 
-4. Ferramentas Técnicas
-   - Visão geral
+# 4. Ferramentas Técnicas
+## Visão geral
+
+Logo|Nome|Descrição
+:--------:|:--------:|:--------:
+![](https://upload.wikimedia.org/wikipedia/en/thumb/2/22/Logo_jasmine.svg/1200px-Logo_jasmine.svg.png)|Jasmine|É um framework de testes JS que possui a maioria das ferramentas necessárias para executar os testes no navegador.
+![](https://avatars3.githubusercontent.com/u/3284117?v=4&s=400)|Karma|É um executor de testes, ideal para testes unitários.
+![](https://camo.githubusercontent.com/92dfff4f8e1aea77b8c44732e074a15ffea4b194/68747470733a2f2f692e7974696d672e636f6d2f692f626e314f674765692d4456376153526f5f48614169772f6d71312e6a70673f763d3466386632636339)|Angular Testing Utilities|Permite controlar a aplicação dentro de um ambiente isolado do Angular. Além disso, possui módulos que facilitam a criação dos testes.
+![](https://2.bp.blogspot.com/-w7oeP1geosE/V82a740bTbI/AAAAAAAAAu4/-zJxZsmmH6garbdmUplX0n5Yz5zDsvcVQCLcB/s1600/tslint.png)|TSLint|Semelhante ao ESLint, porém com o foco no TypeScript. Por meio deste, são verificadas _issues_ nos arquivos do código, referenciando questões que não estão adequadas aos padrões descritos pela ferramenta. O CODEBEAT o TSLint como um dos seus drivers.
+![](https://pbs.twimg.com/profile_images/692315368602337280/_suDHMfV.png)|CODEBEAT|É uma ferramenta para análise estática do código e coleta de métricas com base nos drivers utilizados e nas métricas obtidas. A escolha da ferramenta foi devido ao suporte nativo de Typescript.
 
 <a name="Ferramentas da metodologia "></a>
 # 5. Ferramentas da metodologia 
