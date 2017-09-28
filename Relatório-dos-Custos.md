@@ -52,3 +52,4 @@ Para interpretarmos o gráfico abaixo devemos levar em consideração as seguint
 <p align="justify">Ao interpretarmos os dados presentes indicam de uma maneira geral, as Iterações apresentaram o IDC com custo mais baixo que o planejado e IDP com prazos sempre adiantados.</p>
 
 <a href="https://imgur.com/sTT22qH"><img src="https://i.imgur.com/sTT22qH.png" title="source: imgur.com" /></a>
+
