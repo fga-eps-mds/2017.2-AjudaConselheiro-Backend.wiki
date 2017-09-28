@@ -122,3 +122,5 @@ MONTES, E. Gerenciamento do valor agregado. Escritório de Projetos.
 Disponivel em: <https://escritoriodeprojetos.com.br/gerenciamento-do-valor-agregado> acesso em setembro de 2017
 
 CRUZ, Fábio. Scrum e PMBOK: unidos no gerenciamento de projetos. 1a. Ed. Rio de Janeiro: Brasport, 2013.
+
+Teoria da prática: <https://teoriadapratica.org/2014/06/02/valoragregado/>
