@@ -20,6 +20,19 @@ As tabelas podem ser acessadas [AQUI](https://docs.google.com/spreadsheets/d/1Of
 <a href="https://imgur.com/BLzJX9E"><img src="https://i.imgur.com/BLzJX9E.png" title="source: imgur.com" /></a>
 
 ## Variação de Custos(VC) vs. Variação de Prazo(VPr)
+
+Para interpretarmos o gráfico abaixo devemos levar em consideração as seguintes informações:
+<ul>
+<li>VC > 0	Custo mais baixo que o planejado </li>
+<li>VC < 0	Custo mais alto que o planejado</li>
+<li>VC = 0	Custo conforme planejado</li>
+<li>VPr > 0	Adiantado</li>
+<li>VPr < 0	Atrasado</li>
+<li>VPr = 0	No prazo</li>
+</ul>
+
+<p align="justify">A Variação de Prazo (vermelho) leva em consideração o Valor Agregado e o Custo Real. Logo, com esses dados é possível abstrair que a partir da Interação 1 as atividades começaram a sofrer atrasos cada vez maiores. Entretanto, esse indicativo pode não está refletindo corretamente os atrasos nas interações, pois o valor agregado é ligado diretamente ao Custo Planejado onde foi verificado uma estimativa de horas por atividade muito excedente em relação ao real para a conclusão das atividades.</p>
+
 <a href="https://imgur.com/iFGA5Py"><img src="https://i.imgur.com/iFGA5Py.png" title="source: imgur.com" /></a>
 
 ## Indice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)
