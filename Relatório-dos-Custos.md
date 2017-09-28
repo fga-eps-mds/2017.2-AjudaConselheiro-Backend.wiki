@@ -5,3 +5,17 @@ Data|Versão|Descrição|Autor
 (Em construção ...)
 
 As tabelas podem ser acessadas [AQUI](https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing) .
+## Valor Agregado 
+
+<a href="https://imgur.com/6zUpLyG"><img src="https://i.imgur.com/6zUpLyG.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/DktBzNm"><img src="https://i.imgur.com/DktBzNm.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/TejDVbd"><img src="https://i.imgur.com/TejDVbd.png" title="source: imgur.com" /></a>
+
+<a href="https://imgur.com/BLzJX9E"><img src="https://i.imgur.com/BLzJX9E.png" title="source: imgur.com" /></a>
+
+## Variação de Custos(VC) vs. Variação de Prazo(VPr)
+<a href="https://imgur.com/iFGA5Py"><img src="https://i.imgur.com/iFGA5Py.png" title="source: imgur.com" /></a>
+
+## Indice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)
+
+<a href="https://imgur.com/sTT22qH"><img src="https://i.imgur.com/sTT22qH.png" title="source: imgur.com" /></a>
