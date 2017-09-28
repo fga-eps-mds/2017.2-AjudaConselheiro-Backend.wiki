@@ -3,12 +3,10 @@ Data|Versão|Descrição|Autor
 08/09/2017|0.1|Criação do documento|Stefania Bezerra|
 27/08/2017| 0.2| Iniciando transferência dos dados do Drive para a wiki- tabelas e gráficos| Iolane Andrade|
 
-##Sumário
+## Sumário
 
 [1. Valor Agregado](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#valor-agregado)
-
 [2. Variação de Custos(VC) vs. Variação de Prazo(VPr)](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#2-varia%C3%A7%C3%A3o-de-custosvc-vs-varia%C3%A7%C3%A3o-de-prazovpr)
-
 [3. Indice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#3-%C3%8Dndice-de-desempenho-de-custo-idc-vs-indice-de-desempenho-de-prazosidp)
 
 ## 1. Valor Agregado 
