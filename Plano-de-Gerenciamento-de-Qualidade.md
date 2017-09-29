@@ -44,14 +44,6 @@ Este documento, então, faz parte da metodologia escolhida para realizar a gerê
 
 A metodologia que será aplicada no projeto possui como base os processos de gerenciamento de qualidade do projeto que estão descritos no PMBoK 5ª Edição. De forma geral, os processos utilizados são:
 
-## **Planejar o gerenciamento da qualidade**
-Neste processo, são identificados requisitos e padrões de qualidade do projeto, além de documentação de como o projeto deverá demonstrar conformidade com os requisitos e padrões de qualidade definidos.
-De acordo com o PMBok 5ª Edição (Página 235), foram escolhidas algumas ferramentas que melhor se encaixam com o atual estado do projeto.
-
-**Ferramentas e técnicas:** Custo da qualidade (CDQ); Ferramentas de qualidade básicas (Diagramas de causa e efeito, fluxogramas, gráficos de controle); _Brainstorm_; Reuniões.
-
-**Saídas:** Plano de gerenciamento da qualidade; Plano de melhorias no processo; Métricas da qualidade.
-
 ## **Realizar a garantia da qualidade**
 Neste processo, são feitas verificações e validações para garantir o uso dos padrões de qualidade definidos, com base em resultados das medições feitas. Aqui também está incluído a melhoria contínua do processo, de forma a melhorar a qualidade em todos os processos. O foco deste processo está mais relacionado com os processos em si do que com os entregáveis.
 De acordo com o PMBok 5ª Edição (Página 245), foram escolhidas algumas ferramentas que melhor se encaixam com o atual estado do projeto.
