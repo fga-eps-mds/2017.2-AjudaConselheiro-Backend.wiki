@@ -51,6 +51,13 @@ Os indicadores referentes a iteração 2 encontram-se na linha amarela em destaq
 
 ## 4. Iteração 3
 ### 4.1. Descrição
+**Inicio: 11/09/2017**
+
+**Termino: 29/09/2017**
+
+<p align="justify">A iteração 3 teve como objetivo o controle das atividades, treinamentos adicionais, desenvolvimento,
+ testes.</p>
+
 ### 4.2.Indicadores de Custo
 
 Os indicadores referentes a iteração 3 encontram-se na linha amarela em destaque na tabela abaixo.
