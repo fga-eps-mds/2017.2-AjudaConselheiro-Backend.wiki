@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 
 ## 1. Valor Agregado 
 
-<p align="justify">O Valor Agregado leva em consideração o tempo e o custo planejado, o tempo e custo do que real e a porcentagem de completude das atividades. Nas tabelas abaixo estão os valores referentes ao projeto Ajuda Conselheiro, no período de 07/08/2017 à 29/09/2017. As tabelas também podem ser acessadas via <a href="https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing">Google Drive.</a> </p>
+<p align="justify">O Valor Agregado leva em consideração o tempo e o custo planejado, o tempo e custo do que real e a porcentagem de completude das atividades. Nas tabelas abaixo estão os valores referentes ao projeto Ajuda Conselheiro, no período de 07/08/2017 à 29/09/2017. As tabelas também podem ser acessadas via <a href="https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing">Google Drive.</a>  As atividades na cor laranja representam atividades coletivas entre MDS e GPP, as atividades na cor verde representam as tarefas de GPP, já as atividades em azul claro representam as tarefas de MDS.</p>
 
 <a href="https://imgur.com/xUnhq7X"><img src="https://i.imgur.com/xUnhq7X.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/ThLMSon"><img src="https://i.imgur.com/ThLMSon.png" title="source: imgur.com" /></a>
