@@ -43,6 +43,10 @@ Os indicadores referentes a iteração 1 encontram-se na linha amarela em destaq
 
 ### 2.3 Análise de Indicadores
 
+<p align="justify"> Para realizar a análise dos indicadores é necessário do <a href= "https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Custos#4-an%C3%A1lise-tempo-vs-or%C3%A7amento">Tempo vs. Orçamento</a> que verifica os resultados do <a href= "https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#3-%C3%8Dndice-de-desempenho-de-custo-idc-vs-indice-de-desempenho-de-prazosidp">IDC vs. IDP</a> e chegar a uma conclusão se a iteração foi classificada como "BOM", "RUIM" ou "São necessários mais dados".</p>
+<p align="justify"> A Iteração 1 foi classificada como "RUIM" pois as atividades estavam em atraso e o custo foi mais alto que o planejado. </p>
+
+
 <a href="https://imgur.com/MG7R6lt"><img src="https://i.imgur.com/MG7R6lt.png" title="source: imgur.com" /></a>
 
 ## 3. Iteração 2
@@ -62,6 +66,9 @@ Os indicadores referentes a iteração 2 encontram-se na linha amarela em destaq
 
 ### 3.3 Análise de Indicadores
 
+<p align="justify"> Para realizar a análise dos indicadores é necessário do <a href= "https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Custos#4-an%C3%A1lise-tempo-vs-or%C3%A7amento">Tempo vs. Orçamento</a> que verifica os resultados do <a href= "https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#3-%C3%8Dndice-de-desempenho-de-custo-idc-vs-indice-de-desempenho-de-prazosidp">IDC vs. IDP</a> e chegar a uma conclusão se a iteração foi classificada como "BOM", "RUIM" ou "São necessários mais dados".</p>
+<p align="justify"> A Iteração 2 foi classificada como "BOM" pois as atividades estavam no prazo e o custo foi conforme que o planejado. </p>
+
 <a href="https://imgur.com/bCWiM1l"><img src="https://i.imgur.com/bCWiM1l.png" title="source: imgur.com" /></a>
 
 ## 4. Iteração 3
@@ -80,5 +87,8 @@ Os indicadores referentes a iteração 3 encontram-se na linha amarela em destaq
 <a href="https://imgur.com/C4zw801"><img src="https://i.imgur.com/C4zw801.png" title="source: imgur.com" /></a>
 
 ### 4.3 Análise de Indicadores
+
+<p align="justify"> Para realizar a análise dos indicadores é necessário do <a href= "https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Custos#4-an%C3%A1lise-tempo-vs-or%C3%A7amento">Tempo vs. Orçamento</a> que verifica os resultados do <a href= "https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#3-%C3%8Dndice-de-desempenho-de-custo-idc-vs-indice-de-desempenho-de-prazosidp">IDC vs. IDP</a> e chegar a uma conclusão se a iteração foi classificada como "BOM", "RUIM" ou "São necessários mais dados".</p>
+<p align="justify"> A Iteração 3 foi classificada como "RUIM" pois as atividades estavam em atraso e o custo foi mais alto que o planejado. Os atrasos e débitos contribuíram fortemente para essa classificação</p>
 
 <a href="https://imgur.com/TYVAMHT"><img src="https://i.imgur.com/TYVAMHT.png" title="source: imgur.com" /></a>
