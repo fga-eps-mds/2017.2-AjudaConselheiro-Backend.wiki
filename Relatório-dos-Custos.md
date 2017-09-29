@@ -11,14 +11,13 @@ Data|Versão|Descrição|Autor
 
 ## 1. Valor Agregado 
 
-<p align="justify">O Valor Agregado leva em consideração o tempo e o custo planejado, o tempo e custo do que realmente foi realizado e a porcentagem de completude das atividades. Na tabelas abaixo estão os valores referentes ao projeto Ajuda Conselheiro, no período de 07/08/2017 à 27/09/2017. As tabelas também podem ser acessadas via <a href="https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing">Google Drive.</a> </p>
+<p align="justify">O Valor Agregado leva em consideração o tempo e o custo planejado, o tempo e custo do que real e a porcentagem de completude das atividades. Nas tabelas abaixo estão os valores referentes ao projeto Ajuda Conselheiro, no período de 07/08/2017 à 29/09/2017. As tabelas também podem ser acessadas via <a href="https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit?usp=sharing">Google Drive.</a> </p>
 
 <a href="https://imgur.com/xUnhq7X"><img src="https://i.imgur.com/xUnhq7X.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/ThLMSon"><img src="https://i.imgur.com/ThLMSon.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/5EkEWJi"><img src="https://i.imgur.com/5EkEWJi.png" title="source: imgur.com" /></a>
 
-<p align="justify">O gráfico abaixo reflete o custo planejado (azul), o custo real(vermelho) e o valor agregado(amarelo). Ao que podemos observar, as estimativas de Custo estão bem próximas do Custo Real nas Iterações 0 e 1. Entretanto na Iteração 2 os valores estão bem distantes, indicando que o Custo Planejado foi bem superior ao Custo real. Já na Iteração 3 os valores, mesmo discrepantes, voltam a se aproximar.</p>
-<p align="justify"> Já em relação ao Variação de Custos, é possível observar que nas Iterações 0 e 1 o custo está bem próximo ao planejado, entretanto a partir da Iteração 2 as atividades receberam um valor abaixo do estimado. 
+<p align="justify">O gráfico abaixo reflete o custo planejado (azul), o custo real(vermelho) e o valor agregado(amarelo). Ao que podemos observar, as estimativas de Custo estão bem próximas do Custo Real nas Iterações 0 e 1. Entretanto na Iteração 2 e 3 os valores começas a se distanciar, apresentando um custo abaixo do esperado, devido a atrasos de tarefas ou mesmo um erro de estimativa da duração de atividades.</p>
 
 <a href="https://imgur.com/j62igCQ"><img src="https://i.imgur.com/j62igCQ.png" title="source: imgur.com" /></a>
 
