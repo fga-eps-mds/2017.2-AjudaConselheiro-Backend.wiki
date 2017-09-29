@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 
 <a href="https://imgur.com/6zUpLyG"><img src="https://i.imgur.com/6zUpLyG.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/DktBzNm"><img src="https://i.imgur.com/DktBzNm.png" title="source: imgur.com" /></a>
-<a href="https://imgur.com/TejDVbd"><img src="https://i.imgur.com/TejDVbd.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/j62igCQ"><img src="https://i.imgur.com/j62igCQ.png" title="source: imgur.com" /></a>
 
 <p align="justify">O gráfico abaixo reflete o custo planejado (azul), o custo real(vermelho) e o valor agregado(amarelo). Ao que podemos observar, as estimativas de Custo estão bem próximas do Custo Real nas Iterações 0 e 1. Entretanto na Iteração 2 os valores estão bem distantes, indicando que o Custo Planejado foi bem superior ao Custo real. Já na Iteração 3 os valores, mesmo discrepantes, voltam a se aproximar.</p>
 <p align="justify"> Já em relação ao Variação de Custos, é possível observar que nas Iterações 0 e 1 o custo está bem próximo ao planejado, entretanto a partir da Iteração 2 as atividades receberam um valor abaixo do estimado. 
