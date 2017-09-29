@@ -21,8 +21,8 @@ Os indicadores referentes a iteração 0 encontram-se na linha amarela em destaq
 
 ### 1.3 Análise de Indicadores
 
-Para realizar a análise dos indicadores é necessário do [Tempo vs. Orçamento](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Custos#4-an%C3%A1lise-tempo-vs-or%C3%A7amento) que verifica os resultados do [IDC vs. IDP](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#3-%C3%8Dndice-de-desempenho-de-custo-idc-vs-indice-de-desempenho-de-prazosidp) e chegar a uma conclusão se a iteração foi classificada como "BOM", "RUIM" ou "São necessários mais dados".
-A Iteração 0 foi classificada como "BOM" pois as atividades estavam no prazo e o custo foi mais baixo que o planejado. 
+<p align="justify"> Para realizar a análise dos indicadores é necessário do <a href= "https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Custos#4-an%C3%A1lise-tempo-vs-or%C3%A7amento">Tempo vs. Orçamento</a> que verifica os resultados do <a href= "https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Relat%C3%B3rio-dos-Custos#3-%C3%8Dndice-de-desempenho-de-custo-idc-vs-indice-de-desempenho-de-prazosidp>IDC vs. IDP</a> e chegar a uma conclusão se a iteração foi classificada como "BOM", "RUIM" ou "São necessários mais dados".</p>
+<p align="justify"> A Iteração 0 foi classificada como "BOM" pois as atividades estavam no prazo e o custo foi mais baixo que o planejado. </p>
 
 <a href="https://imgur.com/rMqKOnX"><img src="https://i.imgur.com/rMqKOnX.png" title="source: imgur.com" /></a>
 
