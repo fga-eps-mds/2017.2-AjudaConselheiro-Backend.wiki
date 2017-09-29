@@ -19,6 +19,8 @@ Os indicadores referentes a iteração 0 encontram-se na linha amarela em destaq
 
 <a href="https://imgur.com/oBeHdST"><img src="https://i.imgur.com/oBeHdST.png" title="source: imgur.com" /></a>
 
+## 1.3 Análise de Indicadores
+
 ## 2. Iteração 1
 ### 2.1. Descrição
 
@@ -33,6 +35,8 @@ Os indicadores referentes a iteração 0 encontram-se na linha amarela em destaq
 Os indicadores referentes a iteração 1 encontram-se na linha amarela em destaque na tabela abaixo.
 
 <a href="https://imgur.com/ayqjUoW"><img src="https://i.imgur.com/ayqjUoW.png" title="source: imgur.com" /></a>
+
+## 2.3 Análise de Indicadores
 
 ## 3. Iteração 2
 ### 3.1. Descrição
@@ -49,6 +53,8 @@ Os indicadores referentes a iteração 2 encontram-se na linha amarela em destaq
 
 <a href="https://imgur.com/SlAp7rj"><img src="https://i.imgur.com/SlAp7rj.png" title="source: imgur.com" /></a>
 
+## 3.3 Análise de Indicadores
+
 ## 4. Iteração 3
 ### 4.1. Descrição
 **Inicio: 11/09/2017**
@@ -63,3 +69,5 @@ Os indicadores referentes a iteração 2 encontram-se na linha amarela em destaq
 Os indicadores referentes a iteração 3 encontram-se na linha amarela em destaque na tabela abaixo.
 
 <a href="https://imgur.com/C4zw801"><img src="https://i.imgur.com/C4zw801.png" title="source: imgur.com" /></a>
+
+## 4.3 Análise de Indicadores
