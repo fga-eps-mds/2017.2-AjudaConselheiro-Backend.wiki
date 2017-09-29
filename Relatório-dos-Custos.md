@@ -33,9 +33,9 @@ Para interpretarmos o gráfico abaixo devemos levar em consideração as seguint
 <li>VPr = 0	No prazo</li>
 </ul>
 
-<p align="justify">A Variação de Prazo (vermelho) leva em consideração o Valor Agregado e o Custo Real. Logo, com esses dados é possível abstrair que a partir da Interação 1 as atividades começaram a sofrer atrasos cada vez maiores. Entretanto, esse indicativo pode não está refletindo corretamente os atrasos nas interações, pois o valor agregado é ligado diretamente ao Custo Planejado onde foi verificado uma estimativa de horas por atividade muito excedente em relação ao real para a conclusão das atividades.</p>
+<p align="justify">A Variação de Prazo (vermelho) leva em consideração o Valor Agregado e o Custo Real. Logo, com esses dados é possível abstrair que a partir da Interação 1 há um pequeno atraso das atividades, entretanto, na iteração 2 as tarefas retornam para o prazo esperado. Já na iteração 3 varias atividades sofrem atraso e acarretam em algumas dividas para a Release 2.</p>
 
-<a href="https://imgur.com/XkT7mge"><img src="https://i.imgur.com/XkT7mge.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/aBysDzx"><img src="https://i.imgur.com/aBysDzx.png" title="source: imgur.com" /></a>
 
 ## 3. Índice de Desempenho de Custo (IDC) vs. Indice de Desempenho de Prazos(IDP)
 
@@ -48,7 +48,6 @@ Para interpretarmos o gráfico abaixo devemos levar em consideração as seguint
 <li>IDP < 1	Atrasado</li>
 <li>IDP = 1	No prazo</li>
 </ul>
-<p align="justify">Ao interpretarmos os dados presentes indicam de uma maneira geral, as Iterações apresentaram o IDC com custo mais baixo que o planejado e IDP com prazos sempre adiantados.</p>
+<p align="justify">O IDP (Índice de Desempenho de Prazo), representado pela linha vermelha, aponta atraso de atividades dentro da Iteração 1 e na Iteração 3. Já o IDC(Índice de Desempenho de Custo), representado pela linha azul, aponta que na Iteração 0 ocorreram atividades que apresentaram um custo mais baixo que o esperado, na Iteração 1 e 3 apresentaram atividades com custos ligeiramente mais baixos que o estimado e outras atividades com o custo mais alto que o planejado. </p>
 
-<a href="https://imgur.com/sTT22qH"><img src="https://i.imgur.com/sTT22qH.png" title="source: imgur.com" /></a>
-
+<a href="https://imgur.com/fNGasyZ"><img src="https://i.imgur.com/fNGasyZ.png" title="source: imgur.com" /></a>
