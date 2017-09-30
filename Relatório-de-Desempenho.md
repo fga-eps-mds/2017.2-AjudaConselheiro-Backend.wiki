@@ -50,7 +50,7 @@ As tabelas de indicadores de custo podem ser acessadas em tamanho maior [AQUI](h
 
 Os indicadores referentes a iteração 0 encontram-se na linha amarela em destaque na tabela abaixo.
 
-<a href="https://imgur.com/oBeHdST"><img src="https://i.imgur.com/oBeHdST.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/hP1ms4E"><img src="https://i.imgur.com/hP1ms4E.png" title="source: imgur.com" /></a>
 
 ### 1.3 Análise de Indicadores
 
@@ -72,7 +72,7 @@ Os indicadores referentes a iteração 0 encontram-se na linha amarela em destaq
 
 Os indicadores referentes a iteração 1 encontram-se na linha amarela em destaque na tabela abaixo.
 
-<a href="https://imgur.com/ayqjUoW"><img src="https://i.imgur.com/ayqjUoW.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/jMzVqRj"><img src="https://i.imgur.com/jMzVqRj.png" title="source: imgur.com" /></a>
 
 ### 2.3 Análise de Indicadores
 
@@ -95,7 +95,7 @@ Os indicadores referentes a iteração 1 encontram-se na linha amarela em destaq
 
 Os indicadores referentes a iteração 2 encontram-se na linha amarela em destaque na tabela abaixo.
 
-<a href="https://imgur.com/SlAp7rj"><img src="https://i.imgur.com/SlAp7rj.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/In7n3ZF"><img src="https://i.imgur.com/In7n3ZF.png" title="source: imgur.com" /></a>
 
 ### 3.3 Análise de Indicadores
 
@@ -117,7 +117,7 @@ Os indicadores referentes a iteração 2 encontram-se na linha amarela em destaq
 
 Os indicadores referentes a iteração 3 encontram-se na linha amarela em destaque na tabela abaixo.
 
-<a href="https://imgur.com/C4zw801"><img src="https://i.imgur.com/C4zw801.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/jYAFNFQ"><img src="https://i.imgur.com/jYAFNFQ.png" title="source: imgur.com" /></a>
 
 ### 4.3 Análise de Indicadores
 
