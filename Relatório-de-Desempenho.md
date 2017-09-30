@@ -2,7 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 08/09/2017|0.1|Criação do documento|Stefania Bezerra|
 27/09/2017|0.2|Análise de desempenho |Iolane Andrade|
-29/09/2017|0.2|atualização análise de desempenho |Iolane Andrade|
+29/09/2017|0.3|atualização análise de desempenho |Iolane Andrade|
 
 
 ## Sumário.
