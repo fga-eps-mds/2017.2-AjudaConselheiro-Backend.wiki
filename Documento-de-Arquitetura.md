@@ -76,7 +76,7 @@ Data|Versão|Descrição|Autor
 </p>
   
 * Component:
-<p align = "justify">Esses Components são uma parte crucial na construção da aplicação, tendo em vista que o Angular é “orientado a Componets”, o programa é subdividido nessas estruturas, cada bloco de funcionalidade será um Component diferente. O Component Raíz (Root) que terá tudo o que contém na aplicação. Uma vantagem nessa divisão da aplicação em pequenas partes, se dá na execução de testes, pois fica mais fácil para testar um pequeno agrupamento do que um maior e mais complexo. Encapsula o Template, data e o comportamento de uma view.
+<p align = "justify">Esses Components são uma parte crucial na construção da aplicação, tendo em vista que o Angular é “orientado a Components”, o programa é subdividido nessas estruturas, cada bloco de funcionalidade será um Component diferente. O Component Raíz (Root) que terá tudo o que contém na aplicação. Uma vantagem nessa divisão da aplicação em pequenas partes, se dá na execução de testes, pois fica mais fácil para testar um pequeno agrupamento do que um maior e mais complexo. Encapsula o Template, data e o comportamento de uma view.
 </p>
   
 * Template:
