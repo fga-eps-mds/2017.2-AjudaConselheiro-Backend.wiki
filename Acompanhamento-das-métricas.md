@@ -71,6 +71,51 @@ Para a R2, será reforçado o uso das ferramentas de linter, como o TSLint e o c
 <a name="o2"></a><a name="2."></a>
 # Acompanhamento das métricas do objetivo 2
 
+Nesta seção, estão as métricas que estão relacionadas ao Objetivo 2, que fazem referência os objetivos 2 - Dedicação, produtividade e conhecimento da equipe;
+
 ## Métrica M.2.1.1 - Horas de dedicação
+
+![](https://imgur.com/UkdtaJA.png)
+
+### Resultado medido: 724:05:00 / 7 = 4,310019841 
+
+### Análise: 
+- A soma das horas dedicada foi realizada usando o 	‘Total de horas’ dividido pela quantidade de membros de MDS.
+- De acordo com o Plano de Qualidade, produtividade abaixo de 6, merece uma atenção especial, para que a produtividade do projeto melhore no decorrer do projeto, tendo em vista que a meta era >= 12 horas trabalhadas.
+
+### Resposta: 
+
+- A equipe de gerência irá realizar atividades para incentivar a produtividade dos membros no projeto.
+
 ## Métrica M.2.2.1 - Alinhamento de conhecimento
+
+![](https://imgur.com/L882wm4.png)
+
+### Resultado medido: 
+```
+Git - 2,5
+Angular 4 - 1
+HTML/CSS - 1
+Estilo: TSLint - 0
+Testes: Karma - 0
+Testes: Jasmine - 1
+```
+
+### Análise: 
+Os resultado foi obtido somando o todos os campo da tecnologia avaliada e dividindo pela quantidade de integrantes da equipe.
+
+De acordo com o Plano de Qualidade, a meta a ser alcançada por tecnologia é < 4. Nota-se que na maior parte das tecnologias analisadas possui média entre 2 e 0.
+
+### Resposta: 
+
+A equipe irá dedicar mais tempo para os estudos da tecnologia.
+
+
 ## Métrica M.2.3.1 -  Nível de motivação
+
+Resultado medido: N/A
+
+Análise: 
+A análise não pode ser feita pois não há dados os suficientes para uma medição confiável.
+
+Resposta: N/A
