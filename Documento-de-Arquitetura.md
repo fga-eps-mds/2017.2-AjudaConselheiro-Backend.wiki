@@ -16,6 +16,7 @@ Data|Versão|Descrição|Autor
 26/09/2017|1.4|Refatoração do Diagrama de Classes|Filipe Dias|
 26/09/2017|1.5|Refatoração da Visão de processos|Amanda Pires|
 27/09/2017|1.6|Criação Diagrama de Pastas no Tópico 5.1.2|Thiago Ferreira|
+30/09/2017|1.7|Revisão|João Carlos Porto|
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
