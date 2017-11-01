@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor
 29/08/2017|0.5|Desenvolvimento da seção 6.2|Filipe Dias|
 29/08/2017|0.6|Desenvolvimento da seção 1.4, 5.1|João Carlos Porto|
 29/08/2017|0.7|Desenvolvimento da seção 7 |Thiago Ferreira|
+01/11/2017|0.7|Alterações na secção 7 |Thiago Ferreira|
 
 <h1> 1. Introdução </h1>	
 
@@ -101,5 +102,8 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 * Todos navegadores web.
 
 <h1> 7. Observações Legais, Direitos Autorais </h1>
-<p align="justify">Este Programa será licenciado futuramente como um software livre, após criação deste. Esta será feita em algum órgão regulamentador do tipo.</p>
-<p align="justify">O software será distribuído para que, possivelmente possa suprir as necessidades dos usuários deste de forma adequada e facilitar os processos os quais serão abordados na criação do software.</p>
+<p align="justify">The WebApp AjudaConselheiro exists to help the counselours of CAE on executing their tasks at a greater ease.</p>
+<p align="justify">Copyright (C) 2017 Universidade de Brasília.</p>
+<p align="justify">This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
+<p align= "justify">This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.</p>
+<p align="justify">You should have received a copy of the GNU General Public License along with this program.  If not, see https://www.gnu.org/licenses.</p>
