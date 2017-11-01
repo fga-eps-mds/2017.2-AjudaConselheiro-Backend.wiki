@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 29/08/2017|0.5|Desenvolvimento da seção 6.2|Filipe Dias|
 29/08/2017|0.6|Desenvolvimento da seção 1.4, 5.1|João Carlos Porto|
 29/08/2017|0.7|Desenvolvimento da seção 7 |Thiago Ferreira|
-01/11/2017|0.7|Alterações na secção 7 |Thiago Ferreira|
+01/11/2017|1.1|Alterações na secção 7 |Thiago Ferreira|
 
 <h1> 1. Introdução </h1>	
 
