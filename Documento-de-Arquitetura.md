@@ -17,6 +17,7 @@ Data|Versão|Descrição|Autor
 26/09/2017|1.5|Refatoração da Visão de processos|Amanda Pires|
 27/09/2017|1.6|Criação Diagrama de Pastas no Tópico 5.1.2|Thiago Ferreira|
 30/09/2017|1.7|Revisão|João Carlos Porto|
+03/11/2017|1.8|Revisão tópico 2|Gabriel Ziegler
 
 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
@@ -68,63 +69,43 @@ Data|Versão|Descrição|Autor
 
 #  2. Representação da Arquitetura
 	
-<p align = "justify">O framework utilizado para a implementação do front-end do website é o Angular que possui sua própria arquitetura composta por 9 entidades. Antes de entender como a arquitetura foi aplicada, é preciso comentar alguns conceitos abordados no Angular:  
+<p align = "justify">O framework utilizado para a implementação do front-end do website é o Angular, que possui uma arquitetura orientada a componentes. Antes de entender como a arquitetura foi aplicada, é preciso comentar alguns conceitos abordados no Angular:  
 </p>    
 
 * Module:
-<p align = "justify">No angular, o módulo é um mecanismo para agrupar componentes, diretivas, pipes e serviços que são relacionados de tal forma que podem ser combinados para criar uma aplicação.
+<p align = "justify">
+No angular, o módulo é um mecanismo para agrupar componentes, diretivas, pipes e serviços que são relacionados de tal forma que podem ser combinados para criar uma aplicação.
 </p>
   
 * Component:
-<p align = "justify">Esses Components são uma parte crucial na construção da aplicação, tendo em vista que o Angular é “orientado a Components”, o programa é subdividido nessas estruturas, cada bloco de funcionalidade será um Component diferente. O Component Raíz (Root) que terá tudo o que contém na aplicação. Uma vantagem nessa divisão da aplicação em pequenas partes, se dá na execução de testes, pois fica mais fácil para testar um pequeno agrupamento do que um maior e mais complexo. Encapsula o Template, data e o comportamento de uma view.
+<p align = "justify">
+Componentes são uma parte crucial na construção da aplicação, tendo em vista que o Angular é “orientado a componentes”. Esses componentes criam uma comunicação entre os serviços e templates de determinada funcionalidade. O Componente Raíz (Root Component) que terá tudo o que contém na aplicação. Uma vantagem nessa divisão da aplicação em pequenas partes, se dá na execução de testes, pois fica mais fácil para testar um pequeno agrupamento do que um maior e mais complexo. 
 </p>
   
 * Template:
-<p align = "justify">Templates são definidos para gerar uma view que possibilita o usuário visualizar dados dos components. O template é composto por HTML que diz ao Angular como renderizar os components.
-</p>  
-
-* Metadata:
-<p align = "justify">Metadados dizem ao Angular como processar a classe. Por criarmos uma classe em Typescript, precisamos usar metadados através de decorators para que o Angular receba a funcionalidade da classe.
-</p>  
-
-* Data Binding:
-<p align = "justify">O Data Binding torna possível a comunicação dos Components com os Tamplates através da associação dos dados provenientes dos Components com os componentes em HTML vindo dos Templates para indicar a Angular como conectar ambos os lados.
-</p>  
-
-* Directives: 
-<p align = "justify">Os templates do angular são dinâmicos, quando o angular os renderiza, transforma o DOM de acordo com as instruções dadas pelos diretivos  
+<p align = "justify">
+São definidos para gerar uma view que possibilita o usuário visualizar dados dos componentes. O template é composto por HTML e diretivas, que dizem ao Angular como renderizar os dados
 </p>  
 
 * Services:
-<p align = "justify">Service  é uma classe que encapsula algum tipo de funcionalidade e a fornece para o restante da aplicação.
+<p align = "justify">
+Serviços são classes que encapsulam algum tipo de funcionalidade e as fornece para um ou mais componentes por meio de injeção de dependência. Essa maneira de armazenar as funcionalidades promove o reuso de código na aplicação.
 </p>  
-
-* Dependency Injection:
-<p align = "justify">Dependency injection é uma forma de suprir uma instância de uma classe com as dependências formadas que ela precisa. A maior parte das dependências são serviços.  O angular usa Dependecy Injection para prover novos Components com os serviços que eles necessitam.
-</p>  
-
-* Router:
-<p align = "justify">O Angular é caracterizado como um SPA, uma aplicação de uma página, porém isso não impede a aplicação de possuir várias telas, por meio de um processo de roteamento denominado Router torna-se possível a navegação nessas páginas possibilitando a troca de páginas sem ferir a essência SPA.
-</p>  
-
-
-
-<p align = "justify">O Angular será responsável pelo front-end, que é a camada que conversa com o usuário, por onde há entrada e saída de informação.  
-	<p align = "justify">Para o armazenamento, consulta e alteração de dados da aplicação, será usada uma API que disponibiliza uma conjunto de serviços REST para servir qualquer aplicativo de cunho social, a Nuvem Cívica, uma API desenvolvida pelo TCU para facilitar o acesso à dados abertos do governo.  
-Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de um conselheiro. O front-end receberá os dados básicos do usuário para cadastro, os modelara para formato JSON e os enviará para a Nuvem Cívica pela API. Para receber dados, o Angular se comunicará com a API da Nuvem Cívica por meio de endpoints para receber objetos no formato JSON e os apresentar na tela para o usuário de forma clara e coesa nas Templates.  
-
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/angular.png)
   
-<p align = "justify">O Angular será responsável pelo front-end, que é a camada que conversa com o usuário, por onde há entrada e saída de informação.  
-	<p align = "justify">Para o armazenamento, consulta e alteração de dados da aplicação, será usada uma API que disponibiliza uma conjunto de serviços REST para servir qualquer aplicativo de cunho social, a Nuvem Cívica, uma API desenvolvida pelo TCU para facilitar o acesso à dados abertos do governo.  
-Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de um conselheiro. O front-end receberá os dados básicos do usuário para cadastro, os modelara para formato JSON e os enviará para a Nuvem Cívica pela API. Para receber dados, o Angular se comunicará com a API da Nuvem Cívica por meio de endpoints para receber objetos no formato JSON e os apresentar na tela para o usuário de forma clara e coesa nas Templates.  
+<p align = "justify">
+O Angular é responsável pelo front-end, que é a camada que conversa com o usuário, por onde há entrada e saída de informação.  
+
+Para o armazenamento, consulta e alteração de dados da aplicação, será usada uma API que disponibiliza uma conjunto de serviços REST para servir qualquer aplicativo de cunho social, a Nuvem Cívica, uma API desenvolvida pelo TCU para facilitar o acesso à dados abertos do governo.
+
+Para exemplificar os conceitos abordados acima, tomemos como base o cadastro de um conselheiro. O front-end receberá os dados básicos do usuário para cadastro, os modelara para formato JSON com os parâmetros adequados e os enviará para a API da Nuvem Cívica. Para receber dados, o Angular se comunicará com a Nuvem Cívica por meio de endpoints para receber objetos no formato JSON e os apresentar na tela para o usuário de forma clara e coesa nas Templates. 
 </p>
 
 ![](https://conselhotcu.files.wordpress.com/2017/09/yyygt.png)
 
-<p align = "justify">A Nuvem Cívica funciona como na imagem, em que o cliente (aplicação) envia uma URL (endpoint) para acessar os serviços da API (nuvem cívica), e tem como retorno um objeto na forma e um JSON.
-
+<p align = "justify">
+A Nuvem Cívica funciona como na imagem, em que o cliente (aplicação) envia uma requisição à uma URL (endpoint) para acessar os serviços da API, e tem como retorno um objeto na forma de um JSON.
 </p>  
   
 # 3. Metas e Restrições de Arquitetura
