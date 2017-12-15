@@ -116,6 +116,8 @@ IDP = 1|No prazo|
 
 <a href="https://imgur.com/0cQ02W9"><img src="https://i.imgur.com/0cQ02W9.png" title="source: imgur.com" /></a>
 
+[Acesse a tabela da EVM da R1 completa.](https://docs.google.com/spreadsheets/d/1OfBKi7cd2YmQEFzkXy7NYAn9x72UOWxsIqoTlM6wJIc/edit#gid=1272646881)
+
 ## REFERENCIAS
 
 MONTES, E. Gerenciamento do valor agregado. Escritório de Projetos.
